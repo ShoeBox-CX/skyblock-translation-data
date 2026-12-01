@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-01T07:39:43Z",
-  "notice": "Find sentence boundaries by rule: record misses by sentence, and add sentence-bounded lookup",
+  "generated": "2026-12-01T08:33:50Z",
+  "notice": "Turn on sentence-bounded lookup for players",
   "files": {
     "vocab.json": {"sha256": "0a416a32184d5fbe804c7e225fb3deeeb645c541e1e5f9a06a3ba361ba002558", "size": 349254},
-    "engine.json": {"sha256": "66b8c3bcfe460f2282f1f2a37e8548a986572fe98c45c101b87e112f871adae4", "size": 4663},
+    "engine.json": {"sha256": "4d9a35cb3995b5a9f04f62eff0a2c597c762b7ff1072f1a29a5fd32c1317d078", "size": 4662},
     "tooltips.json": {"sha256": "5ba0c21e1db0eca7762f4744107dce9bf5e313ce6cd470199e1a67bf765c3f2b", "size": 323791},
     "guiname.json": {"sha256": "d4d0b66720374eb592e0664dedb6bdeb1fb5e465297b3807fe9a983a934d3b86", "size": 6649},
     "uiname.json": {"sha256": "9773afdf951b8f8f934e8936832c73de002f762db84f650c60a24464b3a851a0", "size": 16380},
