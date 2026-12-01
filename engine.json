@@ -19,6 +19,9 @@
   "_comment_legacy_keys": "Phase 4 改變了 key 的算法（某些符號改回字面文字、圖示改成 {#}），而翻譯表裡的舊 key 沒有記錄每個 {n} 原本是什麼，所以無法直接改寫。開著時，用新規則查不到的行會再用舊規則算一次 key 去查，舊翻譯照常生效；每次靠舊 key 命中都會記錄到 missing/legacy.json（需開啟錄製），之後用那些記錄把條目自動遷移成新 key。等 legacy.json 長期都沒有新記錄、所有條目都遷移完，再關掉。",
   "legacy_keys": true,
 
+  "_comment_sentence_bounded_lookup": "開著時，說明文字的查表只在同一個句子裡合併行，不會把兩句併成一個 key（句子邊界由 SentenceBreaks 判斷）。預設關閉；目前只給離線記錄用（-Dsbt.sentenceBoundedLookup=true）。",
+  "sentence_bounded_lookup": false,
+
   "group_numbers": false,
 
   "highlight_spans": false,
