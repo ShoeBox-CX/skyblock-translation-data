@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T09:14:31Z",
-  "notice": "Shorten the command to /sbt and rename the mod SkyBlock Translator",
+  "generated": "2026-12-02T10:00:53Z",
+  "notice": "Convert 12,822 chat § values to colour tags",
   "files": {
     "vocab.json": {"sha256": "e516678f6a58a44223a5bc2dabe21976364dae47233aff7ce13adba668252f74", "size": 349236},
     "engine.json": {"sha256": "53bec56538c9c083f3aaab0be01bde2008ea43828f14da5edd61330f3e8ad8f4", "size": 4677},
@@ -10,7 +10,7 @@
     "uiname.json": {"sha256": "12fa60d69a92bdd10ebb87038dea31fdcea7d384acd3d1c1d0d5ee9fa26c9b79", "size": 16377},
     "holograms.json": {"sha256": "dda909507a72787640b033db60e04c91750974697e87cd86b691e52e41c4ea22", "size": 6631},
     "scoreboard.json": {"sha256": "e77be25d2bab2f42adc3e0bb4a5814d77f5907bb6a87ffedc1f1f352813d293b", "size": 3051},
-    "chat.json": {"sha256": "f245dfab816613fead759fc71e9bf82cf2c3a0b8f5340c393a483418d8754365", "size": 38107},
+    "chat.json": {"sha256": "5df444ce33a7b7982c1a887f5e7138033bd8c2db925ea5169eb0548da6b5f2ab", "size": 38138},
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
     "bossbar.json": {"sha256": "b62bf2a9d17efe751440ccef1f516f93102d0bee77cff56d03972d56855e0427", "size": 545},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
