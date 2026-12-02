@@ -2,7 +2,7 @@
   "_comment": "字彙庫：跨面向共用的名詞/術語表 + 佔位符(placeholders)定義。各面向的翻譯檔都會參照這裡。",
 
   "itemNames": {
-    "§aSkyBlock Menu §7(Click)": "SkyBlock 目錄<1>（點擊開啟）</1>",
+    "§aSkyBlock Menu §7(Click)": "§aSkyBlock 目錄§7（點擊開啟）",
     "Weapons": {
       "Sword": {
         "Anti-Sentient Pickaxe": "反智械鎬",
@@ -30,7 +30,7 @@
         "Tormentor": "折磨者",
         "Venomous Sword": "毒液之劍",
         "Wyld Sword": "荒野之劍",
-        "§4Sin§5seeker Scythe": "<1>尋</1>罪<1>鐮刀</1>",
+        "§4Sin§5seeker Scythe": "§5尋§4罪§5鐮刀",
         "Hyperion": "許伯里翁",
         "Valkyrie": "女武神",
         "Scylla": "斯庫拉",
@@ -5697,9 +5697,9 @@
       "Blue Jerry Box": "藍色傑瑞盒",
       "Boopfish Helmet": "泡泡魚頭盔",
       "Booster Cookie": "Booster Cookie",
-      "Booster Cookie §8(FREE)": "Booster Cookie<1>（免費）</1>",
-      "Booster Cookie §8(Quest)": "Booster Cookie<1>（任務）</1>",
-      "Booster Cookie §8(Untradable)": "Booster Cookie<1>（不可交易）</1>",
+      "Booster Cookie §8(FREE)": "Booster Cookie§8（免費）",
+      "Booster Cookie §8(Quest)": "Booster Cookie§8（任務）",
+      "Booster Cookie §8(Untradable)": "Booster Cookie§8（不可交易）",
       "Bouncy Beach Ball": "彈跳沙灘球",
       "Bread Bowl": "麵包碗",
       "Cake Soul": "蛋糕之魂",

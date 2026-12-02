@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-02T07:34:10Z",
-  "notice": "Settle the 325 colour values /color-convert could not convert",
+  "generated": "2026-12-02T08:56:15Z",
+  "notice": "Put § back on 13 name values that showed their colour tags literally",
   "files": {
-    "vocab.json": {"sha256": "2e7ee1e8d412a5ca373f2013410c3e83d1e9bcce4a82b93799b7856e0473437f", "size": 349254},
+    "vocab.json": {"sha256": "e516678f6a58a44223a5bc2dabe21976364dae47233aff7ce13adba668252f74", "size": 349236},
     "engine.json": {"sha256": "4d9a35cb3995b5a9f04f62eff0a2c597c762b7ff1072f1a29a5fd32c1317d078", "size": 4662},
     "tooltips.json": {"sha256": "00c33731b675e8d27d9ec51bf31fdc9adf56096337c76447d29371ff7e3a7da4", "size": 320931},
     "guiname.json": {"sha256": "d4d0b66720374eb592e0664dedb6bdeb1fb5e465297b3807fe9a983a934d3b86", "size": 6649},
-    "uiname.json": {"sha256": "7b7cdf5e5e6361aa36a828d5ce4ac57c3ba5604eaa5417beb4de4c351b7590a9", "size": 16410},
+    "uiname.json": {"sha256": "12fa60d69a92bdd10ebb87038dea31fdcea7d384acd3d1c1d0d5ee9fa26c9b79", "size": 16377},
     "holograms.json": {"sha256": "dda909507a72787640b033db60e04c91750974697e87cd86b691e52e41c4ea22", "size": 6631},
     "scoreboard.json": {"sha256": "e77be25d2bab2f42adc3e0bb4a5814d77f5907bb6a87ffedc1f1f352813d293b", "size": 3051},
     "chat.json": {"sha256": "f245dfab816613fead759fc71e9bf82cf2c3a0b8f5340c393a483418d8754365", "size": 38107},
