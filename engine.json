@@ -43,6 +43,7 @@
   "bar_sentence_end": [".", "!", "?"],
 
   "base_color_prefer": ["gray", "white"],
+  "base_color_prefer_text_only": true,
 
   "base_colors": {},
 
