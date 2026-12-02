@@ -76,7 +76,7 @@
         "Bonus HP: {0}/{1}": "額外血量：{0}/{1}",
         "§7Grants the ability to breathe §9permanently §7while §9underwater§7.": "獲得能<1>永久</1>在<2>水下</2>呼吸的能力。",
         "§7Grants {0}{stats} while §9underwater§7.": "在<1>水下</1>時獲得 {0}{stats}。",
-        "§9Doubles§7 your {stats}§7 while in water.": "在水中時，將你的 {stats} <1>雙倍</1>。",
+        "§9Doubles§7 your {stats}§7 while in water.": "<1>在水中時，將你的</1> {stats} 雙倍<2>。</2>",
 
         "Grants immunity to trampling crops.": "獲得不會踩壞耕地的能力。",
         "§7Triple this piece's {stats} and {stats2} while on §bMining Islands§7.": "當你在位於<1>挖掘型島嶼</1>時，此部位的 {stats} 和 {stats2} 變成三倍。",
@@ -190,7 +190,7 @@
       "§7Provides immunity against damage from §cFire§7.": "§7使你獲得免疫§c火焰§7傷害的能力。",
       "While in the {island}, grants a {0} damage reduction instead.": "當你在{island}時，改為減少 {0} 火焰傷害。",
       "§7Reduces the cooldown for throwing your §2Foraging Axe §7by {0}.": "減少丟擲<1>伐木類斧頭</1>的冷卻時間 {0}。",
-      "§aTrees §7smeared with {collections_res} attract mobs {0} faster.": "塗滿{collections_res}的<1>樹木</1>吸引生物的速度加快 {0}。",
+      "§aTrees §7smeared with {collections_res} attract mobs {0} faster.": "<1>塗滿</1>{collections_res}<1>的</1>樹木<1>吸引生物的速度加快</1> {0}<1>。</1>",
       "Increases your {stats} by {0} while held in the {area}, {area2}, {area3}, {island}, {island2}, and {island3}.": "當你在{area}、{area2}、{area3}、{island}、{island2}和{island3}時，將你的 {stats} 提升 {0}。",
       "§7Increases the speed of your §5Pocket Black Holes §7by {0}.": "提升<1>口袋黑洞</1>的吸收速度 {0}。",
       "Increase the odds of fishing a rare Shard by {0}.": "釣到稀有碎片的機會提升 {0}。",
@@ -574,7 +574,7 @@
       "Throw your fishing net at swimming fish to catch them!": "對那些游泳的魚撒網以捕捉牠們！",
       "Throw Distance: {0}": "撒網距離：{0}",
       "§7Grants {0}{stats} on §9Water Shards §7caught with this net.": "使用該漁網捕捉<1>水域碎片</1>時獲得 {0}{stats}！",
-      "§6Hunting Traps §7can be placed near the spawn location of a §9Shard §7creature, with time it will eventually catch it.": "可以將<1>狩獵陷阱</1>放置在<2>碎片</2>生物的棲息地，陷阱終有一時會捕獲碎片的。",
+      "§6Hunting Traps §7can be placed near the spawn location of a §9Shard §7creature, with time it will eventually catch it.": "<1>可以將</1>狩獵陷阱<1>放置在</1><2>碎片</2><1>生物的棲息地，陷阱終有一時會捕獲碎片的。</1>",
       "Reduces the time to capture by {0}.": "捕獲的等待時間減少 {0}。",
       "§7Throw the Lasso at {area} creatures and hold them still until they lose all their §9stamina§7.": "向{area}生物投出套索並束縛住牠們，直至牠們耗盡<1>體力</1>。",
       "§7Reel in creatures caught by the Lasso each time their §9stamina §7depletes.": "當套住的生物<1>體力</1>見底時，進行拉繩的動作。",
@@ -1164,7 +1164,7 @@
           },
 
           "Slayer": {
-            "Slayer Quests involve killing a large number of a certain mob before defeating a powerful boss. Each type of boss has its own powerful abilities and rare drops.": "<1>獵殺任務</1>要求玩家在擊敗強大的<2>頭目</2>之前，擊殺大量的特定怪物。每種<3>頭目</3>都有自己的招牌技能和稀有掉落物。",
+            "Slayer Quests involve killing a large number of a certain mob before defeating a powerful boss. Each type of boss has its own powerful abilities and rare drops.": "獵殺任務<1>要求玩家在擊敗強大的</1><2>頭目</2><3>之前，擊殺大量的特定怪物。每種</3><4>頭目</4><5>都有自己的招牌技能和稀有掉落物。</5>",
             "Take on a Slayer Quest by speaking to Maddox the Slayer in the Hub!": "和<3>大廳</3>中的<1>獵殺者 Maddox</1> 對話接取<2>獵殺任務</2>！"
           }
         },
@@ -1241,7 +1241,7 @@
             "Access to the Forge": "開放使用冶煉廠",
             "Access to the {island}": "開放前往{island}",
             "§8+§6New Forgeable Items": "<1>+</1>新的可冶煉道具",
-            "§8+§aMining Helix Emblem §7§lᛝ": "<1>+</1><2>挖掘螺旋徽章</2> ᛝ",
+            "§8+§aMining Helix Emblem §7§lᛝ": "<1>+</1>挖掘螺旋徽章 <2>ᛝ</2>",
             "§8+§aGolden Mining Helix Emblem §6§lᛝ": "<1>+</1>黃金挖掘螺旋徽章 <2>ᛝ</2>",
             "§8+§aDiamond Mining Helix Emblem §b§lᛝ": "<1>+</1>鑽石挖掘螺旋徽章 <2>ᛝ</2>",
             "Requires Tier {0}": "需要先完成第 {0} 階",
@@ -1315,10 +1315,10 @@
 
             "{0}§c Pickaxe Ability Level": "{0} 挖掘技能等級",
             "{0}§a Commission Slot": "{0} 委託欄位",
-            "{0}§2 Base Mithril Powder §7when mining §2Mithril": "{0} <1>基礎秘銀粉末</1>當你在挖掘<2>秘銀</2>時",
-            "{0}§d Base Gemstone Powder §7when mining §dGemstones": "{0} <1>基礎寶石粉末</1>當你在挖掘<2>寶石</2>時",
-            "{0}§b Base Glacite Powder §7when mining §bGlacite": "{0} <1>基礎冰晶粉末</1>當你在挖掘<2>冰晶</2>時",
-            "{0}§a chance §7for §bGlacite Mineshafts §7to spawn.": "{0} <1>機率</1>生成<2>寒霜礦井</2>。 ",
+            "{0}§2 Base Mithril Powder §7when mining §2Mithril": "{0} 基礎秘銀粉末<1>當你在挖掘</1>秘銀<1>時</1>",
+            "{0}§d Base Gemstone Powder §7when mining §dGemstones": "{0} 基礎寶石粉末<1>當你在挖掘</1>寶石<1>時</1>",
+            "{0}§b Base Glacite Powder §7when mining §bGlacite": "{0} 基礎冰晶粉末<1>當你在挖掘</1>冰晶<1>時</1>",
+            "{0}§a chance §7for §bGlacite Mineshafts §7to spawn.": "{0} 機率<1>生成</1><2>寒霜礦井</2><3>。</3> ",
 
             "Pickaxe Abilities apply to all of your Pickaxes. You can select a Pickaxe Ability from your Heart of the Mountain.": "挖掘技能將應用於你所有的挖掘工具上。你可以在礦山之心中選擇一個挖掘技能。",
             "§8Upgrade your Pickaxe Abilities by unlocking §cCore of the Mountain §8in this menu!": "透過解鎖目錄中的<1>礦山之核</1>以提升你的挖掘技能等級！",
@@ -1498,7 +1498,7 @@
             "Trees Remaining: {0}": "剩餘樹木：{0}",
             "Every SkyBlock day, you receive a random effect.": "每個 Skyblock 日，你會隨機獲得其中一個效果。",
             "A particle appears on every nearby tree. Cutting the marked log grants you a {0} {stats} on that hit.": "一種粒子效果會在你周遭的樹木上顯現。砍下被標記的木頭會使你的那一擊獲得 {0} {stats}。",
-            "§aFig§7 and §2Mangrove Tree Gifts §7give {0} {whisper} and §6Helix Tree Gifts §7give {1} {whisper2}.": "<1>無花果</1>和<2>紅樹林木之餽贈</2>給予 {0} {whisper}，而<3>螺旋樹之餽贈</3>則是給予 {1} {whisper2}。",
+            "§aFig§7 and §2Mangrove Tree Gifts §7give {0} {whisper} and §6Helix Tree Gifts §7give {1} {whisper2}.": "無花果<1>和</1><2>紅樹林木之餽贈</2><1>給予</1> {0} {whisper}<1>，而</1><4>螺旋樹之餽贈</4><1>則是給予</1> {1} {whisper2}<1>。</1>",
             "The first §2Tree Gift §7you obtain every day will contain a §2Basic Safari Ticket§7.": "你每天獲得的第一份<1>樹之餽贈</1>會包含一張<2>基礎獵遊門票</2>。",
             "Your Throwing Axes gain permanent homing abilities towards trees on {island}.": "當你在{island}時，你的飛斧獲得自動瞄準樹木的能力。",
             "Grants {0}{stats} and {1}{stats2} while on §2Foraging Islands§7.": "當你在<1>伐木型島嶼</1>時，獲得 {0}{stats} 和 {1}{stats2}。",
@@ -1622,10 +1622,10 @@
               "Targets hit take {0} fire damage for {timer}.": "被擊中的目標會受到 {0} 火焰傷害，持續 {timer}。",
               "Grants {0}{stats} on melee Log Breaks, and your first melee Log Break on a tree grants you {1}{stats2}.": "近戰砍樹時獲得 {0}{stats}，而你對每棵樹的第一次近戰砍伐會使你獲得 {1}{stats2}。",
               "Consecutive blocks broken grant {0}{stats}. Stops after {timer} of not mining and caps at {1} blocks.": "連續破壞方塊會賦予你 {0}{stats}，上限 {1} 方塊。超過 {timer} 沒有挖掘會清除效果。",
-              "§8ℏ §7Heal {0} more from wands.": "<1>ℏ</1> 法杖的回血量 {0}。",
-              "§8ℏ §7Deal {0}§c damage §7with Slayer weapons.": "<1>ℏ</1> 獵殺專武 {0} <2>傷害</2>。",
-              "§8ℏ §7Gain {0}{stats} with Slayer weapons.": "<1>ℏ</1> 獵殺專武 {0}{stats}。",
-              "§8ℏ §7With §aSmoldering Polarization§7, gain {0}{stats} on your slayer weapon.": "<1>ℏ</1> 在<2>陰燃極化</2>狀態下，賦予你的獵殺專武 {0}{stats}。",
+              "§8ℏ §7Heal {0} more from wands.": "ℏ <1>法杖的回血量</1> {0}<2>。</2>",
+              "§8ℏ §7Deal {0}§c damage §7with Slayer weapons.": "ℏ <1>獵殺專武</1> {0} <2>傷害</2><3>。</3>",
+              "§8ℏ §7Gain {0}{stats} with Slayer weapons.": "ℏ <1>獵殺專武</1> {0}{stats}<2>。</2>",
+              "§8ℏ §7With §aSmoldering Polarization§7, gain {0}{stats} on your slayer weapon.": "ℏ <1>在</1><2>陰燃極化</2><3>狀態下，賦予你的獵殺專武</3> {0}{stats}<4>。</4>",
               "§7Every {0}§cth §7hit on a mob traps it for {timer} and deals {1} of that hit's damage over the trap duration.": "對怪物造成的第 {0} 次攻擊會將其困住持續 {timer}，並在困住的期間受到 {1} 本次打擊的傷害。",
               "When falling below {0} {stats}:": "當 {stats} 低於 {0} 時：",
               "- Gain {0} {stats} for {timer}.": "- 獲得 {0} {stats} 持續 {timer}。",
@@ -2290,7 +2290,7 @@
             "Votes: {0} ({1})": "票數：{0}（{1}）",
             "Leading in votes!": "當前最高票！",
             "Last elected: {timer} ago": "上次當選：{timer}前",
-            "{0} §eMinister Perks §7are also granted if this mayor wins second place!": "{0} <1>部長政見</1>在候選人為第二高票的情況下仍會生效！"
+            "{0} §eMinister Perks §7are also granted if this mayor wins second place!": "{0} 部長政見<1>在候選人為第二高票的情況下仍會生效！</1>"
           }
         }
       },
@@ -3057,7 +3057,7 @@
           },
           "Grandma Wolf": {
             "Gain buffs for combo kills. Effects stack as you increase your combo.": "擊殺連段可獲得增益。效果隨連段提升而疊加。",
-            "{0} Combo §8(lasts {timer})": "{0} 擊殺連段 <1>（持續</1> {timer}<2>）</2>",
+            "{0} Combo §8(lasts {timer})": "{0} 擊殺連段 <1>（持續</1> {timer}<1>）</1>",
             "{0} coins per kill": "{0} 每次擊殺獲得的遊戲幣"
           },
           "Griffin": {
@@ -3148,7 +3148,7 @@
           "Tarantula": {
             "§7Decreases the mana cost of {pet}§7, {pet2}§7, Primordial and {item} §7by {0}§7.": "§7{pet}§7、{pet2}§7、原初與{item} §7的魔力消耗減少 {0}§7。",
             "§7Decreases the mana cost of {pet}§7, {pet2}§7, {mob}§7 and {item} §7by {0}§7.": "§7{pet}§7、{pet2}§7、{mob}§7與{item} §7的魔力消耗減少 {0}§7。",
-            "{boss}§c's {stats} §7reduction is {0} §7less effective against you.": "{boss}<1>的</1>{stats} 削減對你的效果降低 {0}。",
+            "{boss}§c's {stats} §7reduction is {0} §7less effective against you.": "{boss}的{stats} <1>削減對你的效果降低</1> {0}<2>。</2>",
             "Gain {0} {1} XP against Spiders.": "§7對蜘蛛作戰時獲得 {0} {1} 經驗。"
           },
           "Tiger": {
@@ -3322,7 +3322,7 @@
         },
 
         "Pet Item": {
-          "§aPet Items §7can boost pets in many powerful ways! A pet can only hold one §aPet Item§7, but you can §eswap §7it at any time!": "<1>寵物道具</1>可以透過千奇百種強大的方式強化你的寵物！一個寵物同時只能持有一件<2>寵物道具</2>，但你可以隨時切換它們！",
+          "§aPet Items §7can boost pets in many powerful ways! A pet can only hold one §aPet Item§7, but you can §eswap §7it at any time!": "寵物道具<1>可以透過千奇百種強大的方式強化你的寵物！一個寵物同時只能持有一件</1>寵物道具<1>，但你可以隨時切換它們！</1>",
           "The pet must be visible to apply the item!": "寵物必須為可視狀態才能應用道具！",
 
           "Can be applied to {pet} pets. Grants {0} {stats} when getting a combo of {1} or above.": "可套用於{pet}寵物。當擊殺連段達到 {1} 或以上時，獲得 {0} {stats}。"
@@ -3514,7 +3514,7 @@
         "§7Ability to gain §bBits§7!": "賺取 <1>Bits</1> 的能力！",
         "{0}{#} on all §3Wisdom §7stats": "{0}{#} §7所有§3智慧§7數值",
         "§7Keep §6coins §7on death": "死亡時保留<1>遊戲幣</1>",
-        "§ePermafly §7on private islands and gardens": "在個人島嶼和花園時可以<1>無限飛行</1>",
+        "§ePermafly §7on private islands and gardens": "<1>在個人島嶼和花園時可以</1>無限飛行",
         "§7Quick access to some menus using their respective commands:": "可以使用對應的指令快捷開啟各種介面：",
         "and {command}": "和 {command}",
         "§7Sell items directly to the trades and cookie menu": "可在交易或餅乾介面直接販賣物品",
@@ -3581,8 +3581,8 @@
         "Weather Guide": {
           "Some islands can be affected by §bweather§7, which grants §abonus stats §7and §dperks §7to everyone on the island!": "有些島嶼會受到<1>天氣</1>影響，這能使在島嶼上的所有人獲得額外數值以及特殊加成！",
           "There are two types of §bweather§7:": "<1>天氣</1>總共分成兩種類型：",
-          "§6Mild §7weather occurs after {0} minutes of clear skies.": "<1>每度過</1> {0} <1>分鐘的晴天後，會迎來一次溫和</1>天氣。",
-          "§cEXTREME §7weather replaces every {0}§ard §7instance of §6mild §7weather.": "<2>第</2>{0}<2>次</2>的<3>溫和</3>天氣會被替代為<1>極端</1>天氣。",
+          "§6Mild §7weather occurs after {0} minutes of clear skies.": "每度過 {0} 分鐘的晴天後，會迎來一次溫和<1>天氣。</1>",
+          "§cEXTREME §7weather replaces every {0}§ard §7instance of §6mild §7weather.": "<2>第</2>{0}<2>次</2><1>的</1><4>溫和</4><3>天氣會被替代為</3>極端<5>天氣。</5>",
 
           "View the various §bweather conditions §7that can affect the {island}.": "查看會出現在{island}的各種<1>天氣狀況</1>。",
           "View the various §bweather conditions §7that can affect the {area}.": "查看會出現在{area}的各種<1>天氣狀況</1>。",
@@ -3596,9 +3596,9 @@
           "Gain {0} more {resource}": "額外獲得 {0} {resource}",
           "§aRain Slimes §7spawn around the island": "島嶼上會開始生成雨萊姆",
           "§aToxic Rain Slimes §7spawn around the island": "島嶼上會開始生成劇毒雨萊姆",
-          "§eSuperior Dragons §7are {0} more likely to spawn": "<1>菁英巨龍</1>的出線機率提升 {0}",
-          "§6Trophy Fish §7are {0} §7more likely to be §6§lGOLD §r§7or §b§lDIAMOND": "<1>獎盃魚</1>為<2>黃金</2>或<3>鑽石</3>的機率提升 {0}",
-          "§2Trophy Frogs §7are {0} §7more likely to be §6§lGOLD §r§7or §b§lDIAMOND": "<1>獎盃蛙</1>為<2>黃金</2>或<3>鑽石</3>的機率提升 {0}",
+          "§eSuperior Dragons §7are {0} more likely to spawn": "菁英巨龍<1>的出線機率提升</1> {0}",
+          "§6Trophy Fish §7are {0} §7more likely to be §6§lGOLD §r§7or §b§lDIAMOND": "獎盃魚<1>為</1><3>黃金</3><2>或</2><5>鑽石</5><4>的機率提升</4> {0}",
+          "§2Trophy Frogs §7are {0} §7more likely to be §6§lGOLD §r§7or §b§lDIAMOND": "獎盃蛙<1>為</1><3>黃金</3><1>或</1><5>鑽石</5><1>的機率提升</1> {0}",
           "Gain a {0} chance to catch {1} pieces of §2Junk §7at once!": "有 {0} 的機率一次釣上 {1} 件<1>廢品</1>！",
 
           "Configure which §bweather you want {npc} to notify you about.": "管理你想要{npc}通知你的天氣。",
