@@ -8,7 +8,7 @@
   "ignore_case": [],
 
   "_comment_protect": "必須整段視為字面文字的詞組；任何佔位符都不能在其內部觸發。",
-  "protect": ["Healing Aura", "Upgrade Stone", "Obsidian Skin", "Campfire Adept Badge", "Campfire Initiate Badge", "Hitman Egg", "Farming Experience", "Mining Experience", "Combat Experience", "Foraging Experience", "Fishing Experience", "Hunting Experience", "Garden Experience", "Hunting XP", "Fishing Bag", "Foraging Level Cap", "Power Stone", "Chocolate Rabbit", "Wisp's Ice-Flavored Water", "Bingo Profile", "Bingo event"],
+  "protect": ["Healing Aura", "Upgrade Stone", "Obsidian Skin", "Campfire Adept Badge", "Campfire Initiate Badge", "Hitman Egg", "Farming Experience", "Mining Experience", "Combat Experience", "Foraging Experience", "Fishing Experience", "Hunting Experience", "Garden Experience", "Hunting XP", "Fishing Bag", "Foraging Level Cap", "Power Stone", "Chocolate Rabbit", "Wisp's Ice-Flavored Water", "Bingo Profile", "Bingo event", "[VIP] Perks", "[VIP+] Perks", "[MVP] Perks", "[MVP+] Perks", "[MVP++] Perks", "[MVP++] rank"],
 
   "_comment_group_priority": "兩個 placeholders 群組搶到完全相同的一段文字時的勝負順序；未列出的群組排在所有列出的之後。空陣列＝維持今天的行為（依 JSON 宣告順序）。用 K dump 的 [keydiff:group_priority] 預覽再決定要不要填。",
   "group_priority": [],
@@ -18,6 +18,9 @@
 
   "_comment_item_modifiers": "開著時，{item} 會連同緊接在前面的一個已知重鑄詞（vocab.json 的 reforges，大小寫一致、完整單字、中間只隔一個空格）、再前面的標記（「⚚ 」「✿ 」或私用區圖示 U+E068 加一個空格），以及緊接在後面的「空格＋✦✪➊➋➌➍➎」一起併進同一個 {item}。所以「Helmet: Ancient Hot Terror Helmet ✦」的 key 是「Helmet: {item}」，而不是「Helmet: Ancient {item} {#}」。顯示時重鑄詞和物品名之間加一個空格（跟第一行物品名稱一致），符號保留原本的顏色。重鑄詞不在表裡、或那段文字已被別的 span 佔走時，不延伸。一般標點不會被吃進去。關掉就回到改之前的 key（逐位元組相同），只改表就能退回。",
   "item_modifiers": true,
+
+  "_comment_rank_tagged_players": "開著時，階級標籤（[VIP]、[VIP+]、[MVP]、[MVP+]、[MVP++]、[YOUTUBE]、[ADMIN]、[GM]、[MOD]、[HELPER]、[STAFF]、[PIG+++]、[OWNER]）後面剛好隔一個空格的使用者名稱，一律當成 {player}，不需要玩家在線上；前面緊接的等級或階級標籤一起併進去，原樣顯示並保留顏色。有階級標籤就是證據，所以名字跟詞表的詞相同也算玩家。只認這份清單，[NPC] 之類的標籤不受影響；後面沒接名字的標籤（Requires [MVP+]）也不動。關掉就回到改之前的 key（逐位元組相同），只改表就能退回。",
+  "rank_tagged_players": true,
 
   "_comment_legacy_keys": "Phase 4 改變了 key 的算法（某些符號改回字面文字、圖示改成 {#}），而翻譯表裡的舊 key 沒有記錄每個 {n} 原本是什麼，所以無法直接改寫。開著時，用新規則查不到的行會再用舊規則算一次 key 去查，舊翻譯照常生效；每次靠舊 key 命中都會記錄到 missing/legacy.json（需開啟錄製），之後用那些記錄把條目自動遷移成新 key。等 legacy.json 長期都沒有新記錄、所有條目都遷移完，再關掉。",
   "legacy_keys": true,
