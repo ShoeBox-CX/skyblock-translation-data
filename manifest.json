@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-03T16:33:00Z",
-  "notice": "{item} absorbs a reforge word and the star symbols around it",
+  "generated": "2026-12-03T16:45:26Z",
+  "notice": "Translate the profile and loadout menus' skill, pet and age lines",
   "files": {
     "vocab.json": {"sha256": "e516678f6a58a44223a5bc2dabe21976364dae47233aff7ce13adba668252f74", "size": 349236},
-    "engine.json": {"sha256": "6dcd45e3a8ee945d930e96cc9cb2412cdfd58bb46cfdb00f1d871d900edc27a9", "size": 5503},
+    "engine.json": {"sha256": "2095799ca78bd3796c3b736f7aff0b6e8cbc9e68c2ec8dfbf34562e541b976fc", "size": 5535},
     "tooltips.json": {"sha256": "00c33731b675e8d27d9ec51bf31fdc9adf56096337c76447d29371ff7e3a7da4", "size": 320931},
     "guiname.json": {"sha256": "d4d0b66720374eb592e0664dedb6bdeb1fb5e465297b3807fe9a983a934d3b86", "size": 6649},
     "uiname.json": {"sha256": "12fa60d69a92bdd10ebb87038dea31fdcea7d384acd3d1c1d0d5ee9fa26c9b79", "size": 16377},
