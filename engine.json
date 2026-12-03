@@ -16,6 +16,9 @@
   "_comment_group_specificity": "兩個 placeholders 群組的來源路徑有包含關係時（例如 itemNames.Reforge Stone 在 itemNames 底下），同時屬於兩者的詞由「窄的」那個贏，與 JSON 宣告順序無關。這是結構推導出來的答案，不需要宣告。目前開啟（2026-11-24，Phase 4.5）：同時屬於 item 與 reforge.stone 的 87 個鍛造石名稱改由 {reforge.stone} 認領。既有的 {item} key 不受影響——查不到時重試會否決 {reforge.stone}，讓 {item} 接手。關掉會讓 {reforge.stone} 再次永遠搶不贏 {item}。用 K dump 的 [keydiff:group_specificity] 可預覽影響。",
   "group_specificity": true,
 
+  "_comment_item_modifiers": "開著時，{item} 會連同緊接在前面的一個已知重鑄詞（vocab.json 的 reforges，大小寫一致、完整單字、中間只隔一個空格）、再前面的標記（「⚚ 」「✿ 」或私用區圖示 U+E068 加一個空格），以及緊接在後面的「空格＋✦✪➊➋➌➍➎」一起併進同一個 {item}。所以「Helmet: Ancient Hot Terror Helmet ✦」的 key 是「Helmet: {item}」，而不是「Helmet: Ancient {item} {#}」。顯示時重鑄詞和物品名之間加一個空格（跟第一行物品名稱一致），符號保留原本的顏色。重鑄詞不在表裡、或那段文字已被別的 span 佔走時，不延伸。一般標點不會被吃進去。關掉就回到改之前的 key（逐位元組相同），只改表就能退回。",
+  "item_modifiers": true,
+
   "_comment_legacy_keys": "Phase 4 改變了 key 的算法（某些符號改回字面文字、圖示改成 {#}），而翻譯表裡的舊 key 沒有記錄每個 {n} 原本是什麼，所以無法直接改寫。開著時，用新規則查不到的行會再用舊規則算一次 key 去查，舊翻譯照常生效；每次靠舊 key 命中都會記錄到 missing/legacy.json（需開啟錄製），之後用那些記錄把條目自動遷移成新 key。等 legacy.json 長期都沒有新記錄、所有條目都遷移完，再關掉。",
   "legacy_keys": true,
 
