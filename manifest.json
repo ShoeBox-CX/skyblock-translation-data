@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-04T02:05:39Z",
-  "notice": "Stop reading the word \"Pet\" as an {item}",
+  "generated": "2026-12-04T02:34:59Z",
+  "notice": "One-word enchantment names need evidence to be {enchantment}",
   "files": {
     "vocab.json": {"sha256": "ad02155892ab9c4246767f292a5713b525b5b4844d8b2a390a835c4790627360", "size": 349213},
-    "engine.json": {"sha256": "9d684af010b04793dbd2841d4aa003765172b143e4a1157a0883bf978be1568f", "size": 6310},
+    "engine.json": {"sha256": "e5c105f9d043239c291a9b983b9ef352089cebb602589e119bf7390c998f07ff", "size": 7449},
     "tooltips.json": {"sha256": "11319527d91421a7de0fb6e913fb76a3d4c8829a1c4eb50f09811a8dd8d9249b", "size": 320925},
     "guiname.json": {"sha256": "d4d0b66720374eb592e0664dedb6bdeb1fb5e465297b3807fe9a983a934d3b86", "size": 6649},
     "uiname.json": {"sha256": "c98823c49484e6b8cf8dfb3ffdb723bd59789f9e21b43ae695793c31f9e237ba", "size": 16398},

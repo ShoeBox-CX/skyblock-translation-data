@@ -22,6 +22,9 @@
   "_comment_rank_tagged_players": "開著時，階級標籤（[VIP]、[VIP+]、[MVP]、[MVP+]、[MVP++]、[YOUTUBE]、[ADMIN]、[GM]、[MOD]、[HELPER]、[STAFF]、[PIG+++]、[OWNER]）後面剛好隔一個空格的使用者名稱，一律當成 {player}，不需要玩家在線上；前面緊接的等級或階級標籤一起併進去，原樣顯示並保留顏色。有階級標籤就是證據，所以名字跟詞表的詞相同也算玩家。只認這份清單，[NPC] 之類的標籤不受影響；後面沒接名字的標籤（Requires [MVP+]）也不動。關掉就回到改之前的 key（逐位元組相同），只改表就能退回。",
   "rank_tagged_players": true,
 
+  "_comment_enchantment_evidence": "開著時，附魔名稱裡「單字」的（名稱沒有空格也沒有連字號，例如 Power、Luck、Punch、Growth、Sharpness）要有證據才算 {enchantment}，否則留在 key 裡當一般文字（其他群組照原本的規則照樣可以抓）。證據任一條成立即可，都看原文：1. 後面接空白再接羅馬數字或阿拉伯數字（Sharpness VII、Sharpness 5；中間隔冒號不算）；2. 整行只有這個名稱（前後的空白、項目符號、圖示不算）；3. 後面緊接 Enchantment、enchantment、Enchantments、enchantments 或小寫的 level；4. 在兩個以上附魔名稱用「, 」「 and 」「, and 」「 or 」連成的列舉裡（串裡有任何一個不是附魔就不算）。兩個字以上的名稱（Ultimate Wise、Turbo-Wheat）不受影響。只管算 key：template-first 照舊可以用任何附魔名稱填表裡既有範本的空格（表裡的範本本身就是證據），所以錯的舊範本要從表裡改掉。關掉就回到改之前的 key（逐位元組相同），只改表就能退回。",
+  "enchantment_evidence": true,
+
   "_comment_legacy_keys": "Phase 4 改變了 key 的算法（某些符號改回字面文字、圖示改成 {#}），而翻譯表裡的舊 key 沒有記錄每個 {n} 原本是什麼，所以無法直接改寫。開著時，用新規則查不到的行會再用舊規則算一次 key 去查，舊翻譯照常生效；每次靠舊 key 命中都會記錄到 missing/legacy.json（需開啟錄製），之後用那些記錄把條目自動遷移成新 key。等 legacy.json 長期都沒有新記錄、所有條目都遷移完，再關掉。",
   "legacy_keys": true,
 
