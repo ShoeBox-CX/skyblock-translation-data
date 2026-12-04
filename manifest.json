@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-04T02:34:59Z",
-  "notice": "One-word enchantment names need evidence to be {enchantment}",
+  "generated": "2026-12-04T05:12:46Z",
+  "notice": "Replace wrong {enchantment} templates with literal keys",
   "files": {
     "vocab.json": {"sha256": "ad02155892ab9c4246767f292a5713b525b5b4844d8b2a390a835c4790627360", "size": 349213},
     "engine.json": {"sha256": "e5c105f9d043239c291a9b983b9ef352089cebb602589e119bf7390c998f07ff", "size": 7449},
-    "tooltips.json": {"sha256": "11319527d91421a7de0fb6e913fb76a3d4c8829a1c4eb50f09811a8dd8d9249b", "size": 320925},
-    "guiname.json": {"sha256": "d4d0b66720374eb592e0664dedb6bdeb1fb5e465297b3807fe9a983a934d3b86", "size": 6649},
-    "uiname.json": {"sha256": "c98823c49484e6b8cf8dfb3ffdb723bd59789f9e21b43ae695793c31f9e237ba", "size": 16398},
+    "tooltips.json": {"sha256": "0819c205065589febb44fe0a80f9aecb4463f5efeb1f222ee040cfeff3bcceb4", "size": 320892},
+    "guiname.json": {"sha256": "7e10cb460e581dfc1583c5c599901ef9bdbb0719825b528077c19ed6b9cbdc49", "size": 6635},
+    "uiname.json": {"sha256": "f765cc473c442ca6830f90c1deea4edbd418d8a8b0c03070569bc50d72b8a494", "size": 16385},
     "holograms.json": {"sha256": "dda909507a72787640b033db60e04c91750974697e87cd86b691e52e41c4ea22", "size": 6631},
     "scoreboard.json": {"sha256": "e77be25d2bab2f42adc3e0bb4a5814d77f5907bb6a87ffedc1f1f352813d293b", "size": 3051},
     "chat.json": {"sha256": "8f7122bf7b4d6b02cc99084b6998c191eb5239aa867249994d2b19385162b97c", "size": 38182},

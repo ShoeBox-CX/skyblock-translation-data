@@ -1764,7 +1764,7 @@
             "You can Syphon this shard from your §aHunting Box§7.": "你可以透過§a狩獵盒§7吸收這個碎片。",
 
             "This is where all your Shards are stored!": "這是儲存你所有碎片的地方",
-            "From here you can {enchantment} shards, or turn them into items!": "你可以在這裡吸收碎片，或將其轉換成物品形式！",
+            "From here you can Syphon shards, or turn them into items!": "你可以在這裡吸收碎片，或將其轉換成物品形式！",
             "Shards: {0}": "碎片種類數：{0}",
 
             "Owned: {0}§b Shard": "擁有：{0}§b 個碎片",
@@ -3480,8 +3480,8 @@
         "View the message from ability cooldowns.": "查看技能冷卻訊息。",
         "{stats} Chat": "{stats}觸發訊息",
         "View the {stats} message when mining.": "挖掘時顯示{stats}觸發的訊息。",
-        "{enchantment} Chat": "{enchantment}觸發訊息",
-        "View the {enchantment} message when mining.": "挖掘時顯示{enchantment}觸發的訊息。",
+        "Compact Chat": "壓縮觸發訊息",
+        "View the Compact message when mining.": "挖掘時顯示壓縮觸發的訊息。",
         "Auto-Recombobulator Chat": "自動重組器觸發訊息",
         "Receive chat messages when your Auto-recombobulator triggers.": "當你的自動重組器觸發時接獲聊天室訊息。",
         "Sack Notifications": "囊袋通知",
