@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-04T05:12:46Z",
-  "notice": "Replace wrong {enchantment} templates with literal keys",
+  "generated": "2026-12-04T06:06:32Z",
+  "notice": "Protect 48 multi-word names and migrate the tables to their literal keys",
   "files": {
     "vocab.json": {"sha256": "ad02155892ab9c4246767f292a5713b525b5b4844d8b2a390a835c4790627360", "size": 349213},
-    "engine.json": {"sha256": "e5c105f9d043239c291a9b983b9ef352089cebb602589e119bf7390c998f07ff", "size": 7449},
-    "tooltips.json": {"sha256": "0819c205065589febb44fe0a80f9aecb4463f5efeb1f222ee040cfeff3bcceb4", "size": 320892},
+    "engine.json": {"sha256": "39fc9c5c1397174a4c4b732674d7ad388c028ca140519e350c8e279f71ff0c78", "size": 8284},
+    "tooltips.json": {"sha256": "bfbe576b8a4c3d11710747c37b465e8b27fdb1364a427c398c458c5ba2b85d45", "size": 319468},
     "guiname.json": {"sha256": "7e10cb460e581dfc1583c5c599901ef9bdbb0719825b528077c19ed6b9cbdc49", "size": 6635},
     "uiname.json": {"sha256": "f765cc473c442ca6830f90c1deea4edbd418d8a8b0c03070569bc50d72b8a494", "size": 16385},
     "holograms.json": {"sha256": "dda909507a72787640b033db60e04c91750974697e87cd86b691e52e41c4ea22", "size": 6631},

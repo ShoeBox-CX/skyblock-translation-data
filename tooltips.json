@@ -408,7 +408,6 @@
       "§8§oA man, who knows not where he is nor where he has been, reaches into his pocket.": "一個不知身在何處、也不知自己曾去過何方的男人，將手伸進了口袋。",
       "§8§oA very strange find once found inside the carcass of a {mob}§8§o. It seems like they enjoy a snack that is out of this world from time to time.": "曾在一具{mob}的屍骸中發現的怪異之物。看來牠們偶爾也會享用一些來自異世界的點心。",
       "§8§oAs light as a feather, and you can almost see through it. Some people say looking at it for too long can change your personality.": "輕如羽毛，幾乎能一眼看穿。有人說盯著它太久會改變你的性格。",
-      "§8§oCan be used with {pet}§8§o Slayer daggers.": "可與{pet}獵殺匕首搭配使用。",
       "§8§oDragons rarely use their claws. They should.": "巨龍很少使用牠們的爪子。牠們應該要用的。",
       "§8§oExtremely rare stone, only found in the {island}§8§o.": "極為稀有的石頭，只能在{island}中尋得。",
       "§8§oFangs! Very menacing.": "尖牙！非常嚇人。",
@@ -666,7 +665,6 @@
     "§7Increases ability damage by {0}§7.": "§7技能傷害提升 {0}§7。",
     "§7Increases the chance to find candy during the {event} §7by {0}§7.": "§7在{event}§7期間找到糖果的機率提升 {0}§7。",
     "§7Increases the odds of finding §2Seasonings §7by {0}§7.": "找到<1>佐料</1>的機率提升 {0}。",
-    "§7Increases your chances of finding §6Golden Goblins §7and {collections_res}§b Goblins §7while mining by {0}§7.": "挖掘時找到<1>黃金哥布林</1>與{collections_res}<2>哥布林</2>的機率提升 {0}。",
     "§7Increase the enchantment effects of {enchantment}§7, {enchantment2}§7 and {enchantment3} §7by {0} §7level.": "§7{enchantment}§7、{enchantment2}§7與{enchantment3} §7的附魔效果提升 {0} §7級。",
     "§7When killing an enemy, you have a {0}§7 chance to cocoon them! Cocooned enemies will quickly hatch, and can be killed again. §8(Cannot trigger in Dungeons, {pet}§8, or on Bosses).": "§7擊殺敵人時，有 {0}§7 機率將其化為繭！被化繭的敵人會迅速孵化，並可再次被擊殺。§8（無法在地下城、{pet}§8 或首領身上觸發）。",
     "§7Fart when you sneak. Reduces your {stats} §7by {0} §7for {timer} §7but grants {1} {stats2} §7for {timer2} §7and {2} §7mana. Requires at least {3} {stats3} §7to activate.": "§7潛行時放屁。你的{stats} §7降低 {0}§7，持續 {timer}§7，但獲得 {1} {stats2}§7，持續 {timer2}§7，並獲得 {2} §7魔力。需要至少 {3} {stats3} §7才能觸發。",
@@ -2964,7 +2962,6 @@
           },
           "Glacite Golem": {
             "§7Every {0}§7 pet levels, you gain {1}{stats} §7and {2}{stats2}§7.": "每 {0} 級寵物等級，獲得 {1}{stats} 和 {2}{stats2}。",
-            "§7Gain {0} {stats} §7for every {power} §bCorpse §7you\u0027ve looted in the current {island}§7.": "§7在當前{island}§7中每搜刮一具{power}§b屍體§7，獲得 {0} {stats}§7。",
             "§7Gain {0} §7more {powder} §7from most sources.": "§7從大多數來源獲得的{powder}§7增加 {0}§7。",
             "§7Gain {0} {stats} §7while in the {island}§7.": "§7在{island}§7時，獲得 {0} {stats}§7。"
           },
@@ -3062,12 +3059,9 @@
           },
           "Griffin": {
             "§7Increases the pet's {stats} §7by {0}§7.": "寵物的{stats} 提升 {0}。",
-            "§7Grants {0}{stats} §7on {pet} §eBurrows §7for each burrow excavated in your current chain.": "在當前地洞鏈中每挖掘一個地洞，於{pet} <1>地洞</1>獲得 {0}{stats}。",
-            "§7Grants {0}{stats} §7on {pet} §eBurrows§7.": "於{pet} <1>地洞</1>獲得 {0}{stats}。",
             "§7Grants {0}{stats} §7on {mob_type} §7mobs.": "對{mob_type} 怪物獲得 {0}{stats}。",
             "§7Grants {0} §7more §6Coins §7from killing {mob_type} §7mobs.": "擊殺{mob_type} 怪物獲得的<1>遊戲幣</1>增加 {0}。",
-            "§7Gain {0} {stats} §7when above {1} {stats2}§7.": "當{stats2}高於 {1} 時，獲得 {0} {stats}。",
-            "{0} §7types of {mob_type} §7mobs can spawn from {pet}§e Burrows§7. Their stats scale with your {pet2}’§7s rarity.": "{pet}<1>地洞</1>可生成 {0} 種{mob_type} 怪物。其數值隨你的{pet2}的稀有度而提升。"
+            "§7Gain {0} {stats} §7when above {1} {stats2}§7.": "當{stats2}高於 {1} 時，獲得 {0} {stats}。"
           },
           "Horse": {
             "§7After falling {0}§7 or more blocks, absorb your fall damage and deal {1} §7of your weapon's {stats}§7 for every block fallen to mobs within {2} §7blocks.": "§7墜落 {0}§7 格以上後，吸收你所受的墜落傷害，並依墜落的每一格，對 {2} §7格內的怪物造成你武器 {1} §7的{stats}§7。",
@@ -3212,8 +3206,7 @@
           },
           "Ammonite": {
             "§7Each Mining and Fishing level grants {0}{stats}§7, {1}{stats2} §7and {2}{stats3}§7.": "§7每一級挖掘與釣魚等級給予 {0}{stats}§7、{1}{stats2} §7和 {2}{stats3}§7。",
-            "§7Grants {0}{stats} §7to your pet for each §5Heart of the {area} §7level.": "§7每一級§5{area}之心§7，給予你的寵物 {0}{stats}§7。",
-            "§7Grants {0}{stats} §7for each §5Heart of the {area} §7level while in the {island}§7.": "§7在{island}§7時，每一級§5{area}之心§7給予 {0}{stats}§7。",
+            "§7Grants {0}{stats} §7for each §5Heart of the Mountain §7level while in the {island}§7.": "§7在{island}§7時，每一級§5礦山之心§7給予 {0}{stats}§7。",
             "§7Grants {0}{stats} §7to Drills.": "§7為鑽頭增加 {0}{stats}§7。",
             "§7You gain a good chance to fish up an {mob} §3Sea Creature§7. You and other nearby fishers gain {0}{stats}§7. §8Up to {1}{#}§8 from buckets!": "§7你有很高的機率釣起{mob} §3海怪§7。你與附近其他釣魚的玩家獲得 {0}{stats}§7。 §8由水桶提供，上限 {1}{#}§8！"
           },
@@ -3274,8 +3267,7 @@
           },
           "Jellyfish": {
             "§7While in dungeons, for every {0} §cHP §7you heal teammates the cooldown of {item} §7is reduced by {timer}§7, up to {timer2}§7.": "§7在地下城中，你每為隊友治療 {0} §cHP§7，{item} §7的冷卻時間就縮短 {timer}§7，最多 {timer2}§7。",
-            "§7While in dungeons, increase the effectiveness of Dungeon Potions by {0}§7.": "§7在地下城中，地下城藥水的效果提升 {0}§7。",
-            "§7While in dungeons, reduces the mana cost of {enchantment}§7 Orbs by {0}§7.": "§7在地下城中，{enchantment}§7 之球的魔力消耗減少 {0}§7。"
+            "§7While in dungeons, increase the effectiveness of Dungeon Potions by {0}§7.": "§7在地下城中，地下城藥水的效果提升 {0}§7。"
           },
           "Parrot": {
             "§7Adds {0} §7levels to intimidation accessories": "§7為威嚇類飾品增加 {0} §7個等級",
@@ -3487,7 +3479,7 @@
         "Sack Notifications": "囊袋通知",
         "When enabled, items added to and removed from your Sacks will be displayed in chat.": "啟用時，囊袋的物品添加或移出紀錄會顯示在聊天室。",
         "Fire Sale Notifications": "Fire Sale 通知",
-        "When enabled, you will occasionally be notified of active Fire Sales outside of the {island}.": "啟用時，當你在{island}外，會偶爾收到當前 Fire Sales 的廣告通知。",
+        "When enabled, you will occasionally be notified of active Fire Sales outside of the {island}.": "啟用時，當你在{island}外，會偶爾收到當前限時特賣的廣告通知。",
 
         "Edit settings regarding third-party access to your SkyBlock profile.": "編輯有關第三方程式存取你 SkyBlock 檔案的設定。",
         "The Hypixel API lets apps and websites display your player info and games progress.": "Hypixel API 使應用程式以及網站可以顯示你的玩家資訊以及遊戲進度。",
