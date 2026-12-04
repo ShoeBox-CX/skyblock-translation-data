@@ -2386,7 +2386,7 @@
           "Skill": "技能",
 
           "This pet is currently gaining {0} of your equipped pet's Exp.": "這隻寵物目前能獲得你裝備寵物 {0} 的經驗值。",
-          "This pet is currently gaining {0} of your equipped pet's Exp, boosted by its {item} item!": "這隻寵物目前能獲得你裝備寵物 {0} 的經驗值，該數值有受到{item}道具影響！",
+          "This pet is currently gaining {0} of your equipped pet's Exp, boosted by its Pet item!": "這隻寵物目前能獲得你裝備寵物 {0} 的經驗值，該數值有受到寵物道具影響！",
           "Enabled by a Mayor {npc} perk.": "透過{npc}市長的政見啟用。"
         },
         "Pet Tips": {
@@ -3047,7 +3047,7 @@
           "Golden Dragon": {
             "Increases all pet stats by {0}.": "所有寵物數值提升 {0}。",
             "§7Grants {0}{stats} §7and {1}{stats2} §7to your pet for each digit in your §6Gold Collection§7. §8(Max {2}§8 collection)": "§7你的§6黃金收藏§7每有一位數，即給予你的寵物 {0}{stats} §7和 {1}{stats2}§7。 §8（收藏上限 {2}§8）",
-            "§7If you own a level {0} {pet}§7, gain {1}§6 coins §7per monster kill for every other unique maxed Combat {item}§7 that you own.": "§7若你擁有等級 {0} 的{pet}§7，你每擁有一件其他不重複的滿級戰鬥{item}§7，每擊殺一隻怪物即獲得 {1}§6 遊戲幣§7。",
+            "§7If you own a level {0} {pet}§7, gain {1}§6 coins §7per monster kill for every other unique maxed Combat Pet§7 that you own.": "§7若你擁有等級 {0} 的{pet}§7，你每擁有一件其他不重複的滿級戰鬥寵物§7，每擊殺一隻怪物即獲得 {1}§6 遊戲幣§7。",
             "§7Gain {0} §7damage for every million coins in your bank. §8(Max {1}§8)": "§7銀行中每有一百萬遊戲幣，獲得 {0} §7傷害。 §8（上限 {1}§8）",
             "§7Increase the potency of {item}§7 and {item2}§6's §5Greed Ability §7by {0}§7.": "§7{item}§7 與{item2}§6的§5貪婪技能§7效力提升 {0}§7。",
             "§7Grants {0}{stats} §7per {1}{stats2}§7. §8(Max {2}§8)": "§7每 {1}{stats2}§7，獲得 {0}{stats}§7。 §8（上限 {2}§8）"

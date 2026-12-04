@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-03T17:15:34Z",
-  "notice": "Translate the loadout menu's Favored Bait row",
+  "generated": "2026-12-04T02:05:39Z",
+  "notice": "Stop reading the word \"Pet\" as an {item}",
   "files": {
-    "vocab.json": {"sha256": "e516678f6a58a44223a5bc2dabe21976364dae47233aff7ce13adba668252f74", "size": 349236},
+    "vocab.json": {"sha256": "ad02155892ab9c4246767f292a5713b525b5b4844d8b2a390a835c4790627360", "size": 349213},
     "engine.json": {"sha256": "9d684af010b04793dbd2841d4aa003765172b143e4a1157a0883bf978be1568f", "size": 6310},
-    "tooltips.json": {"sha256": "00c33731b675e8d27d9ec51bf31fdc9adf56096337c76447d29371ff7e3a7da4", "size": 320931},
+    "tooltips.json": {"sha256": "11319527d91421a7de0fb6e913fb76a3d4c8829a1c4eb50f09811a8dd8d9249b", "size": 320925},
     "guiname.json": {"sha256": "d4d0b66720374eb592e0664dedb6bdeb1fb5e465297b3807fe9a983a934d3b86", "size": 6649},
-    "uiname.json": {"sha256": "12fa60d69a92bdd10ebb87038dea31fdcea7d384acd3d1c1d0d5ee9fa26c9b79", "size": 16377},
+    "uiname.json": {"sha256": "c98823c49484e6b8cf8dfb3ffdb723bd59789f9e21b43ae695793c31f9e237ba", "size": 16398},
     "holograms.json": {"sha256": "dda909507a72787640b033db60e04c91750974697e87cd86b691e52e41c4ea22", "size": 6631},
     "scoreboard.json": {"sha256": "e77be25d2bab2f42adc3e0bb4a5814d77f5907bb6a87ffedc1f1f352813d293b", "size": 3051},
     "chat.json": {"sha256": "8f7122bf7b4d6b02cc99084b6998c191eb5239aa867249994d2b19385162b97c", "size": 38182},
