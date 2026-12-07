@@ -31,8 +31,6 @@
   "_comment_sentence_bounded_lookup": "開著時，說明文字的查表只在同一個句子裡合併行，不會把兩句併成一個 key（句子邊界由 SentenceBreaks 判斷）。預設關閉；目前只給離線記錄用（-Dsbt.sentenceBoundedLookup=true）。",
   "sentence_bounded_lookup": true,
 
-  "group_numbers": false,
-
   "highlight_spans": false,
 
   "auto_stats": true,
@@ -54,8 +52,6 @@
   "base_color_prefer": [],
 
   "base_colors": {},
-
-  "icon_stats_include_item_only": false,
 
   "literal_symbols": ["—", "–", "…", "‘", "’", "“", "”", "™", "©", "&", "/", "[", "]"],
 
