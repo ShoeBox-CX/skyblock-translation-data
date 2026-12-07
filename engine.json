@@ -28,6 +28,9 @@
   "_comment_legacy_keys": "Phase 4 改變了 key 的算法（某些符號改回字面文字、圖示改成 {#}），而翻譯表裡的舊 key 沒有記錄每個 {n} 原本是什麼，所以無法直接改寫。開著時，用新規則查不到的行會再用舊規則算一次 key 去查，舊翻譯照常生效；每次靠舊 key 命中都會記錄到 missing/legacy.json（需開啟錄製），之後用那些記錄把條目自動遷移成新 key。等 legacy.json 長期都沒有新記錄、所有條目都遷移完，再關掉。",
   "legacy_keys": true,
 
+  "_comment_raw_key_lookup": "開著時，每個查表的地方先用 raw key 查一次（名稱和符號照原文寫，只把數字、倒數計時、玩家名字、指令、羅馬數字、「符號＋屬性名」和可點擊按鈕換成佔位符；見 docs/placeholders.md「Raw key」），查不到再走原本的流程。第一次上線的保險，遊戲內確認沒問題後會拿掉。關掉就回到改之前的行為；漏翻記錄和擷取裡的 raw_key 不受影響，一律照記。",
+  "raw_key_lookup": true,
+
   "_comment_sentence_bounded_lookup": "開著時，說明文字的查表只在同一個句子裡合併行，不會把兩句併成一個 key（句子邊界由 SentenceBreaks 判斷）。預設關閉；目前只給離線記錄用（-Dsbt.sentenceBoundedLookup=true）。",
   "sentence_bounded_lookup": true,
 
