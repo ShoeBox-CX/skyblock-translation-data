@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-07T10:26:36Z",
-  "notice": "Key a stray § as literal text instead of an icon",
+  "generated": "2026-12-08T06:30:26Z",
+  "notice": "/missing-translate: outsource packs to Antigravity",
   "files": {
     "vocab.json": {"sha256": "ad02155892ab9c4246767f292a5713b525b5b4844d8b2a390a835c4790627360", "size": 349213},
     "engine.json": {"sha256": "685eabd342660e5370a3e4adee5a05866b20596d129adc3c6bb704b9e21312fb", "size": 8744},
-    "tooltips.json": {"sha256": "0f8bd8fb6856f020dc8ec8c8f9e5366fd9b362bc3b35a3678e7762c37bba0d18", "size": 319478},
+    "tooltips.json": {"sha256": "4c41c1620a5fe0ea8389c00b19df2774d2cea147ce35736260ad70f2c59a287c", "size": 319478},
     "guiname.json": {"sha256": "7e10cb460e581dfc1583c5c599901ef9bdbb0719825b528077c19ed6b9cbdc49", "size": 6635},
     "uiname.json": {"sha256": "f765cc473c442ca6830f90c1deea4edbd418d8a8b0c03070569bc50d72b8a494", "size": 16385},
     "holograms.json": {"sha256": "dda909507a72787640b033db60e04c91750974697e87cd86b691e52e41c4ea22", "size": 6631},

@@ -659,7 +659,7 @@
     "§7Every {0}§cth §7melee hit on an enemy deals {1} §7damage.": "§7每第 {0} 次近戰攻擊敵人時，造成 {1} 傷害。",
     "§7Each unique §cLava Sea Creature §7killed with this rod in your inventory reduces their {stats} §7when fished by {0}§7. §8Capped at {1}§8 health.": "§7當此釣竿在物品欄時，擊殺每一種§c熔岩海怪§7會使牠們後續被釣上的 {stats} 減少 {0}§7。§8上限為 {1}§8 生命值。",
     "§7Earn {0} §7more Exp when mining.": "挖掘時額外獲得 {0} 經驗。",
-    "§7Earn {0}§2 Sowdust §7from farming.": "從農耕中獲得 {0} <1>播種粉塵</1>。",
+    "§7Earn {0}§2 Sowdust §7from farming.": "從農耕中獲得 {0} <1>莊稼之塵</1>。",
     "§7Earn {0} {powder} §7and {1}{stats} §7when mining near a Fallen Star.": "在隕星附近挖掘時，獲得 {0} {powder} 與 {1}{stats}。",
     "§7Earn {0} {#} {powder} §7from §bMining Events §7in the {island}§7.": "在{island}的<1>採礦活動</1>中，獲得 {0} {#} {powder}。",
     "§7Increases ability damage by {0}§7.": "§7技能傷害提升 {0}§7。",
@@ -2889,7 +2889,7 @@
           "Elephant": {
             "§7Gain {0}{stats} §7for every {1} {stats2}§7.": "§7每有 {1} {stats2}§7，獲得 {0}{stats}。",
             "§7Grants {0}{stats} §7for each of your Garden Levels.": "每一級花園等級，獲得 {0}{stats}。",
-            "Earn {0} Sowdust while farming.": "§7農耕時獲得 {0} 播種粉塵。"
+            "Earn {0} Sowdust while farming.": "§7農耕時獲得 {0} 莊稼之塵。"
           },
           "Hedgehog": {
             "Deal {0} more damage to {mob_type}.": "§7對{mob_type}造成的傷害增加 {0}。",
