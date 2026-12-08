@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T09:27:24Z",
-  "notice": "Tables: one wording per term (coins, toolkit, Instant Buy, Modifiers, ...)",
+  "generated": "2026-12-08T10:34:40Z",
+  "notice": "Recorder: skip junk lines; rekey keeps a masked {player}",
   "files": {
     "vocab.json": {"sha256": "ad02155892ab9c4246767f292a5713b525b5b4844d8b2a390a835c4790627360", "size": 349213},
-    "engine.json": {"sha256": "685eabd342660e5370a3e4adee5a05866b20596d129adc3c6bb704b9e21312fb", "size": 8744},
+    "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
     "tooltips.json": {"sha256": "51c7f3e07a24ef3812a4c4e98cf6429b3bbb0331eb5873acdbe7f70808a6c5da", "size": 319481},
     "guiname.json": {"sha256": "b67488749899e2ca9f430266ee1e551a992bbc363ea9171ef03a90aee4e33b80", "size": 6614},
     "uiname.json": {"sha256": "f765cc473c442ca6830f90c1deea4edbd418d8a8b0c03070569bc50d72b8a494", "size": 16385},
