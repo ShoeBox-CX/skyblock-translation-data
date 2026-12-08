@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-08T10:34:40Z",
-  "notice": "Recorder: skip junk lines; rekey keeps a masked {player}",
+  "generated": "2026-12-08T12:10:12Z",
+  "notice": "Review pack ag-1208-01 back; Skin = 造型, 祕密, 鍛造石 everywhere",
   "files": {
-    "vocab.json": {"sha256": "ad02155892ab9c4246767f292a5713b525b5b4844d8b2a390a835c4790627360", "size": 349213},
+    "vocab.json": {"sha256": "bbf4514fe4a90689c0505aab0d566f4435988714a132f54ada6a8e094d765e3d", "size": 349213},
     "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
-    "tooltips.json": {"sha256": "51c7f3e07a24ef3812a4c4e98cf6429b3bbb0331eb5873acdbe7f70808a6c5da", "size": 319481},
+    "tooltips.json": {"sha256": "7af1b9449e9739d841f92955c432b40a0273ab09b0b489789b5d684d2bed3da0", "size": 319481},
     "guiname.json": {"sha256": "b67488749899e2ca9f430266ee1e551a992bbc363ea9171ef03a90aee4e33b80", "size": 6614},
-    "uiname.json": {"sha256": "f765cc473c442ca6830f90c1deea4edbd418d8a8b0c03070569bc50d72b8a494", "size": 16385},
+    "uiname.json": {"sha256": "c0e8a04a0e260fdbb0c1488794ff5926ede9771148b6f3327dc5551e78bccbf7", "size": 16385},
     "holograms.json": {"sha256": "ac146c24db6d78a4643c6b163aa97a82004e3aa119117f9537f1e91b218742a2", "size": 6634},
     "scoreboard.json": {"sha256": "e77be25d2bab2f42adc3e0bb4a5814d77f5907bb6a87ffedc1f1f352813d293b", "size": 3051},
     "chat.json": {"sha256": "8f7122bf7b4d6b02cc99084b6998c191eb5239aa867249994d2b19385162b97c", "size": 38182},
