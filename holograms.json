@@ -92,7 +92,7 @@
     "{0}§a pts. §7per {resource}": "§7每取得一個{resource} {0}§a 點",
     "Collect points to earn §6spooky rewards§r!": "收集點數以獲得§6驚悚獎勵§r！",
 
-    "My storage is full! :(": "我的存儲已滿！ :(",
+    "My storage is full! :(": "我的儲存空間已滿！ :(",
 
     "FIG TREE {0}": "無花果樹 {0}",
     "MANGROVE TREE {0}": "紅樹林木 {0}",
@@ -125,7 +125,7 @@
     "Click to view rewards!": "點擊以查看獎勵！",
     "Click to loot!": "點擊以拾取！",
     "CLICK TO JOIN": "點擊以加入",
-    "Right-click to open!": "右鍵點擊開啟！",
+    "Right-click to open!": "右鍵以開啟！",
     "Right-click to wake up!": "右鍵以叫醒它！",
 
     "Refill in: {timer}": "補充倒數：{timer}",

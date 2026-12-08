@@ -447,7 +447,7 @@
     "Minions": {
       "Time Between Actions: {timer}": "動作間隔：{timer}",
       "Time Between Actions: {timer} {0} {timer2}": "動作間隔：{timer} {0} {timer2}",
-      "Max Storage: {0}": "存儲上限：{0}",
+      "Max Storage: {0}": "儲存上限：{0}",
       "Resources Generated: {0}": "資源總產出：{0}",
       "Grants a {0} §aSpeed Boost": "獲得 {0} §a速度加成",
       "View the most efficient spot for this minion to be placed in.": "查看此工人的最佳放置點位。",
@@ -456,7 +456,7 @@
       "Click here to upgrade your minion to the next tier.": "點擊此處將你的工人升級至下一階。",
       "You need {0} more {item}.": "你還需要 {0} 個 {item}。",
       "This minion has reached the maximum tier.": "此工人以達到最高階。",
-      "Storage unlocked at tier {roman}": "此存儲欄位於第 {roman} 階解鎖",
+      "Storage unlocked at tier {roman}": "此儲存欄位於第 {roman} 階解鎖",
 
       "You can insert a Minion Skin here to change the appearance of your minion.": "你可以在這裡嵌入工人造型以改變工人的外觀。",
       "Your minion looks fabulous!": "你的工人看起來超讚！",
@@ -478,7 +478,7 @@
       "This item can be also used as a minion upgrade to allow gravel minions to always receive flint.": "此道具也可作為工人升級，使礫石工人的產出必定為燧石。",
       "This item can be used as a minion upgrade. This will automatically smelt materials that a minion produces.": "此道具可作為工人升級。自動熔煉工人產出的物資。",
       "This item can be used as a minion upgrade. This will automatically turn materials that a minion produces into their block form.": "此道具可作為工人升級。當工人存儲內的資源足夠時，自動將物資壓縮成其方塊版本。",
-      "This item can be used as a minion upgrade. This will automatically turn materials that a minion produces into their enchanted form when there are enough resources in the minion's storage.": "此道具可作為工人升級。當工人存儲內的資源足夠時，自動將物資壓縮成其附魔版本。",
+      "This item can be used as a minion upgrade. This will automatically turn materials that a minion produces into their enchanted form when there are enough resources in the minion's storage.": "此道具可作為工人升級。當工人儲存內的資源足夠時，自動將物資壓縮成其附魔版本。",
       "This item can be used as a minion upgrade.": "此道具可作為工人升級。",
       "Automatically smelts materials produced by minions before compacting them into their enchanted form.": "自動熔煉工人產出的物資，並在資源足夠時，自動壓縮成其附魔版本。",
       "This item can be used as a minion upgrade. Increases the effective radius of the minion by {0} extra block.": "此道具可作為工人升級。將工人的工作範圍半徑額外擴張 {0} 格。",
@@ -488,7 +488,7 @@
       "This item can be used as a minion upgrade. Place it in any mob spawning minion and it will turn nearby mobs into their §5corrupted §7forms.": "此道具可作為工人升級。安裝在任意生怪型工人中，使該工人將附近的生物轉化為<1>腐化</1>型態。"
     },
     "Minion Storage": {
-      "Place this chest next to a minion and the minion will store items inside once its storage is full!": "將此箱子放置在空人旁，當工人存儲空間已滿後會將物品儲存至該箱子！",
+      "Place this chest next to a minion and the minion will store items inside once its storage is full!": "將此箱子放置在空人旁，當工人儲存空間已滿後會將物品儲存至該箱子！",
       "Storage space: {0} items": "儲存空間：{0} 格"
     },
     "Arrows": {},
@@ -2626,7 +2626,7 @@
             "Rekindle": "浴火重燃",
             "Fourth Flare": "第四道燃焰",
             "Magic Bird": "魔法鳥",
-            "Eternal Coins": "永恆金幣"
+            "Eternal Coins": "永恆遊戲幣"
           },
           "Pigman": {
             "Bacon Farmer": "培根農夫",
@@ -3685,7 +3685,7 @@
           "Left-click to summon!": "左鍵以召喚！",
           "Left-click to open!": "左鍵以開啟！",
           "Left-Click to open!": "左鍵以開啟！",
-          "Left-click to open the Farming Toolkit!": "左鍵以開啟農耕工具包！",
+          "Left-click to open the Farming Toolkit!": "左鍵以開啟農耕工具箱！",
           "Left-click to equip!": "左鍵以裝備！",
           "Left-click to consume!": "左鍵以消耗使用！",
           "Left-click to call!": "左鍵以撥打！",
@@ -3708,7 +3708,7 @@
           "Right-click to convert to an item!": "右鍵以轉換成物品！",
           "Right-click to change icon!": "右鍵以更換圖標！",
           "Right-click to remove!": "右鍵以移除！",
-          "Right-click to open the Hunting Toolkit!": "右鍵以開啟狩獵工具包！",
+          "Right-click to open the Hunting Toolkit!": "右鍵以開啟狩獵工具箱！",
           "Right-click on your summoned pet to give it this item!": "右鍵你召喚出的寵物以給予牠們道具！",
           "Right-click on your summoned pet to remove its item!": "右鍵你召喚出的寵物以卸下牠們的道具！",
           "Right-click to configure!": "右鍵以調整！",
