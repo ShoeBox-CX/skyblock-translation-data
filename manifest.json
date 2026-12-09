@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generated": "2026-12-09T13:51:00Z",
-  "notice": "SkyBlock 0.28 vocab; Copper renamed Brass; renamed old names retired",
+  "generated": "2026-12-09T14:16:19Z",
+  "notice": "Review pack ag-1208-02 back; 樹之餽贈, 比特力, 翻蓋機 everywhere",
   "files": {
     "vocab.json": {"sha256": "a354cd733c9a4388e85b8be9ba437e2fc40d9757e3d2f2274cfad562140b36a2", "size": 359749},
     "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
     "tooltips.json": {"sha256": "9842f419d49fc07dc9a190c396cbc4b63c801e0b66983b164f050952e9dd7e01", "size": 319479},
-    "guiname.json": {"sha256": "b67488749899e2ca9f430266ee1e551a992bbc363ea9171ef03a90aee4e33b80", "size": 6614},
+    "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
     "uiname.json": {"sha256": "c0e8a04a0e260fdbb0c1488794ff5926ede9771148b6f3327dc5551e78bccbf7", "size": 16385},
     "holograms.json": {"sha256": "ac146c24db6d78a4643c6b163aa97a82004e3aa119117f9537f1e91b218742a2", "size": 6634},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
