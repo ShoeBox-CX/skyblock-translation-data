@@ -686,7 +686,7 @@
 
         "{0} {stats}": "{0} {stats}",
         "{0} Coins": "{0} 遊戲幣",
-        "{0} Copper": "{0} 銅幣",
+        "{0} Brass": "{0} 黃銅",
         "{0} SkyBlock XP": "{0} SkyBlock 經驗",
 
         "Rewards:": "獎勵：",
@@ -2923,7 +2923,7 @@
           "Rose Dragon": {
             "§7If you own a level {0} {pet}§7, grants {1}{stats} §7for every other unique maxed §aFarming {item} §7that you own.": "§7若你擁有等級 {0} 的{pet}§7，你每擁有一件其他不重複的滿級§a農耕{item}§7，獲得 {1}{stats}。",
             "§7Grants {0}{stats} §7per §aFarming §7level.": "§7每一級§a農耕§7等級，獲得 {0}{stats}。",
-            "§7Gain {0} §7more §cCopper §7from §aGarden Visitors §7and from analyzing §cMutations§7.": "§7從§a花園訪客§7以及分析§c變種作物§7獲得的§c銅幣§7增加 {0}§7。",
+            "§7Gain {0} §7more §cBrass §7from §aGarden Visitors §7and from analyzing §cMutations§7.": "§7從§a花園訪客§7以及分析§c變種作物§7獲得的§c黃銅§7增加 {0}§7。",
             "§7Grants {0}{stats}§7 per {mob} §3Bestiary§7 tier.": "§7{mob} §3怪物圖鑑§7每一階，獲得 {0}{stats}§7。",
             "§7Grants {0}{stats}§7 per Pest Bestiary Tier.": "§7害蟲怪物圖鑑每一階，獲得 {0}{stats}§7。",
             "§7Grants {0}{stats} §7and {1}{stats2} §7per Crop Milestone.": "§7每一階作物里程碑，獲得 {0}{stats} §7和 {1}{stats2}§7。"

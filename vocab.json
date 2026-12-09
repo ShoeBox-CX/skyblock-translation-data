@@ -117,7 +117,7 @@
         "Yeti Sword": "雪怪劍",
         "Silk-Edge Sword": "絲刃劍",
         "Florid Zombie Sword": "繁花殭屍劍",
-        "Pigman Sword": "豬人劍",
+        "Piglin Sword": "豬布林劍",
         "Atomsplit Katana": "原子分裂太刀",
         "Aurora Staff": "極光法杖",
         "Super Cleaver": "超大砍刀",
@@ -144,7 +144,8 @@
         "Golden Sword": "金劍",
         "Stone Sword": "石劍",
         "Iron Sword": "鐵劍",
-        "Diamond Sword": "鑽石劍"
+        "Diamond Sword": "鑽石劍",
+        "Copper Sword": "銅劍"
       },
       "Longsword": {
         "Giant's Eye Sword": "巨人之眼劍",
@@ -214,7 +215,8 @@
         "Wizard Wand": "巫師法杖",
         "Aspect of the Leech": "水蛭之貌",
         "Wand of Farming": "農耕法杖",
-        "Staff of the Rising Moon": "昇月法杖"
+        "Staff of the Rising Moon": "昇月法杖",
+        "Wolf Repellent": "驅狼劑"
       },
       "Fishing weapon": {
       },
@@ -269,7 +271,7 @@
         "Sprout Helmet": "新芽頭盔",
         "Squire Helmet": "侍從頭盔",
         "Celeste Helmet": "蔚藍頭盔",
-        "Prospecting Helmet": "探勘頭盔",
+        "Prospector Helmet": "探勘者頭盔",
         "Ember Ash Helmet": "燼灰頭盔",
         "Backwater Helmet": "淤水頭盔",
         "Bronze Hunter Helmet": "青銅獵人頭盔",
@@ -334,9 +336,9 @@
         "Diamond Hunter Helmet": "鑽石獵人頭盔",
         "Magma Lord Helmet": "熔岩領主頭盔",
         "Rosetta's Helmet": "羅賽塔的頭盔",
-        "Golem Armor Helmet": "鐵魔像頭盔",
-        "Emerald Armor Helmet": "綠寶石頭盔",
-        "Lapis Armor Helmet": "青金石裝甲頭盔",
+        "Golem Helmet": "鐵魔像頭盔",
+        "Emerald Helmet": "綠寶石頭盔",
+        "Lapis Helmet": "青金石頭盔",
         "Rotten Helmet": "腐爛頭盔",
         "Bouncy Helmet": "彈力頭盔",
         "Heavy Helmet": "重型頭盔",
@@ -417,7 +419,7 @@
         "Ghast Head": "地獄幽靈頭",
         "Fish Hat": "魚帽",
         "Magma Cube Head": "岩漿立方頭",
-        "Pufferfish Hat": "河豚帽",
+        "Pufferfish Mask": "河豚面具",
         "Salmon Hat": "鮭魚帽",
         "Skeleton Hat": "骷髏帽",
         "Slime Hat": "史萊姆帽",
@@ -476,7 +478,10 @@
         "Agaricus Cap Cap": "傘菌帽帽",
         "Used Detransfigured Face": "用過的還原臉",
         "Anti-Bite Scarf": "防咬圍巾",
-        "Anti-Bite Scarf (Mythic)": "防咬圍巾（神話）"
+        "Anti-Bite Scarf (Mythic)": "防咬圍巾（神話）",
+        "Copper Helmet": "銅頭盔",
+        "Wolfhound Helmet": "獵狼頭盔",
+        "High Class Archfiend Helmet": "高位惡魔頭盔"
       },
       "Chestplate": {
         "Chainmail Chestplate": "鎖鏈胸甲",
@@ -508,7 +513,7 @@
         "Sprout Chestplate": "新芽胸甲",
         "Squire Chestplate": "侍從胸甲",
         "Celeste Chestplate": "蔚藍胸甲",
-        "Prospecting Chestplate": "探勘胸甲",
+        "Prospector Chestplate": "探勘者胸甲",
         "Ember Ash Chestplate": "燼灰胸甲",
         "Backwater Chestplate": "淤水胸甲",
         "Bronze Hunter Chestplate": "青銅獵人胸甲",
@@ -573,9 +578,9 @@
         "Diamond Hunter Chestplate": "鑽石獵人胸甲",
         "Magma Lord Chestplate": "熔岩領主胸甲",
         "Rosetta's Chestplate": "羅賽塔的胸甲",
-        "Golem Armor Chestplate": "鐵魔像胸甲",
-        "Emerald Armor Chestplate": "綠寶石胸甲",
-        "Lapis Armor Chestplate": "青金石裝甲胸甲",
+        "Golem Chestplate": "鐵魔像胸甲",
+        "Emerald Chestplate": "綠寶石胸甲",
+        "Lapis Chestplate": "青金石胸甲",
         "Zombie Chestplate": "殭屍胸甲",
         "Revenant Chestplate": "亡魂胸甲",
         "Reaper Chestplate": "死神胸甲",
@@ -662,7 +667,9 @@
         "Steel Chestplate": "鋼胸甲",
         "etalptsehC norI": "甲胸製鐵",
         "Orange Chestplate": "橘色胸甲",
-        "Lively Sepulture Chestplate": "生機墳墓胸甲"
+        "Lively Sepulture Chestplate": "生機墳墓胸甲",
+        "Copper Chestplate": "銅胸甲",
+        "Wolfhound Chestplate": "獵狼胸甲"
       },
       "Leggings": {
         "Chainmail Leggings": "鎖鏈護腿",
@@ -690,7 +697,7 @@
         "Sprout Leggings": "新芽護腿",
         "Squire Leggings": "侍從護腿",
         "Celeste Leggings": "蔚藍護腿",
-        "Prospecting Leggings": "探勘護腿",
+        "Prospector Leggings": "探勘者護腿",
         "Ember Ash Leggings": "燼灰護腿",
         "Backwater Leggings": "淤水護腿",
         "Bronze Hunter Leggings": "青銅獵人護腿",
@@ -755,9 +762,9 @@
         "Diamond Hunter Leggings": "鑽石獵人護腿",
         "Magma Lord Leggings": "熔岩領主護腿",
         "Rosetta's Leggings": "羅賽塔的護腿",
-        "Golem Armor Leggings": "鐵魔像護腿",
-        "Emerald Armor Leggings": "綠寶石護腿",
-        "Lapis Armor Leggings": "青金石裝甲護腿",
+        "Golem Leggings": "鐵魔像護腿",
+        "Emerald Leggings": "綠寶石護腿",
+        "Lapis Leggings": "青金石護腿",
         "Zombie Leggings": "殭屍護腿",
         "Revenant Leggings": "亡魂護腿",
         "Reaper Leggings": "死神護腿",
@@ -841,7 +848,9 @@
         "Wyld Leggings": "荒野護腿",
         "Chicken Leggs": "護雞腿",
         "Femurgrowth Leggings": "股骨生長護腿",
-        "Leggings of the Coven": "女巫團護腿"
+        "Leggings of the Coven": "女巫團護腿",
+        "Copper Leggings": "銅護腿",
+        "Wolfhound Leggings": "獵狼護腿"
       },
       "Boots": {
         "Chainmail Boots": "鎖鏈靴子",
@@ -872,7 +881,7 @@
         "Sprout Boots": "新芽靴子",
         "Squire Boots": "侍從靴子",
         "Celeste Boots": "蔚藍靴子",
-        "Prospecting Boots": "探勘靴子",
+        "Prospector Boots": "探勘者靴子",
         "Ember Ash Boots": "燼灰靴子",
         "Backwater Boots": "淤水靴子",
         "Bronze Hunter Boots": "青銅獵人靴子",
@@ -937,9 +946,9 @@
         "Diamond Hunter Boots": "鑽石獵人靴子",
         "Magma Lord Boots": "熔岩領主靴子",
         "Rosetta's Boots": "羅賽塔的靴子",
-        "Golem Armor Boots": "鐵魔像靴子",
-        "Emerald Armor Boots": "綠寶石靴子",
-        "Lapis Armor Boots": "青金石裝甲靴子",
+        "Golem Boots": "鐵魔像靴子",
+        "Emerald Boots": "綠寶石靴子",
+        "Lapis Boots": "青金石靴子",
         "Zombie Boots": "殭屍靴子",
         "Revenant Boots": "亡魂靴子",
         "Reaper Boots": "死神靴子",
@@ -1027,7 +1036,9 @@
         "Wyld Boots": "荒野靴",
         "Gunther's Sneakers": "Gunther 的運動鞋",
         "Exceedingly Comfy Sneakers": "極度舒適運動鞋",
-        "Snake-in-a-Boot": "靴子裡有蛇"
+        "Snake-in-a-Boot": "靴子裡有蛇",
+        "Copper Boots": "銅靴子",
+        "Wolfhound Boots": "獵狼靴子"
       }
     },
 
@@ -1068,7 +1079,9 @@
         "Honeycomb Necklace": "蜂巢項鍊",
         "Challenger's Necklace": "挑戰者項鍊",
         "Mythos Necklace": "神話項鍊",
-        "Sparkling Amulet": "閃耀護符"
+        "Sparkling Amulet": "閃耀護符",
+        "Speckled Necklace": "斑點項鍊",
+        "Vengeful Monarch Necklace": "復仇君王項鍊"
       },
       "Cloak": {
         "Enigma Cloak": "謎者斗篷",
@@ -1103,7 +1116,8 @@
         "David's Cloak": "大衛的斗篷",
         "Challenger's Cloak": "挑戰者斗篷",
         "Mythos Cloak": "神話斗篷",
-        "Golden Fleece": "黃金抓毛絨"
+        "Golden Fleece": "黃金抓毛絨",
+        "Speckled Cloak": "斑點斗篷"
       },
       "Belt": {
         "Golden Belt": "黃金腰帶",
@@ -1145,7 +1159,8 @@
         "Challenger's Belt": "挑戰者腰帶",
         "Mythos Belt": "神話腰帶",
         "Torrhus Belt": "托赫斯腰帶",
-        "Safari Belt": "獵遊腰帶"
+        "Safari Belt": "獵遊腰帶",
+        "Speckled Belt": "斑點腰帶"
       },
       "Gloves": {
         "Disinfestor Gloves": "除蟲手套",
@@ -1174,7 +1189,8 @@
         "Mangrove Grippers": "紅樹林抓握手套",
         "Shriveled Bracelet": "乾癟手鐲",
         "Manticore Claw": "蠍獅之爪",
-        "Sun's Grasp": "太陽之握"
+        "Sun's Grasp": "太陽之握",
+        "Speckled Gauntlet": "斑點護手"
       },
       "Bracelet": {
         "Shen's Ringalia": "Shen 的環鐲",
@@ -1186,7 +1202,8 @@
         "Clay Bracelet": "黏土手鐲",
         "Veilshroom Bracelet": "紗幕菇手鐲",
         "Challenger's Bracelet": "挑戰者手鐲",
-        "Mythos Bracelet": "神話手鐲"
+        "Mythos Bracelet": "神話手鐲",
+        "Blood Injector": "注血器"
       }
     },
 
@@ -1242,7 +1259,8 @@
           "Golden Hoe": "金鋤",
           "Stone Hoe": "石鋤",
           "Iron Hoe": "鐵鋤",
-          "Diamond Hoe": "鑽石鋤"
+          "Diamond Hoe": "鑽石鋤",
+          "Copper Hoe": "銅鋤"
         },
         "Vacuum": {
           "SkyMart Vacuum": "天空商城吸塵器",
@@ -1294,10 +1312,10 @@
           "Elle's Pickaxe": "艾爾的十字鎬",
           "Game Fixer": "遊戲修復者",
           "Pioneer Pickaxe": "拓荒者十字鎬",
-          "Rookie Pickaxe": "新手鎬",
+          "Golemheart Ripper": "魔像之心撬取器",
           "Promising Pickaxe": "進化鎬",
           "Zombie Pickaxe": "殭屍鎬",
-          "Lapis Pickaxe": "青金石鎬",
+          "Golemheart Extractor": "魔像之心萃取器",
           "Fractured Mithril Pickaxe": "碎裂秘銀鎬",
           "Bandaged Mithril Pickaxe": "捆紮秘銀鎬",
           "Mithril Pickaxe": "秘銀鎬",
@@ -1315,7 +1333,9 @@
           "Stone Pickaxe": "石鎬",
           "Golden Pickaxe": "金鎬",
           "Iron Pickaxe": "鐵鎬",
-          "Diamond Pickaxe": "鑽石鎬"
+          "Diamond Pickaxe": "鑽石鎬",
+          "Copper Pickaxe": "銅鎬",
+          "Spare Wooden Pickaxe": "備用木鎬"
         },
         "Drill": {
           "Mithril Drill SX-R226": "秘銀鑽頭 SX-R226",
@@ -1372,7 +1392,8 @@
           "Golden Shovel": "金鏟",
           "Stone Shovel": "石鏟",
           "Iron Shovel": "鐵鏟",
-          "Diamond Shovel": "鑽石鏟"
+          "Diamond Shovel": "鑽石鏟",
+          "Copper Shovel": "銅鏟"
         }
       },
       "Foraging": {
@@ -1401,7 +1422,8 @@
           "Sharpened Huntaxe - Dominus": "銳化狩獵斧 - 主宰",
           "Reinforced Huntaxe - Cursus": "強化狩獵斧 - 求知",
           "Savage Huntaxe - Praedator": "野蠻狩獵斧 - 掠食",
-          "Prime Huntaxe - Nex Titanum": "頂級狩獵斧 - 屠神"
+          "Prime Huntaxe - Nex Titanum": "頂級狩獵斧 - 屠神",
+          "Copper Axe": "銅斧"
         }
       },
       "Fishing": {
@@ -1446,7 +1468,10 @@
             "Hotspot Hook": "熱點魚鉤",
             "Spooky Hook": "驚悚魚鉤",
             "Puddle Jumper Hook": "水窪蹦蛙魚鉤",
-            "Treasure Hook": "寶藏魚鉤"
+            "Treasure Hook": "寶藏魚鉤",
+            "Uncommon Hook": "罕見魚鉤",
+            "Rare Hook": "稀有魚鉤",
+            "Epic Hook": "史詩魚鉤"
           },
           "Line": {
             "Speedy Line": "迅捷魚線",
@@ -1463,7 +1488,8 @@
             "Lotus Sinker": "蓮花鉛墜",
             "Prismarine Sinker": "海晶鉛墜",
             "Sponge Sinker": "海綿鉛墜",
-            "Stingy Sinker": "吝嗇鉛墜"
+            "Stingy Sinker": "吝嗇鉛墜",
+            "Cod Sinker": "鱈魚鉛墜"
           }
         },
         "Ship Parts": {
@@ -1519,7 +1545,7 @@
             "Large Pocket Black Hole": "大型口袋黑洞"
           },
           "Lantern": {
-            "Dwarven Lantern": "矮人燈籠",
+            "Golemheart Lantern": "魔像之心燈籠",
             "Mithril Lantern": "秘銀燈籠",
             "Titanium Lantern": "鈦金燈籠",
             "Glacite Lantern": "冰晶燈籠",
@@ -1676,8 +1702,9 @@
       "Red Claw Talisman": "紅爪護身符",
       "Red Claw Ring": "紅爪戒指",
       "Red Claw Artifact": "紅爪神器",
-      "Hunter Talisman": "獵人護身符",
-      "Hunter Ring": "獵人戒指",
+      "Ethologist Talisman": "動物學家護身符",
+      "Ethologist Ring": "動物學家戒指",
+      "Ethologist Artifact": "動物學家神器",
       "New Year Cake Bag": "新年蛋糕袋",
       "Bat Ring": "蝙蝠戒指",
       "Bat Artifact": "蝙蝠神器",
@@ -1940,9 +1967,9 @@
       "Organ Donor Talisman": "器捐者護身符",
       "Organ Donor Ring": "器捐者戒指",
       "Organ Donor Artifact": "器捐者神器",
-      "Copper Talisman": "銅幣護身符",
-      "Copper Ring": "銅幣戒指",
-      "Copper Artifact": "銅幣神器",
+      "Brass Talisman": "黃銅護身符",
+      "Brass Ring": "黃銅戒指",
+      "Brass Artifact": "黃銅神器",
       "Freshly Baked Talisman": "新鮮出爐的護身符",
       "Freshly Baked Ring": "新鮮出爐的戒指",
       "Freshly Baked Artifact": "新鮮出爐的神器",
@@ -1979,7 +2006,27 @@
       "Hotspot Ring": "熱點戒指",
       "Hotspot Artifact": "熱點神器",
       "InfiniPot™": "無盡藥水罐™",
-      "Beastslayer's Codex": "獵獸者的律法"
+      "Beastslayer's Codex": "獵獸者的律法",
+      "Autostep Talisman": "自動登階護身符",
+      "Pocket Lightning Rod": "便攜式避雷針",
+      "Exposed Pocket Lightning Rod": "斑駁的便攜式避雷針",
+      "Weathered Pocket Lightning Rod": "風化的便攜式避雷針",
+      "Oxidized Pocket Lightning Rod": "氧化的便攜式避雷針",
+      "Smelting Talisman": "熔煉護身符",
+      "Haste Talisman": "挖掘加速護身符",
+      "Experience Ring": "經驗戒指",
+      "Emerald Talisman": "綠寶石護身符",
+      "Slayen't Ring": "未殺戒指",
+      "Wolf Artifact": "狼神器",
+      "Bait Talisman": "魚餌護身符",
+      "Bait Artifact": "魚餌神器",
+      "Spiked Talisman": "尖刺護身符",
+      "Spiked Ring": "尖刺戒指",
+      "Fish Affinity Ring": "魚類親和戒指",
+      "Fish Affinity Artifact": "魚類親和神器",
+      "Fish Affinity Relic": "魚類親和遺物",
+      "Fish Affinity Heirloom": "魚類親和傳家寶",
+      "Four-leaf Clover": "四葉草"
     },
 
     "Attribute Shards": {
@@ -2304,7 +2351,8 @@
       "Yog Shard": "約格碎片",
       "Zealot Shard": "狂徒碎片",
       "Zombie Soldier Shard": "殭屍士兵碎片",
-      "Zombuddy Shard": "殭屍夥伴碎片"
+      "Zombuddy Shard": "殭屍夥伴碎片",
+      "Packmaster Shard": "狼王碎片"
     },
 
     "Modifiers": {
@@ -2419,7 +2467,7 @@
       "Marshroom": "沼菇",
 
       "Jerry Stone": "傑瑞石",
-      "Dirt Bottle": "瓶裝泥土",
+      "Bottle of Sand": "瓶裝沙子",
       "Dragon Claw": "龍爪",
       "Suspicious Vial": "可疑藥瓶",
       "Midas Jewel": "邁達斯珠寶",
@@ -2473,7 +2521,14 @@
       "Blooming Thorns": "繁盛荊棘",
       "Shriveled Cornea": "乾枯角膜",
       "Daedalus' Notes": "代達羅斯的筆記",
-      "Morning Dew": "晨露"
+      "Morning Dew": "晨露",
+      "Oxidizing Substance": "氧化物質",
+      "Living Alloy": "活體合金",
+      "Watermen's Encyclopedia": "水手百科全書",
+      "Gordian Knot": "戈爾迪之結",
+      "Blade Oil": "刀油",
+      "Slimerald": "黏液綠寶石",
+      "Crossguard Polish": "護手打磨劑"
     },
 
     "Power Stone": {
@@ -2498,7 +2553,8 @@
       "Rock Candy": "冰糖",
       "Scorched Books": "焦灼書籍",
       "Sunflower Butter": "葵花籽醬",
-      "Vitamin Death": "死亡維他命"
+      "Vitamin Death": "死亡維他命",
+      "Diamond Flesh": "鑽石血肉"
     },
     "Booster": {
       "Common Fighting Booster": "普通戰鬥加成器",
@@ -2553,6 +2609,8 @@
         "Ice Minion": "冰工人",
         "Iron Minion": "鐵工人",
         "Iron Minion {roman}": "鐵工人 {roman}",
+        "Copper Minion": "銅工人",
+        "Copper Minion {roman}": "銅工人 {roman}",
         "Lapis Minion": "青金石工人",
         "Lapis Minion {roman}": "青金石工人 {roman}",
         "Mithril Minion": "秘銀工人",
@@ -2588,9 +2646,17 @@
       "Fishing": {
         "Fishing Minion": "釣魚工人",
         "Fishing Minion {roman}": "釣魚工人 {roman}",
+        "Cod Minion": "鱈魚工人",
+        "Cod Minion {roman}": "鱈魚工人 {roman}",
         "Clay Minion": "黏土工人",
         "Clay Minion {roman}": "黏土工人 {roman}",
-        "Lily Pad Minion": "荷葉工人"
+        "Lily Pad Minion": "荷葉工人",
+        "Salmon Minion": "鮭魚工人",
+        "Salmon Minion {roman}": "鮭魚工人 {roman}",
+        "Pufferfish Minion": "河豚工人",
+        "Squid Minion": "魷魚工人",
+        "Sponge Minion": "海綿工人",
+        "Tropical Fish Minion": "熱帶魚工人"
       },
       "Foraging": {
         "Oak Minion": "橡木工人",
@@ -2616,7 +2682,9 @@
         "Voidling Minion": "虛空工人",
         "Voidling Minion {roman}": "虛空工人 {roman}",
         "Inferno Minion": "煉獄工人",
-        "Inferno Minion {roman}": "煉獄工人 {roman}"
+        "Inferno Minion {roman}": "煉獄工人 {roman}",
+        "Sven Minion": "斯溫工人",
+        "Sven Minion {roman}": "斯溫工人 {roman}"
       }
     },
 
@@ -2662,8 +2730,8 @@
         "Enchanted Shears": "附魔剪刀"
       },
       "Shipping": {
-        "Budget Hopper": "廉價漏斗",
-        "Enchanted Hopper": "附魔漏斗"
+        "Golden Hopper": "黃金漏斗",
+        "Enchanted Golden Hopper": "附魔黃金漏斗"
       },
       "Others": {
         "Mithril Infusion": "秘銀注射器",
@@ -2695,6 +2763,7 @@
         "Glowstone Minion {roman} Upgrade Stone": "螢光石工人 {roman} 升級石",
         "Gold Minion {roman} Upgrade Stone": "黃金工人 {roman} 升級石",
         "Iron Minion {roman} Upgrade Stone": "鐵工人 {roman} 升級石",
+        "Copper Minion {roman} Upgrade Stone": "銅工人 {roman} 升級石",
         "Lapis Minion {roman} Upgrade Stone": "青金石工人 {roman} 升級石",
         "Quartz Minion {roman} Upgrade Stone": "石英工人 {roman} 升級石",
         "Redstone Minion {roman} Upgrade Stone": "紅石工人 {roman} 升級石",
@@ -2707,6 +2776,7 @@
         "Vampire Minion {roman} Upgrade Stone": "吸血鬼工人 {roman} 升級石",
 
         "Fishing Minion {roman} Upgrade Stone": "釣魚工人 {roman} 升級石",
+        "Cod Minion {roman} Upgrade Stone": "鱈魚工人 {roman} 升級石",
         "Clay Minion {roman} Upgrade Stone": "黏土工人 {roman} 升級石",
 
         "Oak Minion {roman} Upgrade Stone": "橡木工人 {roman} 升級石",
@@ -2719,8 +2789,10 @@
 
         "Revenant Minion {roman} Upgrade Stone": "亡魂工人 {roman} 升級石",
         "Tarantula Minion {roman} Upgrade Stone": "狼蛛工人 {roman} 升級石",
+        "Sven Minion {roman} Upgrade Stone": "斯溫工人 {roman} 升級石",
         "Voidling Minion {roman} Upgrade Stone": "虛空工人 {roman} 升級石",
-        "Inferno Minion {roman} Upgrade Stone": "煉獄工人 {roman} 升級石"
+        "Inferno Minion {roman} Upgrade Stone": "煉獄工人 {roman} 升級石",
+        "Salmon Minion {roman} Upgrade Stone": "鮭魚工人 {roman} 升級石"
       }
     },
 
@@ -2812,9 +2884,9 @@
 
     "Baits": {
       "Fish Bait": "一般魚餌",
-      "Minnow Bait": "米諾魚餌",
-      "Light Bait": "光明魚餌",
-      "Dark Bait": "黑暗魚餌",
+      "Basic Bait": "基礎魚餌",
+      "Legendary Bait": "傳奇魚餌",
+      "Epic Bait": "史詩魚餌",
       "Spiked Bait": "尖刺魚餌",
       "Spooky Bait": "驚悚魚餌",
       "Carrot Bait": "胡蘿蔔魚餌",
@@ -2830,7 +2902,23 @@
       "Golden Bait": "黃金魚餌",
       "Treasure Bait": "寶藏魚餌",
       "Hotspot Bait": "熱點魚餌",
-      "Wooden Bait": "木製魚餌"
+      "Wooden Bait": "木製魚餌",
+      "Common Bait": "普通魚餌",
+      "Uncommon Bait": "罕見魚餌",
+      "Rare Bait": "稀有魚餌",
+      "Mythic Bait": "神話魚餌",
+      "Box of Basic Bait": "基礎魚餌箱",
+      "Box of Carrot Bait": "胡蘿蔔魚餌箱",
+      "Box of Common Bait": "普通魚餌箱",
+      "Box of Legendary Bait": "傳奇魚餌箱",
+      "Box of Uncommon Bait": "罕見魚餌箱",
+      "Box of Ice Bait": "冰魚餌箱",
+      "Box of Rare Bait": "稀有魚餌箱",
+      "Box of Fish Bait": "一般魚餌箱",
+      "Box of Epic Bait": "史詩魚餌箱",
+      "Box of Mythic Bait": "神話魚餌箱",
+      "Box of Whale Bait": "鯨魚魚餌箱",
+      "Box of Spooky Bait": "驚悚魚餌箱"
     },
 
     "Arrows": {
@@ -2899,7 +2987,8 @@
       "Rusty Spoon": "生鏽的湯匙",
       "Shiny Relic": "閃亮遺物",
       "There and Back Again": "去而復返",
-      "Villager Doll": "村民娃娃"
+      "Villager Doll": "村民娃娃",
+      "Hub Fishing Challenge Flyer": "大廳釣魚挑戰傳單"
     },
 
     "Mutations": {
@@ -2972,7 +3061,7 @@
       "Travel Scroll to the Dwarven Forge": "傳送卷軸 - 矮人冶煉廠",
       "Travel Scroll to the End": "傳送卷軸 - 終界",
       "Travel Scroll to the Glowing Mushroom Cave": "傳送卷軸 - 螢光蘑菇洞",
-      "Travel Scroll to the Gold Mine": "傳送卷軸 - 黃金礦坑",
+      "Travel Scroll to the Golemforge": "傳送卷軸 - 魔像熔爐",
       "Travel Scroll to the Lotus Atoll": "傳送卷軸 - 蓮花環礁",
       "Travel Scroll to The Park": "傳送卷軸 - 浮空園林",
       "Travel Scroll to The Rift": "傳送卷軸 - 混沌隙界",
@@ -2987,14 +3076,17 @@
       "Travel Scroll to the Crystal Hollows": "傳送卷軸 - 水晶礦谷",
       "Travel Scroll to the Blaze Farm": "傳送卷軸 - 烈焰農場",
       "Travel Scroll to the Foraging Islands": "傳送卷軸 - 伐木群島",
-      "Travel Scroll to the Kuudra Passage": "傳送卷軸 - 庫德拉通道"
+      "Travel Scroll to the Kuudra Passage": "傳送卷軸 - 庫德拉通道",
+      "Travel Scroll to Spirit Cave": "傳送卷軸 - 精魂洞窟",
+      "Travel Scroll to Soul Cave": "傳送卷軸 - 靈魂洞窟",
+      "Travel Scroll to Restless Cave": "傳送卷軸 - 躁動洞窟"
     },
 
     "Portals": {
       "Portal to the Hub": "傳送門 - 大廳",
       "Portal to The Barn": "傳送門 - 穀倉",
       "Portal to Mushroom Island": "傳送門 - 蘑菇島嶼",
-      "Portal to the Gold Mine": "傳送門 - 黃金礦坑",
+      "Portal to the Golemforge": "傳送門 - 魔像熔爐",
       "Portal to the Deep Caverns": "傳送門 - 深邃礦洞",
       "Portal to the Spider's Den": "傳送門 - 蜘蛛巢穴",
       "Portal to The End": "傳送門 - 終界",
@@ -3032,7 +3124,10 @@
       "Portal to the Trapper's Den": "傳送門 - 獵戶巢穴",
       "Portal to the Void Sepulture": "傳送門 - 虛空陵冢",
       "Portal to the Critter Safari Entrance": "傳送門 - 狩獵地帶入口",
-      "Portal to the Torrhus Springs": "傳送門 - 托赫斯山泉"
+      "Portal to the Torrhus Springs": "傳送門 - 托赫斯山泉",
+      "Portal to the Spirit Cave": "傳送門 - 精魂洞窟",
+      "Portal to the Soul Cave": "傳送門 - 靈魂洞窟",
+      "Portal to the Restless Cave": "傳送門 - 躁動洞窟"
     },
     "Furniture": {
       "Training Dummy": "訓練人偶",
@@ -3508,7 +3603,8 @@
         "Reinforced Skin": "強化造型",
         "Shimmer Skin": "微光造型",
         "Snowglobe Skin": "雪花球造型",
-        "Spirit Skin": "靈魂造型"
+        "Spirit Skin": "靈魂造型",
+        "Clover Crown Skin": "四葉草王冠造型"
       },
       "Pet Skins": {
         "AquaSheep": "水藍綿羊",
@@ -3609,18 +3705,40 @@
       "Old Disc": "舊唱片",
       "Spooky Disc": "驚悚唱片",
       "Watcher Disc": "看守者唱片",
-      "Winter Disc": "冬季唱片"
+      "Winter Disc": "冬季唱片",
+      "Gunpowder Mines Legacy Disc": "火藥礦坑懷舊唱片"
     },
 
     "Pet Item": {
       "Unalloyed Speed": "純粹迅捷",
       "All Skills Exp Boost": "全技能經驗加成器",
       "All Skills Exp Super-Boost": "全技能超級經驗加成器",
-      "Farming Exp Boost": "農耕經驗加成器",
-      "Mining Exp Boost": "挖掘經驗加成器",
-      "Combat Exp Boost": "戰鬥經驗加成器",
-      "Foraging Exp Boost": "伐木經驗加成器",
-      "Fishing Exp Boost": "釣魚經驗加成器",
+      "Common Combat Growth Boost": "普通戰鬥成長加成器",
+      "Common Farming Growth Boost": "普通農耕成長加成器",
+      "Common Fishing Growth Boost": "普通釣魚成長加成器",
+      "Common Foraging Growth Boost": "普通伐木成長加成器",
+      "Common Mining Growth Boost": "普通挖掘成長加成器",
+      "Uncommon Combat Growth Boost": "罕見戰鬥成長加成器",
+      "Uncommon Farming Growth Boost": "罕見農耕成長加成器",
+      "Uncommon Fishing Growth Boost": "罕見釣魚成長加成器",
+      "Uncommon Foraging Growth Boost": "罕見伐木成長加成器",
+      "Uncommon Mining Growth Boost": "罕見挖掘成長加成器",
+      "Rare Combat Growth Boost": "稀有戰鬥成長加成器",
+      "Rare Farming Growth Boost": "稀有農耕成長加成器",
+      "Rare Fishing Growth Boost": "稀有釣魚成長加成器",
+      "Rare Foraging Growth Boost": "稀有伐木成長加成器",
+      "Rare Mining Growth Boost": "稀有挖掘成長加成器",
+      "Epic Combat Growth Boost": "史詩戰鬥成長加成器",
+      "Epic Farming Growth Boost": "史詩農耕成長加成器",
+      "Epic Fishing Growth Boost": "史詩釣魚成長加成器",
+      "Epic Foraging Growth Boost": "史詩伐木成長加成器",
+      "Epic Mining Growth Boost": "史詩挖掘成長加成器",
+      "Legendary Combat Growth Boost": "傳奇戰鬥成長加成器",
+      "Legendary Farming Growth Boost": "傳奇農耕成長加成器",
+      "Legendary Fishing Growth Boost": "傳奇釣魚成長加成器",
+      "Legendary Foraging Growth Boost": "傳奇伐木成長加成器",
+      "Legendary Mining Growth Boost": "傳奇挖掘成長加成器",
+      "All Skills Growth Boost": "全技能成長加成器",
       "Exp Share": "經驗共享",
       "Big Teeth": "大牙齒",
       "Bigger Teeth": "更大的牙齒",
@@ -3628,7 +3746,7 @@
       "Gold Claws": "金爪",
       "Sharpened Claws": "銳利之爪",
       "Serrated Claws": "鋸齒之爪",
-      "Hardened Scales": "硬化鱗片",
+      "Diamond Scales": "鑽石鱗片",
       "Reinforced Scales": "強化鱗片",
       "Quick Claw": "疾速之爪",
       "Reaper Gem": "死神寶石",
@@ -3669,7 +3787,17 @@
       "Rubber Snorkel": "潛水呼吸管",
       "Winding Ivy": "蜿蜒常春藤",
 
-      "Super Scrubber": "超級洗刷器"
+      "Super Scrubber": "超級洗刷器",
+      "Lazulian Brain": "青金腦袋",
+      "Redstone Repulsor": "紅石排斥器",
+      "Ore Laser": "礦石雷射",
+      "Endless Bushel": "無盡之籃",
+      "Guardian Spirit Stone": "守護靈石",
+      "Small Dolphin Charm": "小型海豚符咒",
+      "Medium Dolphin Charm": "中型海豚符咒",
+      "Large Dolphin Charm": "大型海豚符咒",
+      "Giant Dolphin Charm": "巨型海豚符咒",
+      "Massive Dolphin Charm": "超巨型海豚符咒"
     },
 
     "Pet Upgrades": {
@@ -3830,6 +3958,10 @@
         "Pet Luck {roman} Potion": "寵物幸運藥水 {roman}",
         "Pet Luck {roman}": "寵物幸運 {roman}",
         "Pet Luck {roman} Splash Potion": "飛濺寵物幸運藥水 {roman}",
+        "Pet Growth Potion": "寵物成長藥水",
+        "Pet Growth {roman} Potion": "寵物成長藥水 {roman}",
+        "Pet Growth {roman}": "寵物成長 {roman}",
+        "Pet Growth {roman} Splash Potion": "飛濺寵物成長藥水 {roman}",
         "Poison Potion": "劇毒藥水",
         "Poison {roman} Potion": "劇毒藥水 {roman}",
         "Poison {roman}": "劇毒 {roman}",
@@ -4155,6 +4287,7 @@
           "Hard Stone": "巖石",
           "Ice": "冰",
           "Iron Ingot": "鐵錠",
+          "Copper Ingot": "銅錠",
           "Lapis Lazuli": "青金石",
           "Mithril": "秘銀",
           "Mycelium": "菌絲土",
@@ -4237,7 +4370,13 @@
           "Sunflower Oil": "葵花油",
           "Titanium": "鈦",
           "Treasurite": "寶藏石",
-          "Volta": "伏特電池"
+          "Volta": "伏特電池",
+          "Raw Copper": "銅原礦",
+          "Copper Ore": "銅礦石",
+          "Block of Copper": "銅方塊",
+          "Raw Iron": "鐵原礦",
+          "Raw Gold": "金原礦",
+          "Iron Alloy": "鐵合金"
         },
         "Agronomy": {
           "Brown Mushroom": "棕色蘑菇",
@@ -4306,7 +4445,12 @@
           "Spooky Water Orb": "驚悚水靈珠",
           "Winter Water Orb": "冬季水靈珠",
           "Great White Shark Tooth": "大白鯊牙齒",
-          "Great White Tooth Meal": "大白鯊牙齒粉"
+          "Great White Tooth Meal": "大白鯊牙齒粉",
+          "Walker Scute": "行者鱗甲",
+          "Soggy Skull": "濕透的頭骨",
+          "Leech Sucker": "水蛭吸盤",
+          "Glistening Scale": "閃耀鱗片",
+          "Hydra Heart": "九頭蛇之心"
         },
         "Enchanted Mining": {
           "Enchanted Cobblestone": "附魔鵝卵石",
@@ -4349,7 +4493,10 @@
           "Enchanted Sulphur Cube": "附魔硫磺方塊",
           "Enchanted Glacite": "附魔冰晶",
           "Enchanted Tungsten": "附魔鎢礦",
-          "Enchanted Umber": "附魔赭石"
+          "Enchanted Umber": "附魔赭石",
+          "Enchanted Copper Ingot": "附魔銅錠",
+          "Enchanted Copper Block": "附魔銅方塊",
+          "Enchanted Glass": "附魔玻璃"
         },
         "Enchanted Combat": {
           "Enchanted Rotten Flesh": "附魔腐肉",
@@ -4463,7 +4610,7 @@
           "Enchanted Prismarine Shard": "附魔海鱗碎片",
           "Enchanted Prismarine Crystals": "附魔海鱗晶體",
           "Enchanted Clay Ball": "附魔黏土球",
-          "Enchanted Clay Block": "附魔黏土",
+          "Enchanted Clay": "附魔黏土",
           "Enchanted Lily Pad": "附魔荷葉",
           "Condensed Lily Pad": "濃縮荷葉",
           "Enchanted Ink Sac": "附魔墨囊",
@@ -4471,7 +4618,10 @@
           "Enchanted Wet Sponge": "附魔濕海綿",
           "Diamond Lotus": "鑽石蓮花",
           "Gold Lotus": "黃金蓮花",
-          "Silver Lotus": "白銀蓮花"
+          "Silver Lotus": "白銀蓮花",
+          "Enchanted Cooked Pufferfish": "附魔烤河豚",
+          "Enchanted Cooked Tropical Fish": "附魔烤熱帶魚",
+          "Enchanted Ink Puddle": "附魔墨盅"
         },
         "Gemstone": {
           "Jade Gemstone": "翡翠寶石",
@@ -4567,7 +4717,7 @@
           "Enchanted Dandelion": "附魔蒲公英",
           "Poppy": "罌粟花",
           "Enchanted Poppy": "附魔罌粟花",
-          "End Stone Rose": "終界石玫瑰",
+          "Wilted Rose": "枯萎玫瑰",
           "Lilac": "紫丁香",
           "Orange Tulip": "橙色鬱金香",
           "Oxeye Daisy": "雛菊",
@@ -4692,7 +4842,12 @@
           "Heavy Gabagool": "重質加巴古",
           "Hypergolic Gabagool": "自燃加巴古",
           "Inferno Vertex": "煉獄節點",
-          "Inferno Apex": "煉獄頂點"
+          "Inferno Apex": "煉獄頂點",
+          "Sven Fragment": "斯溫殘片",
+          "Revenant Fragment": "亡魂殘片",
+          "Tarantula Fragment": "狼蛛殘片",
+          "Voidgloom Fragment": "幽虛殘片",
+          "Inferno Fragment": "煉獄殘片"
         },
         "Dragons": {
           "Crystal Fragment": "水晶殘片",
@@ -5032,7 +5187,13 @@
         "Bundle of Magma Arrows": "捆裝岩漿箭",
         "Kelvin Inverter": "克耳文逆變器",
         "Wilson's Engineering Plans": "威爾森的工程設計圖",
-        "Subzero Inverter": "零下逆變器"
+        "Subzero Inverter": "零下逆變器",
+        "Nature Spirit": "自然之靈",
+        "Pointy Eye": "尖眼",
+        "Unfinished Business": "未竟之事",
+        "Soul of the Omega": "歐米茄之魂",
+        "Ever Regenerating Heart": "永續再生之心",
+        "Bowl of Fresh Air": "一碗新鮮空氣"
       },
       "Other Drops": {
         "Bottled Mischief": "瓶裝淘氣",
@@ -5080,7 +5241,8 @@
         "Tier Boost Core": "階級提升核心",
         "Titanoboa Shed": "泰坦巨蟒的蛻皮",
         "True Ice": "真實之冰",
-        "Weak Wolf Catalyst": "弱狼觸媒"
+        "Weak Wolf Catalyst": "弱狼觸媒",
+        "Strong Wolf Catalyst": "強狼觸媒"
       },
       "Essence": {
         "Wither Essence": "凋零精華",
@@ -5772,8 +5934,8 @@
       "Infested DJ set": "感染 DJ 組",
       "InfiniDirt™ Wand": "無限泥土™魔杖",
       "InfiniTorch™": "無限火把™",
-      "Infinileap": "無限折躍",
-      "Infinityboom TNT": "無限爆炸 TNT",
+      "InfiniLeap™": "無限折躍™",
+      "InfiniBoom™ TNT": "無限爆炸™ TNT",
       "Jade Power Scroll": "翡翠力量卷軸",
       "Jingle Bells": "叮噹鈴",
       "Jinxed Voodoo Doll": "受詛的巫毒娃娃",
@@ -5876,7 +6038,26 @@
       "Wheel of Fate": "命運之輪",
       "Wiki Journal": "維基日誌",
       "Wild Berry": "野莓",
-      "Zog Anvil": "佐格鐵砧"
+      "Zog Anvil": "佐格鐵砧",
+      "Reassembled Golemheart": "重組魔像之心",
+      "Golemheart Chamber": "魔像心腔",
+      "Rusty's Minecart": "瑞斯提的礦車",
+      "Anomaly Detector": "異常探測器",
+      "Liquid Tuning": "液態調諧",
+      "Trade Token": "交易代幣",
+      "Slayer Promotion": "獵殺晉升",
+      "Small Copper Engine": "小型銅製引擎",
+      "Small Iron Engine": "小型鐵製引擎",
+      "Small Andesite Chunk": "小型安山岩塊",
+      "Medium Copper Engine": "中型銅製引擎",
+      "Medium Iron Engine": "中型鐵製引擎",
+      "Medium Andesite Chunk": "中型安山岩塊",
+      "Large Copper Engine": "大型銅製引擎",
+      "Large Iron Engine": "大型鐵製引擎",
+      "Large Andesite Chunk": "大型安山岩塊",
+      "Giant Copper Engine": "巨型銅製引擎",
+      "Giant Iron Engine": "巨型鐵製引擎",
+      "Giant Andesite Chunk": "巨型安山岩塊"
     },
     "Dungeon Ability": {
       "Haunt": "縈繞",
@@ -6028,6 +6209,7 @@
       "Miner Skeleton": "礦工骷髏",
       "Miner Zombie": "礦工殭屍",
       "Redstone Pigman": "紅石豬人",
+      "Redstone Piglin": "紅石豬布林",
       "Sneaky Creeper": "鬼祟苦力怕"
     },
     "Dwarven Mine": {
@@ -6073,7 +6255,14 @@
     "The Park": {
       "Howling Spirit": "狼嚎之魂",
       "Pack Spirit": "狼群之魂",
-      "Soul of the Alpha": "阿爾法之魂"
+      "Soul of the Alpha": "阿爾法之魂",
+      "Alpha Chief": "阿爾法首領",
+      "Alpha Chief Pup": "阿爾法首領幼狼",
+      "Warrior Wolf": "戰士狼",
+      "Ranger Wolf": "遊俠狼",
+      "Howling Wolf": "嚎叫狼",
+      "Explosive Wolf": "爆炸狼",
+      "Poochtergeist": "汪汪騷靈"
     },
     "Moonglade Marsh": {
       "Azure": "蔚藍魚",
@@ -6267,7 +6456,9 @@
         "Squid": "魷魚",
         "Water Hydra": "海洋九頭蛇",
         "Water Worm": "水蟲",
-        "Wiki Tiki": "威基提基"
+        "Wiki Tiki": "威基提基",
+        "Outpost Protector": "前哨守護者",
+        "Hub Guardian": "大廳守衛"
       },
       "Lava": {
         "Fiery Scuttler": "熾焰迅捷蟹",
@@ -6986,6 +7177,7 @@
     "Miscellaneous Stats": {
       "Magic Find": "魔法尋寶",
       "Pet Luck": "寵物幸運",
+      "Pet Growth": "寵物成長",
       "Speed": "速度",
       "Heat Resistance": "耐熱性",
       "Cold Resistance": "耐寒性",
@@ -7427,7 +7619,9 @@
 
       "Climb!": "攀爬！",
 
-      "Deploy": "部署"
+      "Deploy": "部署",
+      "Hunker Down": "堅守陣地",
+      "Double or Nothing": "加倍或歸零"
     }
   },
 
@@ -7445,7 +7639,8 @@
       "Absorption": "吸收",
       "Projectile Absorption": "投射物吸收",
       "One with the Fish": "與魚合一",
-      "Absorb": "吸收"
+      "Absorb": "吸收",
+      "Bite Proof": "防咬"
     },
     "Tiered": {
       "Cropier Crops": "萌根作物",
@@ -7740,6 +7935,7 @@
       "The End": "終界",
       "Crimson Isle": "緋紅炎域",
       "Gold Mine": "黃金礦坑",
+      "Golemforge": "魔像熔爐",
       "Deep Caverns": "深邃礦洞",
       "Dwarven Mines": "矮人礦坑",
       "Crystal Hollows": "水晶礦谷",
@@ -7848,6 +8044,7 @@
       "Gunpowder Mines": "火藥礦坑",
       "Lapis Quarry": "青金採石場",
       "Pigmen's Den": "豬人巢穴",
+      "Piglin's Den": "豬布林巢穴",
       "Slimehill": "黏液山丘",
       "Diamond Reserve": "鑽石礦儲",
       "Obsidian Sanctuary": "黑曜聖所",
@@ -8044,7 +8241,15 @@
       "Cavern Biome": "峽谷生態域",
       "Forest Biome": "森林生態域",
       "Haunted Biome": "鬼魅生態域",
-      "Icy Biome": "冰寒生態域"
+      "Icy Biome": "冰寒生態域",
+      "Copper Mine": "銅礦坑",
+      "Iron Mine": "鐵礦坑",
+      "Golemheart Mine": "魔像之心礦坑",
+      "Redstone Caverns": "紅石洞穴",
+      "Enchanted Cult": "附魔教團",
+      "Slimehold": "黏液村",
+      "Rock Petting Zoo": "石頭寵物園",
+      "Restless Cave": "躁動洞窟"
     }
   },
   "Profile Names": {
@@ -8113,6 +8318,7 @@
       "Biblio": "畢布里歐",
       "Bingo": "賓狗",
       "Blacksmith": "鐵匠",
+      "Blacksmith Bill": "鐵匠比爾",
       "Brigetta": "布里吉塔",
       "Builder": "建築師",
       "Captain Baha": "巴哈船長",
@@ -8147,6 +8353,7 @@
       "Kat": "凱特",
       "Karis": "卡利斯",
       "Librarian": "圖書館員",
+      "Master Librarian": "首席圖書館員",
       "Liz": "莉茲",
       "Lonely Philosopher": "孤獨的哲學家",
       "Lucius": "盧修斯",
@@ -8189,7 +8396,8 @@
       "Zarina": "扎琳娜",
       "Zog": "佐格",
       "Professor Wynd": "溫德教授",
-      "Sunny": "桑尼"
+      "Sunny": "桑尼",
+      "Angler Marvin": "釣客馬文"
     },
 
     "The Park": {
@@ -8296,7 +8504,13 @@
       "Redstone Miner": "紅石礦工",
       "Rhys": "里斯",
       "Rusty": "瑞斯提",
-      "Walter": "瓦爾特"
+      "Walter": "瓦爾特",
+      "Golemsmith Gabriel": "魔像鍛造師加百列",
+      "Elder Paige": "長老佩姬",
+      "Cultist Callum": "教徒卡倫",
+      "Emerald Miner": "綠寶石礦工",
+      "Diamond Miner": "鑽石礦工",
+      "Smelter Sienna": "熔煉師西恩娜"
     },
 
     "Dwarven Mines": {
@@ -8678,6 +8892,7 @@
       "Scarf": "斯卡夫",
       "Storm": "斯多姆",
       "Sven Packmaster": "狼王斯溫",
+      "Packmaster Soul": "狼王之魂",
       "Tarantula Broodfather": "狼蛛育父",
       "The Professor": "教授",
       "Thorn": "索恩",
