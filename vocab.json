@@ -419,7 +419,6 @@
         "Ghast Head": "地獄幽靈頭",
         "Fish Hat": "魚帽",
         "Magma Cube Head": "岩漿立方頭",
-        "Pufferfish Mask": "河豚面具",
         "Salmon Hat": "鮭魚帽",
         "Skeleton Hat": "骷髏帽",
         "Slime Hat": "史萊姆帽",
@@ -2727,7 +2726,9 @@
         "Flycatcher": "捕蠅器",
         "Enchanted Egg": "附魔雞蛋",
         "Corrupt Soil": "腐化土壤",
-        "Enchanted Shears": "附魔剪刀"
+        "Enchanted Shears": "附魔剪刀",
+        "Lazulian Brain": "青金腦袋",
+        "Slayer Promotion": "獵殺晉升"
       },
       "Shipping": {
         "Golden Hopper": "黃金漏斗",
@@ -2943,7 +2944,8 @@
       "Parrot Mask": "鸚鵡面具",
       "Salmon Mask": "鮭魚面具",
       "Snowman Mask": "雪人面具",
-      "Zombie Mask": "殭屍面具"
+      "Zombie Mask": "殭屍面具",
+      "Pufferfish Mask": "河豚面具"
     },
 
     "Boosters": {
@@ -2988,7 +2990,8 @@
       "Shiny Relic": "閃亮遺物",
       "There and Back Again": "去而復返",
       "Villager Doll": "村民娃娃",
-      "Hub Fishing Challenge Flyer": "大廳釣魚挑戰傳單"
+      "Hub Fishing Challenge Flyer": "大廳釣魚挑戰傳單",
+      "Gold Golem Pet Blueprint": "黃金魔像寵物藍圖"
     },
 
     "Mutations": {
@@ -3403,7 +3406,12 @@
         "Dollhouse": "娃娃屋",
         "Toy Box": "玩具箱",
         "Sparkling Podium": "閃亮展示台",
-        "Wishing Well": "許願井"
+        "Wishing Well": "許願井",
+        "Penguin Bed": "企鵝床",
+        "Penguin Chair": "企鵝椅",
+        "Penguin Coffee Table": "企鵝咖啡桌",
+        "Penguin Dresser": "企鵝衣櫃",
+        "Penguin Plushie": "企鵝玩偶"
       },
       "10th Anniversary Podium": {
         "10th Anniversary Podium": "十週年頒獎台"
@@ -3577,7 +3585,8 @@
         "Sun Minion Skin": "太陽工人造型",
         "Tropical Fish Minion Skin": "熱帶魚工人造型",
         "Undead Minion Skin": "不死工人造型",
-        "White Tiger Minion Skin": "白虎工人造型"
+        "White Tiger Minion Skin": "白虎工人造型",
+        "Ice Knight Minion Skin": "冰騎士工人造型"
       },
       "Other Skins": {
         "Admiral Skin": "海軍上將造型",
@@ -3604,7 +3613,16 @@
         "Shimmer Skin": "微光造型",
         "Snowglobe Skin": "雪花球造型",
         "Spirit Skin": "靈魂造型",
-        "Clover Crown Skin": "四葉草王冠造型"
+        "Clover Crown Skin": "四葉草王冠造型",
+        "Candy Cane Superior Dragon Skin": "拐杖糖菁英巨龍造型",
+        "Electric Sorrow Helmet Skin": "電光悲慟頭盔造型",
+        "Mutated Helianthus Helmet Skin": "變種幻日葵頭盔造型",
+        "Kauson Wither Goggles Skin": "Kauson 凋零護目鏡造型",
+        "Fairy Hedgehog Skin": "仙子刺蝟造型",
+        "Tundra Mooshroom Cow Skin": "凍原哞菇造型",
+        "Petal Orchid Mantis Skin": "花瓣蘭花螳螂造型",
+        "Elemental Reindeer Skin": "元素馴鹿造型",
+        "Decorated Shell Snail Skin": "彩殼蝸牛造型"
       },
       "Pet Skins": {
         "AquaSheep": "水藍綿羊",
@@ -3788,7 +3806,6 @@
       "Winding Ivy": "蜿蜒常春藤",
 
       "Super Scrubber": "超級洗刷器",
-      "Lazulian Brain": "青金腦袋",
       "Redstone Repulsor": "紅石排斥器",
       "Ore Laser": "礦石雷射",
       "Endless Bushel": "無盡之籃",
@@ -3846,7 +3863,19 @@
       "Small Witch Cauldron": "小型女巫鍋釜",
       "Medium Witch Cauldron": "中型女巫鍋釜",
       "Large Witch Cauldron": "大型女巫鍋釜",
-      "Giant Witch Cauldron": "巨型女巫鍋釜"
+      "Giant Witch Cauldron": "巨型女巫鍋釜",
+      "Small Copper Engine": "小型銅製引擎",
+      "Small Iron Engine": "小型鐵製引擎",
+      "Small Andesite Chunk": "小型安山岩塊",
+      "Medium Copper Engine": "中型銅製引擎",
+      "Medium Iron Engine": "中型鐵製引擎",
+      "Medium Andesite Chunk": "中型安山岩塊",
+      "Large Copper Engine": "大型銅製引擎",
+      "Large Iron Engine": "大型鐵製引擎",
+      "Large Andesite Chunk": "大型安山岩塊",
+      "Giant Copper Engine": "巨型銅製引擎",
+      "Giant Iron Engine": "巨型鐵製引擎",
+      "Giant Andesite Chunk": "巨型安山岩塊"
     },
 
     "Consumable": {
@@ -4118,7 +4147,8 @@
         "Locust Larva": "蝗蟲幼蟲",
         "Wriggling Larva": "蠕動幼蟲",
         "Mound of Seagrass": "海草叢",
-        "Reaper Pepper": "死神辣椒"
+        "Reaper Pepper": "死神辣椒",
+        "Liquid Tuning": "液態調諧"
       },
       "Exportable Crops": {
         "Prickly Kiss": "帶刺之吻",
@@ -4376,7 +4406,9 @@
           "Block of Copper": "銅方塊",
           "Raw Iron": "鐵原礦",
           "Raw Gold": "金原礦",
-          "Iron Alloy": "鐵合金"
+          "Iron Alloy": "鐵合金",
+          "Reassembled Golemheart": "重組魔像之心",
+          "Golemheart Chamber": "魔像心腔"
         },
         "Agronomy": {
           "Brown Mushroom": "棕色蘑菇",
@@ -6039,25 +6071,18 @@
       "Wiki Journal": "維基日誌",
       "Wild Berry": "野莓",
       "Zog Anvil": "佐格鐵砧",
-      "Reassembled Golemheart": "重組魔像之心",
-      "Golemheart Chamber": "魔像心腔",
       "Rusty's Minecart": "瑞斯提的礦車",
       "Anomaly Detector": "異常探測器",
-      "Liquid Tuning": "液態調諧",
       "Trade Token": "交易代幣",
-      "Slayer Promotion": "獵殺晉升",
-      "Small Copper Engine": "小型銅製引擎",
-      "Small Iron Engine": "小型鐵製引擎",
-      "Small Andesite Chunk": "小型安山岩塊",
-      "Medium Copper Engine": "中型銅製引擎",
-      "Medium Iron Engine": "中型鐵製引擎",
-      "Medium Andesite Chunk": "中型安山岩塊",
-      "Large Copper Engine": "大型銅製引擎",
-      "Large Iron Engine": "大型鐵製引擎",
-      "Large Andesite Chunk": "大型安山岩塊",
-      "Giant Copper Engine": "巨型銅製引擎",
-      "Giant Iron Engine": "巨型鐵製引擎",
-      "Giant Andesite Chunk": "巨型安山岩塊"
+      "Feline Blueprint Scrap": "貓咪藍圖碎片",
+      "Fool's Blueprint Scrap": "愚者藍圖碎片",
+      "Hearty Blueprint Scrap": "熱忱藍圖碎片",
+      "Hidden Blueprint Scrap": "隱藏藍圖碎片",
+      "Leafy Blueprint Scrap": "葉片藍圖碎片",
+      "Resonating Blueprint Scrap": "共鳴藍圖碎片",
+      "Ripped Blueprint Scrap": "撕裂藍圖碎片",
+      "Timed Blueprint Scrap": "計時藍圖碎片",
+      "Voided Blueprint Scrap": "虛空藍圖碎片"
     },
     "Dungeon Ability": {
       "Haunt": "縈繞",
@@ -6262,7 +6287,10 @@
       "Ranger Wolf": "遊俠狼",
       "Howling Wolf": "嚎叫狼",
       "Explosive Wolf": "爆炸狼",
-      "Poochtergeist": "汪汪騷靈"
+      "Poochtergeist": "汪汪騷靈",
+      "Restless Spirit": "躁動之靈",
+      "Wild Spirit": "野性之靈",
+      "Primal Soul": "原始之魂"
     },
     "Moonglade Marsh": {
       "Azure": "蔚藍魚",
@@ -7829,7 +7857,8 @@
         "Scatha": "史卡沙",
         "Silverfish": "蠹魚",
         "Wither Skeleton": "凋零骷髏",
-        "Snail": "蝸牛"
+        "Snail": "蝸牛",
+        "Copper Golem": "銅魔像"
       },
       "Combat": {
         "Ankylosaurus": "甲龍",
@@ -7842,7 +7871,7 @@
         "Ghoul": "食屍鬼",
         "Golden Dragon": "金龍",
         "Golden Dragon Egg": "金龍蛋",
-        "Golem": "鐵魔像",
+        "Iron Golem": "鐵魔像",
         "Grandma Wolf": "狼奶奶",
         "Griffin": "獅鷲",
         "Horse": "馬",
@@ -8397,7 +8426,9 @@
       "Zog": "佐格",
       "Professor Wynd": "溫德教授",
       "Sunny": "桑尼",
-      "Angler Marvin": "釣客馬文"
+      "Angler Marvin": "釣客馬文",
+      "Baha": "巴哈",
+      "Penelope": "潘妮洛普"
     },
 
     "The Park": {
@@ -8510,7 +8541,42 @@
       "Cultist Callum": "教徒卡倫",
       "Emerald Miner": "綠寶石礦工",
       "Diamond Miner": "鑽石礦工",
-      "Smelter Sienna": "熔煉師西恩娜"
+      "Smelter Sienna": "熔煉師西恩娜",
+      "Assistant Smith": "助理鐵匠",
+      "Banker John": "銀行家約翰",
+      "Blacksmith William": "鐵匠威廉",
+      "Copper Forger": "銅鍛造師",
+      "Crafter Carrie": "工匠凱莉",
+      "Golemsmith Gertrude": "魔像鍛造師葛楚德",
+      "Mintress": "鑄幣師",
+      "Novice Normandy": "新手諾曼第",
+      "Old Man Limestone": "石灰岩老伯",
+      "Scrapin' Sally": "拾荒莎莉",
+      "Thomas Pickson Jr.": "小湯瑪士·皮克森",
+      "Voidfisher Victor": "虛空漁夫維克多",
+      "Assistant Pick": "助理皮克",
+      "Banker Pockets": "銀行家口袋",
+      "Blacksmith Andrew": "鐵匠安德魯",
+      "Bored Piglin": "無聊的豬布林",
+      "Butcher Leo": "屠夫李奧",
+      "Byegone Elder": "往昔長老",
+      "Cartographer Jamie": "製圖師傑米",
+      "Cleric Vex": "牧師維克斯",
+      "Contemplative Piglin": "沉思的豬布林",
+      "Cultist Sowkd": "教徒索克德",
+      "Cultist Steeyul": "教徒史帝尤",
+      "Farmer Jack": "農夫傑克",
+      "Fisherman Felix": "漁夫菲利克斯",
+      "Fletcher Ryu": "製箭師流",
+      "Hungry Piglin": "飢餓的豬布林",
+      "Karl": "卡爾",
+      "Leatherworker Liam": "皮匠連恩",
+      "Librarian Lynn": "圖書館員琳恩",
+      "Old Man Duke": "杜克老伯",
+      "Piglin Chief": "豬布林酋長",
+      "Shepherd Stella": "牧羊人史黛拉",
+      "Snots": "鼻涕",
+      "Toolsmith Tom": "工具匠湯姆"
     },
 
     "Dwarven Mines": {
