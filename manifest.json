@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T14:49:33Z",
-  "notice": "NPC names: the job in 「」 (「工匠」凱莉, 「仙女」媞雅)",
+  "generated": "2026-12-10T21:30:35Z",
+  "notice": "NPC names: Fink = 芬奇 (was 芬克, like Funk); Angler = 釣客, Farmer = 農夫",
   "files": {
-    "vocab.json": {"sha256": "c2b3caaaa8fee73f38affd719651b49e13f8b67086398b6224ceea80113ce6fa", "size": 363278},
+    "vocab.json": {"sha256": "57979552450959ed86816f2deca197f60b372e8bf9e6a6abb8d1f4cba3cc73cb", "size": 363278},
     "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
     "tooltips.json": {"sha256": "25600aae3687fa5f4b7b0253ea02fbac90d84c56185886ec642b8190cbfadac5", "size": 319482},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
