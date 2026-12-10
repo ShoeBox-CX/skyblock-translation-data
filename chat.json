@@ -56,8 +56,8 @@
     "{rarity} DROP! {item} §6({mob})": "{rarity}掉落！{item} §6({mob})",
     "{rarity} CROP! {resource}": "{rarity}作物！{resource}",
     "{rarity} CROP! {resource} §e({0}{1})": "{rarity}作物！{resource} §e({0}{1})",
-    "{rarity} CROP! §r§2Seasoning §7§o(automatically donated)": "{rarity}作物！§r§2佐料 §7§o(自動貢獻)",
-    "{rarity} CROP! §r§2Seasoning §e({0}{1}) §7§o(automatically donated)": "{rarity}作物！§r§2佐料 §e({0}{1}) §7§o(自動貢獻)",
+    "{rarity} CROP! §r§2Seasoning §7§o(automatically donated)": "{rarity}作物！§r§2調味料 §7§o(自動貢獻)",
+    "{rarity} CROP! §r§2Seasoning §e({0}{1}) §7§o(automatically donated)": "{rarity}作物！§r§2調味料 §e({0}{1}) §7§o(自動貢獻)",
     "{rarity} DROP! §r§eYou dug out a {resource}§e!": "{rarity}掉落！§r§e你挖出了一個{resource}！",
 
     "You dug out a {pet} Burrow! §7({0}{1}{2})": "你挖開了一處{pet}地洞！<1>(</1>{0}{1}{2}<2>)</2>",

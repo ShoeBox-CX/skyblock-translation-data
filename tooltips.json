@@ -664,7 +664,7 @@
     "§7Earn {0} {#} {powder} §7from §bMining Events §7in the {island}§7.": "在{island}的<1>採礦活動</1>中，獲得 {0} {#} {powder}。",
     "§7Increases ability damage by {0}§7.": "§7技能傷害提升 {0}§7。",
     "§7Increases the chance to find candy during the {event} §7by {0}§7.": "§7在{event}§7期間找到糖果的機率提升 {0}§7。",
-    "§7Increases the odds of finding §2Seasonings §7by {0}§7.": "找到<1>佐料</1>的機率提升 {0}。",
+    "§7Increases the odds of finding §2Seasonings §7by {0}§7.": "找到<1>調味料</1>的機率提升 {0}。",
     "§7Increase the enchantment effects of {enchantment}§7, {enchantment2}§7 and {enchantment3} §7by {0} §7level.": "§7{enchantment}§7、{enchantment2}§7與{enchantment3} §7的附魔效果提升 {0} §7級。",
     "§7When killing an enemy, you have a {0}§7 chance to cocoon them! Cocooned enemies will quickly hatch, and can be killed again. §8(Cannot trigger in Dungeons, {pet}§8, or on Bosses).": "§7擊殺敵人時，有 {0}§7 機率將其化為繭！被化繭的敵人會迅速孵化，並可再次被擊殺。§8（無法在地下城、{pet}§8 或首領身上觸發）。",
     "§7Fart when you sneak. Reduces your {stats} §7by {0} §7for {timer} §7but grants {1} {stats2} §7for {timer2} §7and {2} §7mana. Requires at least {3} {stats3} §7to activate.": "§7潛行時放屁。你的{stats} §7降低 {0}§7，持續 {timer}§7，但獲得 {1} {stats2}§7，持續 {timer2}§7，並獲得 {2} §7魔力。需要至少 {3} {stats3} §7才能觸發。",
