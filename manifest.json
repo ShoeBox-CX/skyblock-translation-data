@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T11:12:50Z",
-  "notice": "Seasoning = 調味料: glossary entry, the three hand 佐料 replaced",
+  "generated": "2026-12-10T11:36:03Z",
+  "notice": "Guy = 神秘人; Gabagool is 卡巴古 everywhere",
   "files": {
-    "vocab.json": {"sha256": "a354cd733c9a4388e85b8be9ba437e2fc40d9757e3d2f2274cfad562140b36a2", "size": 359749},
+    "vocab.json": {"sha256": "6a63fec578adfc5d4aa14854b00f40c76ddc84ec19d707e937934b2fe5315cbc", "size": 359746},
     "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
     "tooltips.json": {"sha256": "25600aae3687fa5f4b7b0253ea02fbac90d84c56185886ec642b8190cbfadac5", "size": 319482},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
