@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T13:57:55Z",
-  "notice": "Chat: uppercase headers in 【…！】 brackets",
+  "generated": "2026-12-10T14:19:30Z",
+  "notice": "Holograms: all-caps titles in 【】 brackets",
   "files": {
     "vocab.json": {"sha256": "e651903efbdc4a36e26499b4f67185725f5c225bc329f5668facbcfad0f22d52", "size": 362846},
     "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
     "tooltips.json": {"sha256": "25600aae3687fa5f4b7b0253ea02fbac90d84c56185886ec642b8190cbfadac5", "size": 319482},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
     "uiname.json": {"sha256": "c0e8a04a0e260fdbb0c1488794ff5926ede9771148b6f3327dc5551e78bccbf7", "size": 16385},
-    "holograms.json": {"sha256": "ac146c24db6d78a4643c6b163aa97a82004e3aa119117f9537f1e91b218742a2", "size": 6634},
+    "holograms.json": {"sha256": "cbfb3c15d2c1055044ac88a845164b743ee4615eecaff00d19c85318b6749fc7", "size": 6871},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
     "chat.json": {"sha256": "84a936c4bbce0d1e0f7a6ecba97d0305a993f14947d6286f67f4f657ae07f77c", "size": 38700},
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
