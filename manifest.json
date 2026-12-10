@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T12:11:20Z",
-  "notice": "0.28 vocab checked against NEU: categories fixed, new pets and names",
+  "generated": "2026-12-10T13:57:55Z",
+  "notice": "Chat: uppercase headers in 【…！】 brackets",
   "files": {
     "vocab.json": {"sha256": "e651903efbdc4a36e26499b4f67185725f5c225bc329f5668facbcfad0f22d52", "size": 362846},
     "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
@@ -10,7 +10,7 @@
     "uiname.json": {"sha256": "c0e8a04a0e260fdbb0c1488794ff5926ede9771148b6f3327dc5551e78bccbf7", "size": 16385},
     "holograms.json": {"sha256": "ac146c24db6d78a4643c6b163aa97a82004e3aa119117f9537f1e91b218742a2", "size": 6634},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
-    "chat.json": {"sha256": "0c119ef5cd246142485368bb9cd7d76139bd11b4b15acd3184aa727ccc7f77c2", "size": 38188},
+    "chat.json": {"sha256": "84a936c4bbce0d1e0f7a6ecba97d0305a993f14947d6286f67f4f657ae07f77c", "size": 38700},
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
     "bossbar.json": {"sha256": "b62bf2a9d17efe751440ccef1f516f93102d0bee77cff56d03972d56855e0427", "size": 545},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
