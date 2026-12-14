@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-10T21:30:35Z",
-  "notice": "NPC names: Fink = 芬奇 (was 芬克, like Funk); Angler = 釣客, Farmer = 農夫",
+  "generated": "2026-12-14T07:43:52Z",
+  "notice": "Slayer wording: <mob> Slayer is 殺手, the system is 獵殺",
   "files": {
     "vocab.json": {"sha256": "57979552450959ed86816f2deca197f60b372e8bf9e6a6abb8d1f4cba3cc73cb", "size": 363278},
     "engine.json": {"sha256": "9bba19c596f4054d8083b3b607d39cd032b477334cb4f77c63aa708e525db57b", "size": 9188},
     "tooltips.json": {"sha256": "25600aae3687fa5f4b7b0253ea02fbac90d84c56185886ec642b8190cbfadac5", "size": 319482},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
-    "uiname.json": {"sha256": "c0e8a04a0e260fdbb0c1488794ff5926ede9771148b6f3327dc5551e78bccbf7", "size": 16385},
+    "uiname.json": {"sha256": "d6992e005a6d10fc8d606d6a78b7c2a544cb4df2061fd17ef59d58c1deac360a", "size": 16385},
     "holograms.json": {"sha256": "e60f59c63bac2d1551ad156f94cedcae0abe207baacc7b16b2473345667bb9a3", "size": 6874},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
     "chat.json": {"sha256": "84a936c4bbce0d1e0f7a6ecba97d0305a993f14947d6286f67f4f657ae07f77c", "size": 38700},
