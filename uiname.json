@@ -430,8 +430,27 @@
   },
   "uiname_by_menu": {
     "{item} Swapper": {
+      "Silver Mask Yellow": "銀面黃",
+      "Dark Mask Yellow": "黑面黃",
+      "Sunset": "夕陽",
+      "Dusk": "暮色",
+      "Pink": "粉紅色",
+      "Red": "紅色",
+      "Golden Mask Charcoal": "金面炭黑",
+      "Silver Mask Charcoal": "銀面炭黑",
+      "Purple": "紫色",
+      "Pastel": "粉彩",
+      "Snow": "雪",
+      "Oasis": "綠洲",
+      "Beach": "沙灘",
       "Azure": "蔚藍",
-      "Oasis": "綠洲"
+      "Aurora": "極光",
+      "Spirit": "靈魂",
+      "Teal": "青色",
+      "Golden Black Ice": "金玄冰",
+      "Black Ice": "玄冰",
+      "Forest": "森林",
+      "Sludge": "汙泥"
     }
   }
 }
