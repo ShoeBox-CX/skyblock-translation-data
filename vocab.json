@@ -2962,6 +2962,14 @@
       "Twilight Arrow Poison": "暮光箭毒"
     },
 
+    "Bazaar Categories": {
+      "{collections_res} & {collections_res2}": "{collections_res}與{collections_res2}",
+      "{pet} & {collections_res}": "{pet}與{collections_res}",
+      "{collections_res} & {item}": "{collections_res}與{item}",
+      "{resource} & {collections_res}": "{resource}與{collections_res}",
+      "{collections_res} & Beef": "{collections_res}與牛肉",
+      "Mutton & Wool": "羊肉與羊毛"
+    },
     "Garden Chips": {
       "Cropshot Chip": "作物射擊晶片",
       "Evergreen Chip": "常青晶片",
