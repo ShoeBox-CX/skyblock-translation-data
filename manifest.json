@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T06:39:52Z",
-  "notice": "Unify old wording: 戰鬥型寵物, RNG 計量表, 回復, 守望者, 獎盃獵人, 獵遊",
+  "generated": "2026-12-15T09:09:04Z",
+  "notice": "Dye-names spec done; drop the three dye holds it makes obsolete",
   "files": {
     "vocab.json": {"sha256": "1502413883d366f95b7c3a442ac52576d7a6b5de34aa81ac39db5fc755926631", "size": 363278},
-    "engine.json": {"sha256": "16c77ed45ffb11e3b0c0d78ac6eb225c6203b72c4c23610aac0ce550be751868", "size": 9205},
+    "engine.json": {"sha256": "5e65b7c8b34b0d65856e459f010dce200004840afabade7b543fee185cf3ec2e", "size": 9696},
     "tooltips.json": {"sha256": "4c03f943300452c4bc8a12bd6b01421506adfad0d019aca0f2b27e7e47e14ae5", "size": 319485},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
     "uiname.json": {"sha256": "70eef28539583cbd4763674aedf6f78776995ed01480222454e7c9919a8abe37", "size": 16385},
