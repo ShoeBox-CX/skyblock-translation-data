@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T09:57:38Z",
-  "notice": "Grand Royal skin names in the swapper, and the same names everywhere",
+  "generated": "2026-12-15T11:13:38Z",
+  "notice": "Swap messages: Sunset 夕陽, Beach 沙灘, Cherry 櫻花 everywhere",
   "files": {
     "vocab.json": {"sha256": "1502413883d366f95b7c3a442ac52576d7a6b5de34aa81ac39db5fc755926631", "size": 363278},
     "engine.json": {"sha256": "5e65b7c8b34b0d65856e459f010dce200004840afabade7b543fee185cf3ec2e", "size": 9696},
     "tooltips.json": {"sha256": "4c03f943300452c4bc8a12bd6b01421506adfad0d019aca0f2b27e7e47e14ae5", "size": 319485},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
-    "uiname.json": {"sha256": "cd105e5653c9091eb12efcd59968dd14a6cad3da860fd4889d1b9be671098b12", "size": 17426},
+    "uiname.json": {"sha256": "cb10fedf995f0158f3c367f980bbb30c866cdb2738d1fb245b9a8122d2ce0ed0", "size": 22930},
     "holograms.json": {"sha256": "e60f59c63bac2d1551ad156f94cedcae0abe207baacc7b16b2473345667bb9a3", "size": 6874},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
     "chat.json": {"sha256": "84a936c4bbce0d1e0f7a6ecba97d0305a993f14947d6286f67f4f657ae07f77c", "size": 38700},
