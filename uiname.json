@@ -1,5 +1,5 @@
 {
-  "_comment": "選單/介面內的「名稱」欄位（tooltip 第 0 行）。獨立成檔以便分子分類；可任意巢狀分組，載入時會攤平成一張查詢表。畫面標題見 guiname.json，選單敘述句見 tooltips.json 的 ui.describe。",
+  "_comment": "選單/介面內的「名稱」欄位（tooltip 第 0 行）。獨立成檔以便分子分類；可任意巢狀分組，載入時會攤平成一張查詢表。畫面標題見 guiname.json，選單敘述句見 tooltips.json 的 ui.describe。最下面的 uiname_by_menu 是只在某類選單生效的名稱：第一層是 guiname 的 key（畫面標題對到的那一個：原文、模板、raw key 或舊 key），第二層是第 0 行的英文原文，比 uiname 先查；這個段落不會攤平進 uiname，否則又會變成全域的（例：切換器裡的 Azure 是蔚藍，圖鑑裡仍是蔚藍魚）。",
   "uiname": {
     "{item} ({enchantment} {roman})": "{item}（{enchantment} {roman}）",
     "{weather}": "{weather}",
@@ -426,6 +426,12 @@
       "{0}{1} Global Skill Wisdom": "{0}{1} 全技能智慧",
       "{0} Slayer XP": "{0} 獵殺經驗",
       "{0} Dungeons and Class XP": "{0} 地下城與職業經驗"
+    }
+  },
+  "uiname_by_menu": {
+    "{item} Swapper": {
+      "Azure": "蔚藍",
+      "Oasis": "綠洲"
     }
   }
 }
