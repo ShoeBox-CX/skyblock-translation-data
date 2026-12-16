@@ -585,16 +585,16 @@
   },
 
   "triggers": {
-    "SNEAK RIGHT CLICK": "潛行右鍵施放",
-    "RIGHT CLICK": "右鍵施放",
-    "HOLD RIGHT CLICK": "按住右鍵施放",
-    "SNEAK LEFT CLICK": "潛行左鍵施放",
-    "LEFT CLICK": "左鍵施放",
-    "CLICK": "點擊切換",
-    "SNEAK": "潛行施放",
-    "ON SHOOT": "射擊使用",
-    "DOUBLE TAP JUMP": "雙擊跳躍",
-    "DIG": "挖"
+    "SNEAK RIGHT CLICK": "【潛行右鍵施放】",
+    "RIGHT CLICK": "【右鍵施放】",
+    "HOLD RIGHT CLICK": "【按住右鍵施放】",
+    "SNEAK LEFT CLICK": "【潛行左鍵施放】",
+    "LEFT CLICK": "【左鍵施放】",
+    "CLICK": "【點擊切換】",
+    "SNEAK": "【潛行施放】",
+    "ON SHOOT": "【射擊使用】",
+    "DOUBLE TAP JUMP": "【雙擊跳躍】",
+    "DIG": "【挖】"
   },
 
   "costs": {

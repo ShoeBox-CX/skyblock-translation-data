@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T16:56:13Z",
-  "notice": "Bracket-style spec done",
+  "generated": "2026-12-16T17:09:00Z",
+  "notice": "Ability and set-bonus triggers in 【】",
   "files": {
     "vocab.json": {"sha256": "7b7589435c7ac5fb64011bcd2c5fbeda08ac4f954a0d4361d606d86a45afca4b", "size": 363711},
     "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
-    "tooltips.json": {"sha256": "efb79053a1ce31ee8ed1a9b21eae7b1304c174d07ab0e3f12fd7d6af9400e0c8", "size": 319162},
+    "tooltips.json": {"sha256": "f42bceacf8d4213cc2a8d5b3c3be41f1af2f7b18bac5cda40133ace7388896e3", "size": 319222},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
     "uiname.json": {"sha256": "9325f8d95e435034c5a2219b813d161ab33afcad2e9467a11ce4ac83a1ee1829", "size": 51994},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},
