@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T10:53:32Z",
-  "notice": "Whole sentences from pack 1216-18; drop 24 more half-sentence keys",
+  "generated": "2026-12-16T12:34:32Z",
+  "notice": "CJK spacing: keep one space between Chinese and an icon",
   "files": {
     "vocab.json": {"sha256": "e0b24d664056983f5dd36995e6bd4733bef73ade47ce6ddf20eb8e7e5de2bc74", "size": 363711},
-    "engine.json": {"sha256": "5e65b7c8b34b0d65856e459f010dce200004840afabade7b543fee185cf3ec2e", "size": 9696},
+    "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
     "tooltips.json": {"sha256": "efb79053a1ce31ee8ed1a9b21eae7b1304c174d07ab0e3f12fd7d6af9400e0c8", "size": 319162},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
     "uiname.json": {"sha256": "9325f8d95e435034c5a2219b813d161ab33afcad2e9467a11ce4ac83a1ee1829", "size": 51994},
