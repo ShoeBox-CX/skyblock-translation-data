@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T17:09:00Z",
-  "notice": "Ability and set-bonus triggers in 【】",
+  "generated": "2026-12-16T18:28:15Z",
+  "notice": "Classify 22 NPC names (first /vocab-gap batch)",
   "files": {
-    "vocab.json": {"sha256": "7b7589435c7ac5fb64011bcd2c5fbeda08ac4f954a0d4361d606d86a45afca4b", "size": 363711},
+    "vocab.json": {"sha256": "feceaec06f3471e2c6e541d5f2189169a8e4bc90ba1bf465fb783b106a4f68a8", "size": 364483},
     "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
-    "tooltips.json": {"sha256": "f42bceacf8d4213cc2a8d5b3c3be41f1af2f7b18bac5cda40133ace7388896e3", "size": 319222},
+    "tooltips.json": {"sha256": "7978f5a2bd053bac7ebf77002f7128edd28b84253782a3548d5f0cf1c272f6f8", "size": 319156},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
-    "uiname.json": {"sha256": "9325f8d95e435034c5a2219b813d161ab33afcad2e9467a11ce4ac83a1ee1829", "size": 51994},
+    "uiname.json": {"sha256": "241b2fcd5bc6671507814b7db5f01344c7ae0d95b34d2961c1cb9ca04a791b4d", "size": 51976},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
     "chat.json": {"sha256": "874a71b7edb88a64f2b7f1184d11aaefa54d79cbb283ebf4350d2bdb6facff40", "size": 38713},

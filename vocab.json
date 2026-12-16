@@ -8436,7 +8436,14 @@
       "Sunny": "桑尼",
       "Angler Marvin": "【釣客】馬文",
       "Baha": "巴哈",
-      "Penelope": "潘妮洛普"
+      "Penelope": "潘妮洛普",
+      "Brigette": "布莉姬特",
+      "Alcina": "艾西娜",
+      "The Handler": "管理人",
+      "Hootie": "胡蒂",
+      "Adventurer Saul": "【冒險家】索爾",
+      "Lukas the Aquarist": "【水族館員】盧卡斯",
+      "Chantelle": "香緹兒"
     },
 
     "The Park": {
@@ -8485,7 +8492,9 @@
       "Talia": "塔利亞",
       "Teddy": "泰迪",
       "Tilus": "提盧斯",
-      "Vaeri": "瓦埃里"
+      "Vaeri": "瓦埃里",
+      "Auryon": "奧里昂",
+      "\"Hunter\" Tobias": "【獵人】托比亞斯"
     },
 
     "Torrhus Canyon": {
@@ -8531,7 +8540,8 @@
       "Tony": "托尼",
       "Treasure Hunter": "尋寶獵人",
       "Trevor": "特雷弗",
-      "Moby": "莫比"
+      "Moby": "莫比",
+      "Spaceman": "太空人"
     },
 
     "Gold Mine & Deep Caverns": {
@@ -8636,7 +8646,15 @@
       "Tarwen": "塔文",
       "Thondin": "松丁",
       "Ticket Master": "售票員",
-      "Tornora": "托諾拉"
+      "Tornora": "托諾拉",
+      "Dulin": "杜林",
+      "Brynmor": "布林莫",
+      "Fossil Excavator": "化石挖掘機",
+      "Fossil Muncher": "化石大嚼怪",
+      "Old Man Garry": "蓋瑞老伯",
+      "Puzzler": "解謎者",
+      "Silnar": "希爾納",
+      "Bomin": "波明"
     },
 
     "Crystal Hollows": {
@@ -8820,7 +8838,8 @@
       "Mees": "梅斯",
       "Sherry": "雪瑞",
       "St. Jerry": "聖誕傑瑞",
-      "Terry": "泰瑞"
+      "Terry": "泰瑞",
+      "Generow": "傑納羅"
     },
 
     "Rift Dimension": {
@@ -8926,7 +8945,9 @@
       "Wizard But Weird": "巫師但很怪",
       "Wizardman": "巫師人",
       "Yoshua": "約書亞",
-      "YrreJ": "瑞傑"
+      "YrreJ": "瑞傑",
+      "Seraphine": "瑟拉芬",
+      "Jacquelle": "賈桂兒"
     },
 
     "The Catacombs": {
@@ -8942,7 +8963,8 @@
       "Pesthunter Pamela": "【獵蟲人】帕梅拉",
       "Pamela": "帕梅拉",
       "Pesthunter Phillip": "【獵蟲人】菲利普",
-      "Phillip": "菲利普"
+      "Phillip": "菲利普",
+      "SkyMart": "天空商城"
     },
 
     "Kuudra": {

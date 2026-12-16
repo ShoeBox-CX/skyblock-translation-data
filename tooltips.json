@@ -1554,7 +1554,6 @@
             "- {area} ({roman})": "- {area}（{roman}）",
             "- Rift {area} ({roman}-{roman2})": "- 隙界{area}（{roman}-{roman2}）",
             "- Community Shop ({roman})": "- 社區商店（{roman}）",
-            "- SkyMart ({roman})": "- 天空商城（{roman}）",
             "- {npc} Garden Visitor ({roman})": "- {npc} 花園訪客（{roman}）",
             "- Mining Events ({roman})": "- 挖掘事件（{roman}）",
             "- §fFossil Excavation§7 ({roman})": "- 化石挖掘<1>（</1>{roman}<1>）</1>",
