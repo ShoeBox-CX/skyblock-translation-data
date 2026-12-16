@@ -1159,7 +1159,8 @@
         "Mythos Belt": "神話腰帶",
         "Torrhus Belt": "托赫斯腰帶",
         "Safari Belt": "獵遊腰帶",
-        "Speckled Belt": "斑點腰帶"
+        "Speckled Belt": "斑點腰帶",
+        "Red Belt": "紅帶"
       },
       "Gloves": {
         "Disinfestor Gloves": "除蟲手套",
@@ -1567,7 +1568,10 @@
           "Abiphone XIII Sapphire": "Abiphone XIII 藍寶",
           "Abiphone XIV Black": "Abiphone XIV 黑",
           "Abiphone XIV Orange": "Abiphone XIV 橙",
-          "Abiphone XIV Purple": "Abiphone XIV 紫"
+          "Abiphone XIV Purple": "Abiphone XIV 紫",
+          "Abiphone Flip+: Clockwork": "Abiphone 翻蓋機+：發條",
+          "Abiphone Flip+: Flower": "Abiphone 翻蓋機+：花朵",
+          "Abiphone Flip+: Lunar": "Abiphone 翻蓋機+：新春"
         },
         "Others Kits": {
           "Collection": {
@@ -2421,7 +2425,8 @@
       "Ferocity Enrichment": "兇猛增強器",
       "Sea Creature Chance Enrichment": "海怪生成率增強器",
       "Attack Speed Enrichment": "攻擊速度增強器",
-      "Accessory Enrichment Swapper": "飾品增強器切換工具"
+      "Accessory Enrichment Swapper": "飾品增強器切換工具",
+      "Accessory Enrichment": "飾品增強器"
     },
 
     "Reforge Stone": {
@@ -2880,7 +2885,8 @@
       "Crystal Hollows Sack": "水晶礦谷囊袋",
       "Garden Sack": "花園囊袋",
       "Events Sack": "活動囊袋",
-      "Witch's Sack": "女巫囊袋"
+      "Witch's Sack": "女巫囊袋",
+      "Vinyl Sack": "唱片囊袋"
     },
 
     "Baits": {
@@ -3419,7 +3425,8 @@
         "Penguin Chair": "企鵝椅",
         "Penguin Coffee Table": "企鵝咖啡桌",
         "Penguin Dresser": "企鵝衣櫃",
-        "Penguin Plushie": "企鵝玩偶"
+        "Penguin Plushie": "企鵝玩偶",
+        "Farming Contest Display": "農耕競賽展示"
       },
       "10th Anniversary Podium": {
         "10th Anniversary Podium": "十週年頒獎台"
@@ -3542,7 +3549,10 @@
         "Winter Barn Skin": "冬季穀倉造型",
         "Winter Homestead Barn Skin": "冬季家園穀倉造型",
         "Yacht Barn Skin": "遊艇穀倉造型",
-        "Safari Barn Skin": "狩獵地帶穀倉造型"
+        "Safari Barn Skin": "狩獵地帶穀倉造型",
+        "Enchanted Nook Barn Skin": "魔法角落穀倉造型",
+        "Harvest Barn Skin": "豐收穀倉造型",
+        "Lucky Barn Skin": "幸運穀倉造型"
       },
       "Minion Skins": {
         "Banana Monkey Minion Skin": "香蕉猴子工人造型",
@@ -3630,7 +3640,38 @@
         "Tundra Mooshroom Cow Skin": "凍原哞菇造型",
         "Petal Orchid Mantis Skin": "花瓣蘭花螳螂造型",
         "Elemental Reindeer Skin": "元素馴鹿造型",
-        "Decorated Shell Snail Skin": "彩殼蝸牛造型"
+        "Decorated Shell Snail Skin": "彩殼蝸牛造型",
+        "Golden Skin": "黃金造型",
+        "Hunter Skin": "獵人造型",
+        "Atlas Skin": "阿特拉斯造型",
+        "Awakened Eye Backpack Skin": "覺醒之眼背包造型",
+        "Black Gift Backpack Skin": "黑色禮物背包造型",
+        "Cherry Blossom Power Orb Skin": "櫻花能量球造型",
+        "Deep Sea Skin": "深海造型",
+        "Ender Knight Skin": "終界騎士造型",
+        "Garden Warrior Fermento Helmet Skin": "花園戰士赤蔘頭盔造型",
+        "Gold Gift Backpack Skin": "金禮物背包造型",
+        "Golden Turtle Egg Power Orb Skin": "黃金海龜蛋能量球造型",
+        "Grand Royal Skin": "宏偉皇家造型",
+        "Harvest Greenhouse Skin": "豐收溫室造型",
+        "Harvester Helmet Skin": "收割者頭盔造型",
+        "Hot Cocoa Backpack Skin": "熱可可背包造型",
+        "Iceberg Skin": "冰山造型",
+        "Leaf Skin": "樹葉造型",
+        "North Star Backpack Skin": "北極星背包造型",
+        "Paladin Skin": "聖騎士造型",
+        "Purple Gift Backpack Skin": "紫色禮物背包造型",
+        "Redback Skin": "紅背蜘蛛造型",
+        "Royal Skin": "皇家造型",
+        "Sentinel Warden Skin": "哨兵獄卒造型",
+        "Shipwreck Greenhouse Skin": "沉船溫室造型",
+        "Slimey Skin": "黏糊造型",
+        "Sly Fox Skin": "狡狐造型",
+        "Smoldering Ember Skin": "悶燒餘燼造型",
+        "Sorrowful Samurai Skin": "悲傷武士造型",
+        "Spectre Skin": "幽靈造型",
+        "True Warden Skin": "真獄卒造型",
+        "Trunk Skin": "樹幹造型"
       },
       "Pet Skins": {
         "AquaSheep": "水藍綿羊",
@@ -3707,7 +3748,8 @@
         "Book of Stats": "數值之書",
         "Collection Display": "收藏展示品",
         "Golden Dante Statue": "黃金 Dante 雕像",
-        "Rune": "符文"
+        "Rune": "符文",
+        "Uncommon Party Hat": "罕見派對帽"
       }
     },
     "Music Disc": {
@@ -4089,7 +4131,9 @@
         "Powder Pie": "粉末派",
         "Filet O' Fortune": "幸運魚排",
         "Chilled Pristine Potato": "冰鎮純樸馬鈴薯",
-        "Jerry Candy": "傑瑞糖果"
+        "Jerry Candy": "傑瑞糖果",
+        "Great Spook Potion": "驚魂盛宴藥水",
+        "Awkward Potion": "粗製藥水"
       },
       "Brews": {
         "Cheap Coffee": "廉價咖啡",
@@ -5756,7 +5800,13 @@
       "Secret Railroad Pass": "祕密鐵路通行證",
       "Speckled Teacup": "斑點茶杯",
       "Toy": "玩具",
-      "Wizard's Crystal": "法師的水晶"
+      "Wizard's Crystal": "法師的水晶",
+      "Jade Crystal": "翡翠水晶",
+      "Sapphire Crystal": "天藍水晶",
+      "Amber Crystal": "琥珀水晶",
+      "Topaz Crystal": "黃玉水晶",
+      "Amethyst Crystal": "紫晶水晶",
+      "Aquamarine Crystal": "海藍水晶"
     },
     "Rift": {
       "Agaricus Cap Bunch": "傘菌傘蓋串",
@@ -5864,7 +5914,14 @@
       "kcitS": "棒木",
       "knalP dooW kaO": "材木木橡",
       "llabemilS": "球姆萊史",
-      "remmaH yniT": "子鎚型小"
+      "remmaH yniT": "子鎚型小",
+      "Supreme Timecharm": "至高時之護符",
+      "Celestial Timecharm": "天界時之護符",
+      "Vampiric Timecharm": "吸血鬼時之護符",
+      "Living Timecharm": "活體時之護符",
+      "mrahcemiT esrevrorriM": "符護之時界鏡",
+      "Globulate Timecharm": "球化時之護符",
+      "SkyBlock Citizen Timecharm": "SkyBlock 公民時之護符"
     },
     "Hunt Related": {
       "Dead Man's Journal": "死者的日誌",
@@ -6090,7 +6147,107 @@
       "Resonating Blueprint Scrap": "共鳴藍圖碎片",
       "Ripped Blueprint Scrap": "撕裂藍圖碎片",
       "Timed Blueprint Scrap": "計時藍圖碎片",
-      "Voided Blueprint Scrap": "虛空藍圖碎片"
+      "Voided Blueprint Scrap": "虛空藍圖碎片",
+      "Helix Tree Gifts": "螺旋樹之餽贈",
+      "Sun Gecko Essence": "太陽壁虎精華",
+      "Mangrove Tree Gifts": "紅樹林樹之餽贈",
+      "Ephemeral Gratitude": "短暫的感激",
+      "Kernel": "玉米粒",
+      "Unfulfilled Jerryseed": "未滿足的傑瑞種子",
+      "Conclamatus Glyph": "Conclamatus 符文",
+      "Fairy Wings": "仙女之翼",
+      "Fig Tree Gifts": "無花果樹之餽贈",
+      "Firmitas Glyph": "Firmitas 符文",
+      "Fortis Glyph": "Fortis 符文",
+      "Pernimius Glyph": "Pernimius 符文",
+      "Potentia Glyph": "Potentia 符文",
+      "Robur Glyph": "Robur 符文",
+      "Rogue Flesh": "流氓之肉",
+      "Shadows indicate riddles, illuminating unseen stars": "暗影示謎，照亮無形之星",
+      "The Soup": "那碗湯",
+      "Validus Glyph": "Validus 符文",
+      "Vanguard Corpse": "先鋒屍體",
+      "Vis Glyph": "Vis 符文",
+      "An Extremely Difficult Item For You To Find": "對你來說極度難找的物品",
+      "Campaign Poster": "競選海報",
+      "Catacombs Gobbler": "地下陵墓吞噬者",
+      "Drone Mod: Mining Off Camera": "無人機模組：鏡頭外的挖掘",
+      "Ghostfly's Soul": "幽靈蠅的靈魂",
+      "Great Spook Reforging Manual": "驚魂盛宴重鑄手冊",
+      "Lapis Corpse": "青金石屍體",
+      "Moldy Muffin": "發霉的瑪芬",
+      "Noisy Pearl": "喧鬧珍珠",
+      "Obscure Ending": "晦澀的結局",
+      "Poltergeist Pitchfork": "騷靈草叉",
+      "Ray of Helios": "赫利俄斯之光",
+      "Scary Grimoire": "恐怖魔典",
+      "Splendid Drawing of a Fish": "精美的魚之畫",
+      "Warden Art": "獄卒畫作",
+      "Nadeshiko Dye": "撫子染料",
+      "Chocolate Dye": "巧克力染料",
+      "Aquamarine Dye": "海藍染料",
+      "Archfiend Dye": "惡魔染料",
+      "Celeste Dye": "天藍染料",
+      "Fossil Dye": "化石染料",
+      "Iceberg Dye": "冰山染料",
+      "Mythological Dye": "神話染料",
+      "Pure Black Dye": "純黑染料",
+      "Pure White Dye": "純白染料",
+      "Aurora Dye": "極光染料",
+      "Beach Dye": "沙灘染料",
+      "Black Ice Dye": "玄冰染料",
+      "Black Opal Dye": "黑蛋白石染料",
+      "Bone Dye": "骨頭染料",
+      "Brass Dye": "黃銅染料",
+      "Byzantium Dye": "拜占庭染料",
+      "Carmine Dye": "胭脂紅染料",
+      "Celadon Dye": "青瓷染料",
+      "Charcoal Dye": "木炭染料",
+      "Cyclamen Dye": "仙客來染料",
+      "Dung Dye": "糞肥染料",
+      "Dusk Dye": "暮色染料",
+      "Emerald Dye": "綠寶石染料",
+      "Flame Dye": "火焰染料",
+      "Forest Dye": "森林染料",
+      "Frog Dye": "青蛙染料",
+      "Frostbitten Dye": "霜凍染料",
+      "Hellebore Dye": "聖誕玫瑰染料",
+      "Holly Dye": "冬青染料",
+      "Jade Dye": "翡翠染料",
+      "Jerry Dye": "傑瑞染料",
+      "Kingfisher Dye": "翠鳥染料",
+      "Lava Dye": "熔岩染料",
+      "Livid Dye": "勒維德染料",
+      "Lucky Dye": "幸運染料",
+      "Mango Dye": "芒果染料",
+      "Marine Dye": "海軍藍染料",
+      "Matcha Dye": "抹茶染料",
+      "Midnight Dye": "午夜染料",
+      "Mocha Dye": "摩卡染料",
+      "Necron Dye": "納克隆染料",
+      "Nyanza Dye": "尼安薩染料",
+      "Oasis Dye": "綠洲染料",
+      "Ocean Dye": "海洋染料",
+      "Pastel Sky Dye": "粉彩天空染料",
+      "Pearlescent Dye": "珠光染料",
+      "Pelt Dye": "毛皮染料",
+      "Periwinkle Dye": "長春花染料",
+      "Portal Dye": "傳送門染料",
+      "Pure Blue Dye": "純藍染料",
+      "Pure Yellow Dye": "純黃染料",
+      "Red Tulip Dye": "紅色鬱金香染料",
+      "Rose Dye": "玫瑰染料",
+      "Sangria Dye": "桑格利亞染料",
+      "Secret Dye": "祕密染料",
+      "Sludge Dye": "汙泥染料",
+      "Snowflake Dye": "雪花染料",
+      "Spooky Dye": "驚悚染料",
+      "Sunflower Dye": "向日葵染料",
+      "Sunset Dye": "夕陽染料",
+      "Tentacle Dye": "觸手染料",
+      "Treasure Dye": "寶藏染料",
+      "Warden Dye": "獄卒染料",
+      "Wild Strawberry Dye": "野草莓染料"
     },
     "Dungeon Ability": {
       "Haunt": "縈繞",

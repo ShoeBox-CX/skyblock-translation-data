@@ -335,7 +335,6 @@
     "Your Pickaxe ability is on cooldown for {timer}.": "你的挖掘技能還有 {timer} 冷卻時間。",
     "Your {mining.perk} destroyed {0} blocks!": "你的{mining.perk}破壞了 {0} 個方塊！",
     "{0}§5§l CRYSTAL FOUND": "{0}§5§l 尋獲水晶",
-    "Aquamarine Crystal": "海藍水晶",
     "Use this Crystal in the §6Dwarven Forge §7to make": "在§6矮人冶煉廠§7使用該水晶以製作",
     "better items!": "更好的道具！",
     "COMPACT! §r§fYou found a {resource}!": "「壓縮！」§r§f你尋獲了一個 {resource}！",

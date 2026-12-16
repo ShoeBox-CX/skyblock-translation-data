@@ -1373,7 +1373,7 @@
             "§7Increases your chances of finding a {island} containing a §dGemstone Crystal§7 by {0}.": "提升發現擁有<1>寶石水晶</1>的{island}的機率 {0}。",
             "§7Gain a {0} chance to get {1} item when looting a §bFrozen Corpse§7.": "搜刮<1>冰凍屍體</1>時，{0} 機率額外發現 {1} 件道具。",
             "§7Gain a {0} chance to spawn {1} §bFrozen Corpse §7when entering a {island} you summoned.": "§7當你進入你生成的{island}時，{0} 機率額外生成 {1} 具§b冰凍屍體§7。",
-            "§7Increases your chances of finding a {island} containing a §fVanguard Corpse§7 by {0}.": "提升發現擁有<1>先鋒屍體</1>的{island}的機率 {0}。"
+            "§7Increases your chances of finding a {island} containing a §f{item}§7 by {0}.": "提升發現擁有{item}的{island}的機率 {0}。"
           },
 
           "Handy Block Guide": {
@@ -1406,20 +1406,12 @@
             "Crystal Hollows": {
               "{resource} Collector": "{resource}收集者",
               "{collections_res} Miner": "{collections_res}礦工",
-              "Amber Crystal Hunter": "琥珀水晶獵人",
-              "Amethyst Crystal Hunter": "紫晶水晶獵人",
-              "Sapphire Crystal Hunter": "天藍水晶獵人",
-              "Jade Crystal Hunter": "翡翠水晶獵人",
-              "Topaz Crystal Hunter": "黃玉水晶獵人",
+              "{item} Hunter": "{item}獵人",
 
               "Collect {0} {resource}.": "收集 {0} 顆{resource}。",
               "Mine {0} {collections_res}.": "挖掘 {0} 顆{collections_res}。",
               "Slay {0} §cGoblins§7 in the {area}.": "在{area}擊殺 {0} 隻§c哥布林§7。",
-              "Find an §6Amber Crystal§7 in the {area}.": "在{area}取得§6琥珀水晶§7。",
-              "Find an §5Amethyst Crystal§7 in the {area}.": "在{area}取得§5紫晶水晶§7。",
-              "Find an §bSapphire Crystal§7 in the {area}.": "在{area}取得§b天藍水晶§7。",
-              "Find an §aJade Crystal§7 in the {area}.": "在{area}取得§a翡翠水晶§7。",
-              "Find an §eTopaz Crystal§7 in the {area}.": "在{area}取得§e黃玉水晶§7。"
+              "Find an §6{item}§7 in the {area}.": "在{area}取得§6{item}§7。"
             },
             "Glacite Tunnels": {
               "Mineshaft Explorer": "礦井探索家",
@@ -1449,8 +1441,8 @@
 
             "Tokens of the Forest: {0}": "森林之證：{0}",
             "§7Gain §aTokens of the Forest §7by leveling up your §aHeart of the Forest §7tiers.": "§7透過提升你的§a森林之心§7階級以獲得更多§a森林之證§7。",
-            "{whisper} are dropped from §aFig§7 and §2Mangrove Tree Gifts §7on the {island}.": "{whisper}可以從{island}上的<1>無花果</1>與<2>紅樹林木</2>的樹之餽贈獲得。",
-            "{whisper} are dropped from §6Helix Tree Gifts §7on {island}.": "{whisper}可以從{island}上的<1>螺旋樹之餽贈</1>獲得。",
+            "{whisper} are dropped from §aFig§7 and §2{item} §7on the {island}.": "{whisper}可以從{island}上的<1>無花果</1>與{item}獲得。",
+            "{whisper} are dropped from §6{item} §7on {island}.": "{whisper}可以從{island}上的{item}獲得。",
             "You have unlocked this tier. All perks and abilities on this tier are available for unlocking with §aToken of the Forest§7.": "你已解鎖此階級。你可以透過<1>森林之證</1>解鎖此階級的任何能力加成或技能了。",
             "Access to {island}": "開放前往{island}",
             "§8+§aForaging Clover Emblem {0}": "§8+§a伐木幸運草徽章 {0}",
@@ -1494,7 +1486,7 @@
             "Trees Remaining: {0}": "剩餘樹木：{0}",
             "Every SkyBlock day, you receive a random effect.": "每個 Skyblock 日，你會隨機獲得其中一個效果。",
             "A particle appears on every nearby tree. Cutting the marked log grants you a {0} {stats} on that hit.": "一種粒子效果會在你周遭的樹木上顯現。砍下被標記的木頭會使你的那一擊獲得 {0} {stats}。",
-            "§aFig§7 and §2Mangrove Tree Gifts §7give {0} {whisper} and §6Helix Tree Gifts §7give {1} {whisper2}.": "無花果<1>和</1><2>紅樹林木之餽贈</2><1>給予</1> {0} {whisper}<1>，而</1><4>螺旋樹之餽贈</4><1>則是給予</1> {1} {whisper2}<1>。</1>",
+            "§aFig§7 and §2{item} §7give {0} {whisper} and §6{item2} §7give {1} {whisper2}.": "無花果<1>和</1>{item}<1>給予</1> {0} {whisper}<1>，而</1>{item2}<1>則是給予</1> {1} {whisper2}<1>。</1>",
             "The first §2Tree Gift §7you obtain every day will contain a §2Basic Safari Ticket§7.": "你每天獲得的第一份<1>樹之餽贈</1>會包含一張<2>基礎獵遊門票</2>。",
             "Your Throwing Axes gain permanent homing abilities towards trees on {island}.": "當你在{island}時，你的飛斧獲得自動瞄準樹木的能力。",
             "Grants {0}{stats} and {1}{stats2} while on §2Foraging Islands§7.": "當你在<1>伐木型島嶼</1>時，獲得 {0}{stats} 和 {1}{stats2}。",
