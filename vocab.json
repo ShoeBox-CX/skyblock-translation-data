@@ -7441,7 +7441,9 @@
       "Woodsplitter": "劈木者",
       "Quick Bite": "快咬",
       "Pyroclasm": "熔岩爆發",
-      "Toxophilite": "弓術家"
+      "Toxophilite": "弓術家",
+      "Butcher": "屠宰",
+      "Telekinesis": "心靈傳動"
     }
   },
 
@@ -8443,7 +8445,43 @@
       "Hootie": "胡蒂",
       "Adventurer Saul": "【冒險家】索爾",
       "Lukas the Aquarist": "【水族館員】盧卡斯",
-      "Chantelle": "香緹兒"
+      "Chantelle": "香緹兒",
+      "Jack": "傑克",
+      "Stella": "史黛拉",
+      "Duke": "杜克",
+      "Jamie": "傑米",
+      "Vex": "維克斯",
+      "Andrew": "安德魯",
+      "Leo": "李奧",
+      "Shen's Agent": "申的代理人",
+      "Lynn": "琳恩",
+      "Tom": "湯姆",
+      "Croesus": "克羅伊斯",
+      "Curator": "策展人",
+      "Grumblefoot": "葛朗伯富特",
+      "Guildford": "吉爾福德",
+      "Ludleth": "勒德勒斯",
+      "Vargul": "瓦古爾",
+      "Agnes": "艾格妮絲",
+      "Felix": "菲利克斯",
+      "Liam": "連恩",
+      "Doug": "道格",
+      "Ryu": "流",
+      "Billy Joe": "比利·喬",
+      "HYPIXEL DISCORD": "HYPIXEL DISCORD",
+      "Tyashoi Alchemist": "【煉金術師】泰亞修伊",
+      "Carnival Cowboy": "嘉年華牛仔",
+      "Carnival Fisherman": "嘉年華漁夫",
+      "Carnival Leader": "嘉年華團長",
+      "Carnival Pirateman": "嘉年華海盜",
+      "Ghost of Armorsmith": "盔甲匠的鬼魂",
+      "Ghost of Baking Specialist": "烘焙專家的鬼魂",
+      "Ghost of Game Agent": "遊戲代理的鬼魂",
+      "Ghost of Goon": "打手的鬼魂",
+      "Ghost of Warren": "沃倫的鬼魂",
+      "Farmer Rigby": "【農夫】瑞格比",
+      "Scorpius' Ex-Lawyer": "天蠍星的前律師",
+      "Pig Shop": "小豬商店"
     },
 
     "The Park": {
@@ -8460,7 +8498,8 @@
       "Old Shaman Nyko": "【老薩滿】尼克歐",
       "Romero": "羅密歐",
       "Ryan": "瑞恩",
-      "Vanessa": "凡妮莎"
+      "Vanessa": "凡妮莎",
+      "Joyful Viking": "歡樂維京人"
     },
 
     "Moonglade Marsh": {
@@ -8494,7 +8533,17 @@
       "Tilus": "提盧斯",
       "Vaeri": "瓦埃里",
       "Auryon": "奧里昂",
-      "\"Hunter\" Tobias": "【獵人】托比亞斯"
+      "\"Hunter\" Tobias": "【獵人】托比亞斯",
+      "Hunter Dennis": "【獵人】丹尼斯",
+      "Birdwatcher Tim": "【賞鳥人】提姆",
+      "Hunter Billy": "【獵人】比利",
+      "Hunter Harry": "【獵人】哈利",
+      "Hunter Jasper": "【獵人】賈斯柏",
+      "Hunter Luigi": "【獵人】路易吉",
+      "Hunter Reeves": "【獵人】里夫斯",
+      "Huntress Melissa": "【女獵人】梅莉莎",
+      "Hunter Lennard": "【獵人】倫納德",
+      "Huntress Alissa": "【女獵人】艾莉莎"
     },
 
     "Torrhus Canyon": {
@@ -8541,7 +8590,8 @@
       "Treasure Hunter": "尋寶獵人",
       "Trevor": "特雷弗",
       "Moby": "莫比",
-      "Spaceman": "太空人"
+      "Spaceman": "太空人",
+      "Husbandry Merchant": "畜牧商人"
     },
 
     "Gold Mine & Deep Caverns": {
@@ -8654,7 +8704,14 @@
       "Old Man Garry": "蓋瑞老伯",
       "Puzzler": "解謎者",
       "Silnar": "希爾納",
-      "Bomin": "波明"
+      "Bomin": "波明",
+      "Ian": "伊恩",
+      "Ivy": "艾薇",
+      "Researcher Beryl": "【研究員】貝瑞爾",
+      "Emissary Lissandra": "【特使】麗山卓",
+      "Ivan": "伊凡",
+      "Researcher Jade": "【研究員】潔德",
+      "Forge Foreman": "鍛造工頭"
     },
 
     "Crystal Hollows": {
@@ -8799,7 +8856,9 @@
       "Vesuvius": "維蘇威",
       "Vulcan": "伏爾坎",
       "Yoink": "悠因克",
-      "Ziri": "齊里"
+      "Ziri": "齊里",
+      "Kuudra Archaeologist": "庫德拉考古學家",
+      "Kuudra Gatekeeper": "庫德拉守門人"
     },
 
     "Backwater Bayou": {
@@ -8947,7 +9006,26 @@
       "Yoshua": "約書亞",
       "YrreJ": "瑞傑",
       "Seraphine": "瑟拉芬",
-      "Jacquelle": "賈桂兒"
+      "Jacquelle": "賈桂兒",
+      "Dr. Hibble": "希博博士",
+      "Sun Gecko Essence Shop": "太陽壁虎精華商店",
+      "Election Worker Creed": "【選務人員】克里德",
+      "Election Worker Dust": "【選務人員】達斯特",
+      "Election Worker Frankie": "【選務人員】法蘭基",
+      "Election Worker Harriette": "【選務人員】哈莉葉特",
+      "Election Worker Soma": "【選務人員】索瑪",
+      "Election Worker Stain": "【選務人員】史坦",
+      "Election Worker Violetta": "【選務人員】薇奧莉塔",
+      "Protester Creed": "【抗議者】克里德",
+      "Protester Dust": "【抗議者】達斯特",
+      "Protester Frankie": "【抗議者】法蘭基",
+      "Protester Harriette": "【抗議者】哈莉葉特",
+      "Protester Soma": "【抗議者】索瑪",
+      "Protester Stain": "【抗議者】史坦",
+      "Protester Violetta": "【抗議者】薇奧莉塔",
+      "Old Election Box": "舊投票箱",
+      "ttemme .rD": "士博特密艾",
+      "Argofay Branchstrutter": "厄戈法踏枝者"
     },
 
     "The Catacombs": {
@@ -8964,7 +9042,10 @@
       "Pamela": "帕梅拉",
       "Pesthunter Phillip": "【獵蟲人】菲利普",
       "Phillip": "菲利普",
-      "SkyMart": "天空商城"
+      "SkyMart": "天空商城",
+      "Feast Chef Ted": "【盛宴主廚】泰德",
+      "Feast Baker Scott": "【盛宴烘焙師】史考特",
+      "Madame Eleanor Q. Goldsworth III": "埃莉諾·Q·戈茲沃斯夫人三世"
     },
 
     "Kuudra": {
