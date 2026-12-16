@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T10:42:48Z",
-  "notice": "Drop 25 half-sentence keys now covered by whole sentences; queue 23 more, bounty pack 1216-18",
+  "generated": "2026-12-16T10:53:32Z",
+  "notice": "Whole sentences from pack 1216-18; drop 24 more half-sentence keys",
   "files": {
     "vocab.json": {"sha256": "e0b24d664056983f5dd36995e6bd4733bef73ade47ce6ddf20eb8e7e5de2bc74", "size": 363711},
     "engine.json": {"sha256": "5e65b7c8b34b0d65856e459f010dce200004840afabade7b543fee185cf3ec2e", "size": 9696},
-    "tooltips.json": {"sha256": "4c43f3c9e8061bd75f232b8fe5cf439d227de26f45ee18d55ac4b135ee4788bf", "size": 319162},
+    "tooltips.json": {"sha256": "efb79053a1ce31ee8ed1a9b21eae7b1304c174d07ab0e3f12fd7d6af9400e0c8", "size": 319162},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
     "uiname.json": {"sha256": "9325f8d95e435034c5a2219b813d161ab33afcad2e9467a11ce4ac83a1ee1829", "size": 51994},
     "holograms.json": {"sha256": "e60f59c63bac2d1551ad156f94cedcae0abe207baacc7b16b2473345667bb9a3", "size": 6874},

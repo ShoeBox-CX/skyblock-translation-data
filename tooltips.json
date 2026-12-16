@@ -3173,7 +3173,7 @@
             "§7Grants {0}{stats} §7for every other {pet} {item} §7on the island, up to {1} §7frogs.": "§7島上每多一隻其他的{pet} {item}§7，即獲得 {0}{stats}§7，最多 {1} §7隻青蛙。"
           },
           "Giraffe": {
-            "Grants {0}{stats}": "Grants {0}{stats}",
+            "Grants {0}{stats}": "獲得 {0}{stats}",
             "§7Increases your melee damage by {0} §7if you are more than {1}§7 blocks away from the target": "§7當你距離目標超過 {1}§7 格時，近戰傷害提升 {0}",
             "§7Increases your {stats} §7and {stats2} §7by {0} §7for every {1}{stats3} §7over {2}{3} §7(up to {4}{5}§7)": "§7{stats3} §7每超過 {2}{3} §7的每 {1}，你的{stats} §7與{stats2} §7便提升 {0} §7（上限 {4}{5}§7）"
           },
