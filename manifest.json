@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T16:42:58Z",
-  "notice": "Headers in 「」, NPC job titles in 【】",
+  "generated": "2026-12-16T16:56:13Z",
+  "notice": "Bracket-style spec done",
   "files": {
     "vocab.json": {"sha256": "7b7589435c7ac5fb64011bcd2c5fbeda08ac4f954a0d4361d606d86a45afca4b", "size": 363711},
     "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
@@ -10,7 +10,7 @@
     "uiname.json": {"sha256": "9325f8d95e435034c5a2219b813d161ab33afcad2e9467a11ce4ac83a1ee1829", "size": 51994},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
-    "chat.json": {"sha256": "18486a42a801054435fd2d7e00864c6644ff3bdf586df660d47278b41ff3b9fc", "size": 38700},
+    "chat.json": {"sha256": "874a71b7edb88a64f2b7f1184d11aaefa54d79cbb283ebf4350d2bdb6facff40", "size": 38713},
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
     "bossbar.json": {"sha256": "b62bf2a9d17efe751440ccef1f516f93102d0bee77cff56d03972d56855e0427", "size": 545},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
