@@ -8,7 +8,6 @@
     "Pet": "寵物",
     "Go Back": "返回",
     "Close": "關閉介面",
-    "Confirm": "確認",
     "Cancel": "取消",
     "Next Page": "下一頁",
     "Previous Page": "上一頁",
@@ -27,22 +26,17 @@
     "Mining Stats": "挖掘數值",
     "Farming Stats": "農耕數值",
     "Foraging Stats": "伐木數值",
-    "Fishing Stats": "釣魚數值",
     "Miscellaneous Stats": "雜項數值",
     "Hunting Stats": "狩獵數值",
     "Wisdom Stats": "睿智數值",
     "Rift Stats": "",
-    "Active Effects": "已啟用的效果",
-    "SkyBlock Achievements": "SkyBlock 成就",
     "{stats} {0}": "{stats} {0}",
     "Toggle Show All Stats": "切換顯示全部數值",
 
     "{session} {event}": "{session} {event}",
     "{event}": "{event}",
     "Calendar": "月曆",
-    "Event Rewards": "活動獎勵",
     "Mayor {npc}": "{npc}市長",
-    "Chocolate Factory": "巧克力工廠",
 
     "Show Skill Rankings": "展示各項技能排名",
     "Hide Skill Rankings": "隱藏各項技能排名",
@@ -93,7 +87,6 @@
     "Archer {0} {1}": "弓箭手 {0} {1}",
     "Tank {0}": "坦克 {0}",
     "Tank {0} {1}": "坦克 {0} {1}",
-    "Your Essence": "你的精華",
     "Catacombs Mastery {0}": "地下陵墓精通 {0}",
     "The Catacombs {0} {1}": "地下陵墓 {0} {1}",
     "Healer Level {0}": "補師等級 {0}",
@@ -111,14 +104,8 @@
     "Ghost Abilities": "幽靈技能",
 
 
-    "Bestiary": "怪物圖鑑",
-    "Slayer": "獵殺",
 
     "Garden Level {roman}": "花園等級 {roman}",
-    "Configure Plots": "管理地塊",
-    "Garden Upgrades": "花園升級",
-    "Crop Upgrades": "作物升級",
-    "Greenhouse Upgrades": "溫室升級",
     "Growth Speed": "生長速度",
     "Plant Yield": "作物產出",
     "Plot Limit": "地塊上限",
@@ -126,35 +113,22 @@
     "{npc}": "{npc}",
     "Farming Essentials": "農耕要素",
     "Farming Tools": "各項農具",
-    "Barn Skins": "穀倉造型",
-    "Greenhouse Skins": "溫室造型",
     "Pests": "害蟲",
-    "Garden Milestones": "花園里程碑",
-    "Crop Milestones": "作物里程碑",
-    "Visitor Milestones": "訪客里程碑",
-    "Garden Skins": "花園造型",
     "Set Speed per Crop": "設定收割不同作物時的移素",
-    "Garden Time": "花園時間",
-    "Manage Chips": "管理晶片",
 
     "{0} Bait Guide": "{0} 魚餌指南",
     "{0} Sea Creature Guide": "{0} 海怪指南",
     "{0} Rod Part Guide": "{0} 釣竿部件指南",
 
-    "Heart of the Mountain": "礦山之心",
     "{0} Handy Block Guide": "{0} 方塊指南手冊",
     "Commission {0}{1}": "委託 {0}{1}",
     "Commission {0}{1} §a§lNEW": "委託 {0}{1} §a§l新",
-    "Commission Milestones": "委託里程碑",
     "Milestone {roman} Rewards": "里程碑 {roman} 獎勵",
 
-    "Heart of the Forest": "森林之心",
 
     "{0} Enchantment Guide": "{0} 附魔指南",
 
     "Hunting Skill": {
-      "Hunting Box": "狩獵盒",
-      "Attribute Menu": "特性目錄",
 
       "{mob} NEW SHARD": "{mob} §d§l新碎片",
       "Parent": "親代",
@@ -163,7 +137,6 @@
     },
 
     "Catacombs RNG Meters": "地下陵墓 RNG 保底條",
-    "Catacombs Profile": "地下陵墓檔案",
 
     "{item} Recipes": "{item}配方",
     "{collections_res} {roman}": "{collections_res} {roman}",
@@ -196,15 +169,12 @@
     "Your SkyBlock Level Ranking": "你的 Skyblock 等級排行",
     "Level {0}": "等級 {0}",
     "No Milestone!": "已無里程碑！",
-    "Ways to Level Up": "升級方法",
     "{0} SkyBlock XP Guide": "{0} Skyblock 經驗指南",
-    "Leveling Rewards": "升級獎勵",
     "Prefix Emblems": "前綴徽章",
     "SkyBlock Levels in Chat": "聊天室中顯示 Skyblock 等級",
 
     "Chapter":{
       "Chapters": "篇章",
-      "Quest Log": "任務日誌",
       "Chapter {roman}": "第 {roman} 章",
       "Completion Rewards": "完成獎勵",
 
@@ -223,12 +193,6 @@
     "Last Page": "最後一頁",
     "Toolkits": "工具箱",
 
-    "Sack of Sacks": "大囊袋",
-    "Fishing Bag": "漁獲袋",
-    "Potion Bag": "藥水袋",
-    "Quiver": "箭袋",
-    "Accessory Bag": "飾品袋",
-    "Time Pocket": "時空口袋",
     "Insert inventory": "收納物品欄",
     "Pickup All": "取出全部",
     "Use Baits From Bag": "使用漁獲袋中的魚餌",
@@ -260,7 +224,6 @@
     "§aThe Rift§7 - §bWizard Tower": "§a混沌隙界§7 - §b巫師塔",
     "Warp to: {island}": "傳送至：{island}",
     "Advanced Mode": "進階模式",
-    "Island Browser": "島嶼瀏覽器",
 
     "Undiscovered Island": "未發現的島嶼",
     "Your Island": "你的島嶼",
@@ -305,7 +268,6 @@
     "Rare Drop Sounds": "稀有掉落音效",
     "Menu Sounds": "介面音效",
     "{stats} Sounds": "{stats}音效",
-    "Chat Settings": "聊天室設定",
     "Ability Chat": "技能訊息",
     "Ability Cooldown Chat": "技能冷卻訊息",
     "{stats} Chat": "{stats}觸發訊息",
@@ -313,7 +275,6 @@
     "Auto-Recombobulator Chat": "自動重組觸發訊息",
     "Sack Notifications": "囊袋通知",
     "Fire Sale Notifications": "Fire Sale 通知",
-    "API Settings": "API 設定",
     "API: §eSkills": "API：§e技能",
     "API: §eCollections": "API：§e收藏",
     "API: §eInventory": "API：§e物品欄",
@@ -324,12 +285,10 @@
     "Visits: §eFriends": "拜訪權：§e好友",
     "Visits: §2Guild": "拜訪權：§2公會",
     "Banking API": "銀行 API",
-    "Island Management": "島嶼管理",
     "Tablist Widgets": "TAB 介面小工具",
 
     "Tier {0}": "第 {0} 階",
     "Crystal Hollows Crystals": "水晶礦谷的眾水晶",
-    "Crystal Nucleus RNG Meter": "水晶礦谷 RNG 保底條",
     "Reset Heart of the Mountain": "重置礦山之心",
     "Mining Speed": "挖掘速度",
     "Mining Speed Boost": "挖掘速度加成",
@@ -421,7 +380,6 @@
 
       "Weather Guide": "天氣指南",
       "Weather Alert System": "天氣警報系統",
-      "Returning Player Rewards": "回鍋玩家福利",
       "{0} Coins": "{0} 遊戲幣",
       "{0}{1} Global Skill Wisdom": "{0}{1} 全技能智慧",
       "{0} Slayer XP": "{0} 獵殺經驗",

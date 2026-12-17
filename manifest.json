@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T01:11:44Z",
-  "notice": "Online edits #90 and #185; 終界蟎 throughout; Gold Golem is a pet",
+  "generated": "2026-12-17T02:11:39Z",
+  "notice": "Menu names: colour tags on multi-colour names, Coach Jackrabbit; spec done",
   "files": {
     "vocab.json": {"sha256": "df3b727f83bc396e286b90331c5be2fbec1d77d26c268ee4835713ec7cfb8989", "size": 414085},
     "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
     "tooltips.json": {"sha256": "cf0e1afb954c8d3bc6a36c8783ceba10e65dbd94a1124a249e9808f21de6afbb", "size": 318326},
-    "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
-    "uiname.json": {"sha256": "241b2fcd5bc6671507814b7db5f01344c7ae0d95b34d2961c1cb9ca04a791b4d", "size": 51976},
+    "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
+    "uiname.json": {"sha256": "7876734b083b1b23aa07b35af588405af4c07d467852fa953be1e4fa31a07ac5", "size": 50342},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
     "chat.json": {"sha256": "bea91ee74f3ece0f4d52d540166f0755d42c2ce0eb9657d70a2541bca95ce468", "size": 38671},
