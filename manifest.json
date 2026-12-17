@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T00:46:23Z",
-  "notice": "Divine Gift is a consumable now, not an enchantment",
+  "generated": "2026-12-17T00:53:26Z",
+  "notice": "Vocab gap: settle the last 17 names; the report is empty",
   "files": {
-    "vocab.json": {"sha256": "4559c1e5a2f87f346a8d49e9e177eaf74cea5c2e94bc7a76591b8320a05d15f4", "size": 413998},
+    "vocab.json": {"sha256": "3eb671b4681a08be977887a2828e3c22b8b0c2d5a14a23df3464e25e680ade2c", "size": 414038},
     "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
     "tooltips.json": {"sha256": "cf0e1afb954c8d3bc6a36c8783ceba10e65dbd94a1124a249e9808f21de6afbb", "size": 318326},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
