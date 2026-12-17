@@ -387,6 +387,12 @@
     }
   },
   "uiname_by_menu": {
+    "Garden Time": {
+      "Sunset": "黃昏"
+    },
+    "Island Time": {
+      "Sunset": "黃昏"
+    },
     "{item} Swapper": {
       "Silver Mask Yellow": "銀面黃",
       "Dark Mask Yellow": "黑面黃",

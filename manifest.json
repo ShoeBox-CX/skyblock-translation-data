@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T08:46:43Z",
-  "notice": "Bazaar Orders / Co-op Bazaar Orders titles: 市集訂單 / 共島市集訂單 (solo menu now recognised)",
+  "generated": "2026-12-17T09:05:34Z",
+  "notice": "Garden Time / Island Time: Sunset button 黃昏 (menu-scoped; the Sunset enchantment keeps 落日餘暉)",
   "files": {
     "vocab.json": {"sha256": "0990bac3479c71d6de44e26a90179108d7f6a1b4fe8a77a228e0b0111b9b391f", "size": 430551},
     "engine.json": {"sha256": "d2526325f75deb211643eecdc00898f5531296a980bcdb2a8d07cb67398bb7d1", "size": 11288},
     "tooltips.json": {"sha256": "cf0e1afb954c8d3bc6a36c8783ceba10e65dbd94a1124a249e9808f21de6afbb", "size": 318326},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
-    "uiname.json": {"sha256": "93a7494d0d3a130c2e278fef61ff4391dfc64b7d230f5e7780cf8f4e3108aa5b", "size": 87928},
+    "uiname.json": {"sha256": "b63738f318030c379266aabc8006ca934d023b2639341d4a4f1f8e77496b61d5", "size": 88034},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},
     "scoreboard.json": {"sha256": "d789495db6cba46d419f07f3207b277bdfca37f0a48c8445fbf8ba8bb1be32c6", "size": 3050},
     "chat.json": {"sha256": "bea91ee74f3ece0f4d52d540166f0755d42c2ce0eb9657d70a2541bca95ce468", "size": 38671},
