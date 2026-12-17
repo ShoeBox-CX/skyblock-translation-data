@@ -31,6 +31,12 @@
   "_comment_dye_names_literal": "開著時，任何詞彙群組的名稱後面如果緊接一個空格再接 Dye、Dyed 或 Dyes（大寫 D、完整的字），就是染料名，不認成任何群組，在 key 裡照原文寫（✿ Mythological Dyed 是 {#} Mythological Dyed，不是 {mob_type} Dyed）。只管算 key：template-first 照舊可以用表裡既有的範本（{#} {profile} Dyed）。關掉就回到改之前的 key（逐位元組相同）。",
   "dye_names_literal": true,
 
+  "_comment_proper_noun_literals": "「NPC」「Boss」開關關掉時，譯文裡寫死的 NPC／Boss 名字（vocab.json 的 NPC 群組，NPC.Boss 底下的跟 Boss 開關）在顯示時換回英文：英文原文的字面文字（佔位符以外）有那個英文名字（整個字、分大小寫），譯文的字面文字也有它的中文，才把那段中文換成英文（迪萬鑽頭 → Divan 鑽頭）。物品類佔位符（{item}、{resource}、{collections_res}、{powder}、{whisper}、{reforge.stone}）填進去的名字也一樣換。只改畫面，不動 key。exclude：不換的英文名字（一般單字）。pet_names：{pet} 填進去時也要換的寵物名，其他寵物名不換。docs/specs/2026-12-17-names-in-values.md。",
+  "proper_noun_literals": {
+    "exclude": ["Wizard", "King", "Farmer", "Bazaar", "Builder", "Blacksmith", "Banker", "Alchemist", "Shepherd", "Archaeologist", "Grandma", "SkyMart", "Mason"],
+    "pet_names": ["Jerry"]
+  },
+
   "_comment_rabbit": "{rabbit}：哈帕兔的兔子名字只在下面這幾種固定句型裡才變成佔位符，不是一般詞組（兔子名字多半是 Magic、Moss 這種常見字，到處套會把造型名、Selected: 之類的句子弄壞）。名字在 vocab.json 的 rabbits（不含「兔兔」，譯文自己加），由 tools/rabbit-vocab/gen.py 從名冊（uiname.json > uiname_by_menu > {npc}'s Collection）產生，不要手改。followed_by：名字後面緊接這段文字；preceded_by：名字前面緊接這段文字；另外名字前面緊接數量（4x 、1,024x ）而且在 count_names 裡（派系兔子，只有牠們會上市集）也算。後兩種如果名字後面是空格加大寫字（4x Splash Potion）就不算。比玩家名字晚、比所有詞組早認，所以在這些句型裡 Kaeman、Granite 是兔子不是 NPC 或方塊。拿掉這一段就回到改之前的 key。",
   "rabbit": {
     "names": "rabbits",

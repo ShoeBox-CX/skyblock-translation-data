@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T12:15:30Z",
-  "notice": "Divan's Drill 迪萬鑽頭, Pendant of Divan 迪萬墜飾 (online edits, #204)",
+  "generated": "2026-12-17T13:46:15Z",
+  "notice": "Spec status: names in values done",
   "files": {
-    "vocab.json": {"sha256": "06ad2ef772174fad9f96277491234e548f001d08389e52ba2ac780d054a139c6", "size": 430903},
-    "engine.json": {"sha256": "d2526325f75deb211643eecdc00898f5531296a980bcdb2a8d07cb67398bb7d1", "size": 11288},
-    "tooltips.json": {"sha256": "425adbf1262b7e96baf1df008c4db8998267899ddc313912f2d2c929a5228f1c", "size": 318362},
+    "vocab.json": {"sha256": "0bf97ab2a9b5bbedf5cc91ae5f8285c5a932e044654b29841e06dbf41e1543f4", "size": 430948},
+    "engine.json": {"sha256": "b39629ffafe339b2487af42756a5a2a207cb89c5ec465b2c36ec9cea04987343", "size": 12268},
+    "tooltips.json": {"sha256": "f007ab8ad34f658ba52433c0a384daddda7b8199bcd2d72dc88dc3b376fa64d7", "size": 318363},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
     "uiname.json": {"sha256": "b63738f318030c379266aabc8006ca934d023b2639341d4a4f1f8e77496b61d5", "size": 88034},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},
