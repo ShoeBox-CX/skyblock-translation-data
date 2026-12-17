@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T19:38:40Z",
-  "notice": "Spec: vocab-gap batch B done",
+  "generated": "2026-12-17T00:35:41Z",
+  "notice": "Spec: vocab-gap batch C done",
   "files": {
-    "vocab.json": {"sha256": "ac2b8ac3ebf30ce1b3ca794d09f543b1748d5254c19bac9ededd8eef9caae78e", "size": 375115},
+    "vocab.json": {"sha256": "4ab8d2492d7038d568ce7c9fd8d15b0ad411eac72526ae454886bf6abbb44711", "size": 413996},
     "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
     "tooltips.json": {"sha256": "cf0e1afb954c8d3bc6a36c8783ceba10e65dbd94a1124a249e9808f21de6afbb", "size": 318326},
     "guiname.json": {"sha256": "c2e836811a5f6c6cc8867cfe57bc7a5c8fa73ea179d09860f95cae8067e68242", "size": 6614},
