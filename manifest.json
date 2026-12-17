@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T10:22:51Z",
-  "notice": "Spec status: season words done",
+  "generated": "2026-12-17T12:15:30Z",
+  "notice": "Divan's Drill 迪萬鑽頭, Pendant of Divan 迪萬墜飾 (online edits, #204)",
   "files": {
-    "vocab.json": {"sha256": "25b749f190449daec8844b52dfbee854e905468c347ea4d5b92a9582d6c30387", "size": 430909},
+    "vocab.json": {"sha256": "06ad2ef772174fad9f96277491234e548f001d08389e52ba2ac780d054a139c6", "size": 430903},
     "engine.json": {"sha256": "d2526325f75deb211643eecdc00898f5531296a980bcdb2a8d07cb67398bb7d1", "size": 11288},
     "tooltips.json": {"sha256": "425adbf1262b7e96baf1df008c4db8998267899ddc313912f2d2c929a5228f1c", "size": 318362},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
