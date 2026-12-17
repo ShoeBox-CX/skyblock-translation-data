@@ -3013,6 +3013,14 @@
       "Twilight Arrow Poison": "暮光箭毒"
     },
 
+    "Bazaar Orders": {
+      "SELL {item}": "「出售」{item}",
+      "BUY {item}": "「收購」{item}",
+      "SELL {resource}": "「出售」{resource}",
+      "BUY {resource}": "「收購」{resource}",
+      "SELL {collections_res}": "「出售」{collections_res}",
+      "BUY {collections_res}": "「收購」{collections_res}"
+    },
     "Bazaar Categories": {
       "{collections_res} & {collections_res2}": "{collections_res}與{collections_res2}",
       "{pet} & {collections_res}": "{pet}與{collections_res}",

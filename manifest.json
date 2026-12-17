@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T08:21:03Z",
-  "notice": "Spec status: rabbit names step 2 done",
+  "generated": "2026-12-17T08:46:43Z",
+  "notice": "Bazaar Orders / Co-op Bazaar Orders titles: 市集訂單 / 共島市集訂單 (solo menu now recognised)",
   "files": {
-    "vocab.json": {"sha256": "a14057d8556db2ef8dc5542ff255e3a47d71526b1b1c81d66c3dfa3506a1702e", "size": 430207},
+    "vocab.json": {"sha256": "0990bac3479c71d6de44e26a90179108d7f6a1b4fe8a77a228e0b0111b9b391f", "size": 430551},
     "engine.json": {"sha256": "d2526325f75deb211643eecdc00898f5531296a980bcdb2a8d07cb67398bb7d1", "size": 11288},
     "tooltips.json": {"sha256": "cf0e1afb954c8d3bc6a36c8783ceba10e65dbd94a1124a249e9808f21de6afbb", "size": 318326},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
