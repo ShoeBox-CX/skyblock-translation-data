@@ -9154,6 +9154,21 @@
 
   "Month": {
     "Early Spring": "初春",
+    "Spring": "春季",
+    "Late Spring": "晚春",
+    "Early Summer": "初夏",
+    "Summer": "夏季",
+    "Late Summer": "晚夏",
+    "Early Autumn": "初秋",
+    "Autumn": "秋季",
+    "Late Autumn": "晚秋",
+    "Early Winter": "初冬",
+    "Winter": "冬季",
+    "Late Winter": "晚冬"
+  },
+
+  "MonthCalendar": {
+    "Early Spring": "初春",
     "Spring": "仲春",
     "Late Spring": "晚春",
     "Early Summer": "初夏",
