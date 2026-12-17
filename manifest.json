@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T02:11:39Z",
-  "notice": "Menu names: colour tags on multi-colour names, Coach Jackrabbit; spec done",
+  "generated": "2026-12-17T02:19:26Z",
+  "notice": "Fairy Soul is 仙女之魂 everywhere; calendar 'Day {0}' is 第 {0} 天",
   "files": {
-    "vocab.json": {"sha256": "df3b727f83bc396e286b90331c5be2fbec1d77d26c268ee4835713ec7cfb8989", "size": 414085},
+    "vocab.json": {"sha256": "ffd3b81fc0ecee94a3f84656bb788a225637454b6fad0aff52bc6860344cd15b", "size": 414085},
     "engine.json": {"sha256": "22550ae7ce114634c2ad7a1f69c4f7dfa5ba0b7037ade43a677873a988c8aa23", "size": 10205},
     "tooltips.json": {"sha256": "cf0e1afb954c8d3bc6a36c8783ceba10e65dbd94a1124a249e9808f21de6afbb", "size": 318326},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
