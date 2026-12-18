@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T13:46:15Z",
-  "notice": "Spec status: names in values done",
+  "generated": "2026-12-18T19:00:49Z",
+  "notice": "Spec: find near templates (only a name differs) before translating",
   "files": {
-    "vocab.json": {"sha256": "0bf97ab2a9b5bbedf5cc91ae5f8285c5a932e044654b29841e06dbf41e1543f4", "size": 430948},
+    "vocab.json": {"sha256": "fb884c7f6a4e0bfa38d609a39856060c2e3509c025f2a9a0f5faac81c0c0eab6", "size": 430990},
     "engine.json": {"sha256": "b39629ffafe339b2487af42756a5a2a207cb89c5ec465b2c36ec9cea04987343", "size": 12268},
     "tooltips.json": {"sha256": "f007ab8ad34f658ba52433c0a384daddda7b8199bcd2d72dc88dc3b376fa64d7", "size": 318363},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
