@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T19:07:40Z",
-  "notice": "Plural terms, second review: 16 more exclusions, Trophy Frog protected, 224 entries brought to the vocabulary's names",
+  "generated": "2026-12-20T19:16:31Z",
+  "notice": "Term lint: clear the 42 known findings",
   "files": {
-    "vocab.json": {"sha256": "6e58b824ba8e7d6b5160dd55400f75425830520618e8084df53a639e08fe9a47", "size": 430990},
+    "vocab.json": {"sha256": "a5fc3a1bdf75b5754a83dea42d839eb7f329fc2f372b6c5435ee7635d54c71e7", "size": 431005},
     "engine.json": {"sha256": "9c649b59b91ccc5214997dad669dfce2cc581251aecc2dbdc11c4a945ae0c7e0", "size": 16229},
     "tooltips.json": {"sha256": "2a5f379fe202678c319ba97748b02303b96f4e75e04ace6e652efa87ec74b348", "size": 318372},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
