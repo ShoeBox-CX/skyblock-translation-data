@@ -45,6 +45,20 @@
     "preceded_by": ["already found "]
   },
 
+  "_comment_plural_terms": "開著時，groups 裡群組的詞彙，原文寫成規則複數也認成同一組佔位符，用單數的中文（God Potions → {item}，顯示「神仙藥水」）。規則只改最後一個字：一律 +s；結尾是 s、x、z、ch、sh 的再加 +es；子音 + y 結尾的去 y 加 ies。最後一個字全大寫的，字尾也用大寫（GEMSTONES）。複數形式本身已經是字彙庫（任何群組）的另一個詞時不算。不規則複數（Leaf → Leaves）不做，照舊手動加進字彙庫；所有格（Zombie's）不算。優先度、group_specificity、veto 重試、template-first 都跟它的單數一樣（複數就是同群組多一個詞）；protect 的詞組也照同樣規則保護它的複數（Chocolate Rabbit → Chocolate Rabbits），不限群組。groups：item 底下的 powder、whisper、reforge.stone 是 item 的子群組，跟著列，否則複數的群組會比單數寬。npc、boss、area、island、player、rabbit 等專有名詞不套用。exclude：不是那個詞的複數的形式 → 理由。名稱開關關掉時顯示原文的複數。關掉（enabled: false）就回到改之前的 key（逐位元組相同）。docs/specs/2026-12-21-plural-terms.md。",
+  "plural_terms": {
+    "enabled": true,
+    "groups": ["item", "resource", "collections_res", "powder", "whisper", "reforge.stone", "mob", "pet"],
+    "exclude": {
+      "Stonks": "股市（Stonks Auction、Stock of Stonks），不是鎬子 Stonk 的複數",
+      "Rocks": "一般的石頭（Rocks, stones, sands…），不是寵物 Rock 的複數",
+      "Glasses": "眼鏡，不是方塊 Glass（玻璃）的複數",
+      "Bits": "貨幣 Bits；字彙庫的 Bit 譯文是英文 Bit，套單數會把 Bits 顯示成 Bit",
+      "Eggs": "遊戲裡的 Eggs 多半是巧克力兔子蛋、玉蛋、寵物蛋、彩蛋，不是字彙庫 Egg 的「雞蛋」（維護者決定，2026-12-21）",
+      "Rabbits": "派系兔子、海灘兔子等選單和巧克力工廠的兔子，跟寵物 Rabbit 是不同的東西（維護者決定，2026-12-21）"
+    }
+  },
+
   "_comment_legacy_keys": "Phase 4 改變了 key 的算法（某些符號改回字面文字、圖示改成 {#}），而翻譯表裡的舊 key 沒有記錄每個 {n} 原本是什麼，所以無法直接改寫。開著時，用新規則查不到的行會再用舊規則算一次 key 去查，舊翻譯照常生效；每次靠舊 key 命中都會記錄到 missing/legacy.json（需開啟錄製），之後用那些記錄把條目自動遷移成新 key。等 legacy.json 長期都沒有新記錄、所有條目都遷移完，再關掉。",
   "legacy_keys": true,
 

@@ -298,7 +298,7 @@
     "GODFATHER! §r§eYou found a §cHitman Egg§e!": "「教父！」<1>你發現了一顆</1><2>獵物彩蛋</2><3>！</3>",
 
     "§b§lGARDEN MILESTONE {collections_res} {roman}{0}{roman2}": "§b§l花園里程碑 {collections_res} {roman}{0}{roman2}",
-    "§6Milestone {roman} in {0}§a Carrots": "距離里程碑 {roman} 還差 {0}§a Carrots",
+    "§6Milestone {roman} in {0}§a {collections_res}": "距離里程碑 {roman} 還差 {0}§a {collections_res}",
     "{0} §7Garden Experience": "{0} §7花園經驗",
     "{npc} has arrived on your {island}!": "{npc}光臨了你的{island}！",
     "BLESSED! §r§fYou found a {resource}!": "「祝福！」§r§f你尋獲了一個{resource}！",
