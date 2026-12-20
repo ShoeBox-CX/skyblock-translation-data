@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T18:12:02Z",
-  "notice": "Plural terms review: exclude Eggs and Rabbits, rewrite the 56 machine entries left over",
+  "generated": "2026-12-20T19:07:40Z",
+  "notice": "Plural terms, second review: 16 more exclusions, Trophy Frog protected, 224 entries brought to the vocabulary's names",
   "files": {
-    "vocab.json": {"sha256": "fb884c7f6a4e0bfa38d609a39856060c2e3509c025f2a9a0f5faac81c0c0eab6", "size": 430990},
-    "engine.json": {"sha256": "f3259e01212a8ca9f332179eba39557cf14e459cfaa65fb9ea75b4cf0f7d220d", "size": 14372},
-    "tooltips.json": {"sha256": "f007ab8ad34f658ba52433c0a384daddda7b8199bcd2d72dc88dc3b376fa64d7", "size": 318363},
+    "vocab.json": {"sha256": "6e58b824ba8e7d6b5160dd55400f75425830520618e8084df53a639e08fe9a47", "size": 430990},
+    "engine.json": {"sha256": "9c649b59b91ccc5214997dad669dfce2cc581251aecc2dbdc11c4a945ae0c7e0", "size": 16229},
+    "tooltips.json": {"sha256": "2a5f379fe202678c319ba97748b02303b96f4e75e04ace6e652efa87ec74b348", "size": 318372},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
     "uiname.json": {"sha256": "b63738f318030c379266aabc8006ca934d023b2639341d4a4f1f8e77496b61d5", "size": 88034},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},

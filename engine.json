@@ -11,7 +11,7 @@
   "ignore_case": [],
 
   "_comment_protect": "必須整段視為字面文字的詞組；任何佔位符都不能在其內部觸發。",
-  "protect": ["Healing Aura", "Upgrade Stone", "Obsidian Skin", "Campfire Adept Badge", "Campfire Initiate Badge", "Hitman Egg", "Farming Experience", "Mining Experience", "Combat Experience", "Foraging Experience", "Fishing Experience", "Hunting Experience", "Garden Experience", "Hunting XP", "Fishing Bag", "Foraging Level Cap", "Power Stone", "Reforge Stone", "Chocolate Rabbit", "Wisp's Ice-Flavored Water", "Bingo Profile", "Bingo event", "[VIP] Perks", "[VIP+] Perks", "[MVP] Perks", "[MVP+] Perks", "[MVP++] Perks", "[MVP++] rank", "Zombie Slayer", "Spider Slayer", "Wolf Slayer", "Enderman Slayer", "Blaze Slayer", "Sun Gecko", "Frozen Corpse", "Frozen Corpses", "Griffin Burrow", "Griffin Burrows", "Griffin Feathers", "Fire Sale", "Fire Sales", "Heart of the Mountain", "Heart of the Forest", "Bingo Points", "Bingo Rank", "Bingo Event", "Cult of the Fallen Star", "Zombie Pigmen", "Nest Endermite", "Diamond Goblins", "Rabbit Hitman", "Rabbit Bro", "Rabbit Cousin", "Rabbit Sis", "Rabbit Daddy", "Rabbit Granny", "Rabbit Uncle", "Rabbit Barn", "Rabbit Crew", "Cookie Buff", "Lava Sea Creature", "Lava Sea Creatures", "Power Stones", "Power Orbs", "Chumcap Bucket", "Cake Souls", "Fire Pillars", "Mushroom Island", "Wizard Portal", "Great Potato War", "Fire Resistance", "Water Breathing", "Zombie Shootout", "Boss Luck", "Critical Essence", "Forbidden Blessing"],
+  "protect": ["Healing Aura", "Upgrade Stone", "Obsidian Skin", "Campfire Adept Badge", "Campfire Initiate Badge", "Hitman Egg", "Farming Experience", "Mining Experience", "Combat Experience", "Foraging Experience", "Fishing Experience", "Hunting Experience", "Garden Experience", "Hunting XP", "Fishing Bag", "Foraging Level Cap", "Power Stone", "Reforge Stone", "Chocolate Rabbit", "Wisp's Ice-Flavored Water", "Bingo Profile", "Bingo event", "[VIP] Perks", "[VIP+] Perks", "[MVP] Perks", "[MVP+] Perks", "[MVP++] Perks", "[MVP++] rank", "Zombie Slayer", "Spider Slayer", "Wolf Slayer", "Enderman Slayer", "Blaze Slayer", "Sun Gecko", "Frozen Corpse", "Frozen Corpses", "Griffin Burrow", "Griffin Burrows", "Griffin Feathers", "Fire Sale", "Fire Sales", "Heart of the Mountain", "Heart of the Forest", "Bingo Points", "Bingo Rank", "Bingo Event", "Cult of the Fallen Star", "Zombie Pigmen", "Nest Endermite", "Diamond Goblins", "Rabbit Hitman", "Rabbit Bro", "Rabbit Cousin", "Rabbit Sis", "Rabbit Daddy", "Rabbit Granny", "Rabbit Uncle", "Rabbit Barn", "Rabbit Crew", "Cookie Buff", "Lava Sea Creature", "Lava Sea Creatures", "Power Stones", "Power Orbs", "Chumcap Bucket", "Cake Souls", "Fire Pillars", "Mushroom Island", "Wizard Portal", "Great Potato War", "Fire Resistance", "Water Breathing", "Zombie Shootout", "Boss Luck", "Critical Essence", "Forbidden Blessing", "Trophy Frog"],
 
   "_comment_group_priority": "兩個 placeholders 群組搶到完全相同的一段文字時的勝負順序；未列出的群組排在所有列出的之後。空陣列＝維持今天的行為（依 JSON 宣告順序）。用 K dump 的 [keydiff:group_priority] 預覽再決定要不要填。",
   "group_priority": [],
@@ -55,7 +55,23 @@
       "Glasses": "眼鏡，不是方塊 Glass（玻璃）的複數",
       "Bits": "貨幣 Bits；字彙庫的 Bit 譯文是英文 Bit，套單數會把 Bits 顯示成 Bit",
       "Eggs": "遊戲裡的 Eggs 多半是巧克力兔子蛋、玉蛋、寵物蛋、彩蛋，不是字彙庫 Egg 的「雞蛋」（維護者決定，2026-12-21）",
-      "Rabbits": "派系兔子、海灘兔子等選單和巧克力工廠的兔子，跟寵物 Rabbit 是不同的東西（維護者決定，2026-12-21）"
+      "Rabbits": "派系兔子、海灘兔子等選單和巧克力工廠的兔子，跟寵物 Rabbit 是不同的東西（維護者決定，2026-12-21）",
+      "Chests": "複數幾乎都是寶箱（地下城獎勵寶箱、不給糖就搗蛋寶箱），不是方塊 Chest 儲物箱（維護者決定，2026-12-21）",
+      "Guardians": "頭目的守護者（My Guardians!），不是怪物 Guardian 深海守衛（維護者決定，2026-12-21）",
+      "Spikes": "招式名（Spikes Pandemoglob）和造型名，不是尖刺豚 Spike（維護者決定，2026-12-21）",
+      "Buckets": "多半是屬性 Echo of Buckets（水桶迴響），不是物品 Bucket（維護者決定，2026-12-21）",
+      "Farming Islands": "指農耕區域，不是物品 Farming Island（農耕小浮島）（維護者決定，2026-12-21）",
+      "Stones": "多半是某類寶石或能力石，不是方塊 Stone（維護者決定，2026-12-21）",
+      "Leads": "句首動詞（Leads you to…），不是拴繩（維護者決定，2026-12-21）",
+      "Fires": "句首動詞（Fires a beam…），不是火（維護者決定，2026-12-21）",
+      "Wishes": "句首動詞（Wishes it could fly.），不是祈願（維護者決定，2026-12-21）",
+      "Sticks": "句首動詞（Sticks to the skin…），不是木棒（維護者決定，2026-12-21）",
+      "Flies": "句首動詞（Flies high up…），不是蒼蠅（維護者決定，2026-12-21）",
+      "Bones": "能力名 Stronger Bones，不是骨頭（維護者決定，2026-12-21）",
+      "Holograms": "設定名（Fishing Status Holograms），不是物品 Hologram（維護者決定，2026-12-21）",
+      "Bouncy Arrows": "弓箭手職業被動名稱，不是物品 Bouncy Arrow（維護者決定，2026-12-21）",
+      "Thunderstorms": "天氣（雷雨），不是物品 Thunderstorm（維護者決定，2026-12-21）",
+      "Fireballs": "一般的火球，不是物品 Fireball（火球術）（維護者決定，2026-12-21）"
     }
   },
 

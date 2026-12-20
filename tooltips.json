@@ -87,14 +87,14 @@
       "Mine Glowstone to accumulate {stats}.": "挖掘螢光石以逐步提升 {stats}。",
       "§7Kill §aBlazes §7to accumulate {stats}.": "擊殺<1>烈焰使者</1>以逐步提升 {stats}。",
       "§7Kill §aGhasts §7to accumulate {stats}.": "擊殺<1>地獄幽靈</1>以逐步提升 {stats}。",
-      "§7Kill §aMagma Cubes §7to accumulate {stats}.": "擊殺<1>熔岩立方怪</1>以逐步提升 {stats}。",
+      "§7Kill §aMagma Cubes §7to accumulate {stats}.": "擊殺<1>岩漿立方怪</1>以逐步提升 {stats}。",
       "Piece Bonus: {0}{#}": "單件加成：{0}{#}",
       "§7Next Upgrade: {0}{#} §8({1}/{2}§8)": "下一階段：{0}{#} <1>(</1>{1}<1>/</1>{2}<1>)</1>",
       "§7Killing an enemy causes an explosion dealing {0} of their total {stats} as damage to all enemies within {1} §ablocks§7. Enemies in the blast radius will also be §6contaminated §7causing them to explode on death.": "擊殺一名敵人後，對範圍 {1} <1>格</1>內的其他敵人造成被擊殺敵人總 {stats} {0} 的爆炸傷害。被爆炸波及的敵人也會被<2>汙染</2>，使其在死亡後也會產生爆炸。",
       "Increases all explosion damage dealt by {0}.": "將所有爆炸傷害提升 {0}。",
       "§7Gain a {0} chance to reflect §cFireballs§7.": "有 {0} 機率反彈<1>火球</1>。",
       "Restores {0}{stats} every second while worn.": "穿戴時每秒恢復 {0}{stats}。",
-      "Gain {0} more {collections_res} when killing Magma Cubes.": "擊殺熔岩立方怪時額外獲得 {0} 的{collections_res}。",
+      "Gain {0} more {collections_res} when killing Magma Cubes.": "擊殺岩漿立方怪時額外獲得 {0} 的{collections_res}。",
       "§7Grants {0} more points towards §dStarlyn Contests§7.": "在<1>絲忒琳競賽</1>中額外獲得 {0} 點數。",
       "Health-consuming abilities deal {0} more damage.": "消耗血量施放的技能額外造成 {0} 傷害。"
     },
@@ -427,7 +427,7 @@
       "§8§oSpread like a sickness through the tunnels, sucking the life from everything it covered.": "如疫病般蔓延過整條坑道，吸乾了所覆蓋之物的一切生機。",
       "§8§oSuper clean, great hygiene.": "超級乾淨，衛生極佳。",
       "§8§oThat, too, soon fades away, along with a single tear, like morning dew.": "那也很快消逝，隨著一滴淚水，如同晨露。",
-      "§8§oThe center of Magma Cubes is the hottest part...also the hardest. Giant ones can even create stones like this one.": "岩漿立方的核心是最熾熱的部分……也是最堅硬的。巨大的個體甚至能生成像這樣的石頭。",
+      "§8§oThe center of Magma Cubes is the hottest part...also the hardest. Giant ones can even create stones like this one.": "岩漿立方怪的核心是最熾熱的部分……也是最堅硬的。巨大的個體甚至能生成像這樣的石頭。",
       "§8§oThe lowest gemstone in the food chain.": "食物鏈最底層的寶石。",
       "§8§oThe smell of the deep sea attracts sea monsters.": "深海的氣味會引來海怪。",
       "§8§oThe {pet}§8§o it came from was probably a great warrior before its death.": "它所出自的那隻{pet}，生前想必是一名偉大的戰士。",
@@ -547,8 +547,8 @@
       "§7Next Upgrade: §eDouble Shot §8({0}/{1})": "下次升級：<1>雙重射擊</1><2>（</2>{0}<2>/</2>{1}<2>）</2>",
       "Shoots {0} arrows at a time! The {1} extra arrows deal {2} of the damage and home to targets.": "同時射擊 {0} 發箭矢！額外的 {1} 發箭矢會造成 {2} 傷害並自動追蹤目標。",
       "§7Shoots an {collections_res}. Upon landing you deal damage to all Monsters in a {0} block radius for {1} of their {stats}. §8(Max {2} damage)": "發射一枚{collections_res}。當你落地時，對半徑 {0} 格內的敵人造成其最大 {stats} {1} 的傷害。<1>（最多造成</1> {2} <2>傷害）</2>",
-      "§7Will consume §aSlimeballs§7 in your §eInventory§7 or §aQuiver§7 to deal {0} damage to §9Magma Cubes §7and §9Slimes§7.": "每次射擊時，從<2>物品欄</2>或<1>箭袋</1>消耗<3>史萊姆球</3>。使其對<4>熔岩立方怪</4>以及<5>史萊姆</5>造成 {0} 傷害。",
-      "§7Consumes §aPrismarine Shards§7 in your §eInventory§7 or §aQuiver§7 which can harm sea creatures and deal {0} damage to §9Squids§7, §9Guardians §7and §9Elder Guardians§7.": "每次射擊時，從§e物品欄§7或§a箭袋§7消耗§a海磷碎片§7，使其能對海怪造成傷害，並對§9墨魚§7、§9深海守衛§7以及§9遠古守衛§7造成 {0} 傷害。",
+      "§7Will consume §aSlimeballs§7 in your §eInventory§7 or §aQuiver§7 to deal {0} damage to §9Magma Cubes §7and §9Slimes§7.": "每次射擊時，從<2>物品欄</2>或<1>箭袋</1>消耗<3>史萊姆球</3>。使其對<4>岩漿立方怪</4>以及<5>史萊姆</5>造成 {0} 傷害。",
+      "§7Consumes §aPrismarine Shards§7 in your §eInventory§7 or §aQuiver§7 which can harm sea creatures and deal {0} damage to §9Squids§7, §9Guardians §7and §9Elder Guardians§7.": "每次射擊時，從§e物品欄§7或§a箭袋§7消耗§a海磷碎片§7，使其能對海怪造成傷害，並對§9魷魚§7、§9深海守衛§7以及§9遠古守衛§7造成 {0} 傷害。",
 
       "Grants {0}{stats} per Undead mob within {1} blocks of you.": "你附近 {1} 格內每存在一隻亡靈生物便獲得 {0}{stats}。",
       "(Max {0} {1})": "（上限 {0} {1}）",
@@ -1475,7 +1475,7 @@
             "Increase {stats} by {0}.": "將你的 {stats} 提升 {0}。",
             "You gain {0} {stats}.": "使你獲得 {0} {stats}。",
             "Tree Gifts grant {0} more loot.": "樹之餽贈的掉落物增加 {0}。",
-            "Berries and Island Resources have a {0} chance to drop double resource.": "採集莓果以及島嶼資源時，有 {0} 機率獲得雙倍資源。",
+            "Berries and Island Resources have a {0} chance to drop double resource.": "採集漿果以及島嶼資源時，有 {0} 機率獲得雙倍資源。",
             "Gain {0} Combat Stats on {island}.": "在{island}時，戰鬥數值 {0}。",
             "Your first {0} Tree Gifts of the day grant {1} more §eLoot §7and {2} extra §3Forest §7or {whisper}.": "你每天獲得的前 {0} 份樹之餽贈會給予 {1} 額外§e掉落物§7以及 {2} 額外§3森林§7或{whisper}。",
             "Gifts Remaining: {0}": "剩餘禮物：{0}",
@@ -2545,7 +2545,7 @@
           },
           "Ender Dragon": {
             "End Strike": "終界打擊",
-            "One with the Dragons": "與龍同心",
+            "One with the Dragons": "與巨龍同心",
             "Superior": "卓越"
           },
           "Enderman": {
@@ -2900,7 +2900,7 @@
           },
           "Pig": {
             "§7Increases the base stats of this pet by {0}§7 during the {event}§7.": "§7在{event}§7期間，此寵物的基礎數值提升 {0}§7。",
-            "§7Increases §6Coin§7 gain from §6Shiny Pigs §7by {0}§7.": "§7從§6閃亮豬§7獲得的§6遊戲幣§7增加 {0}§7。"
+            "§7Increases §6Coin§7 gain from §6Shiny Pigs §7by {0}§7.": "§7從§6閃亮豬豬§7獲得的§6遊戲幣§7增加 {0}§7。"
           },
           "Rabbit": {
             "§7Increases §6Chocolate Factory §7production by {0}§ax§7. Duplicate §aChocolate Rabbits §7that you find grant {1}§6 Chocolate§7.": "§7使§6巧克力工廠§7的產量提升 {0}§ax§7。你找到的重複§a巧克力兔子§7會給予 {1}§6 巧克力§7。",
@@ -3243,7 +3243,7 @@
           },
           "Seal": {
             "Gives {0} pet exp for Fishing.": "釣魚時給予 {0} 寵物經驗。",
-            "§7Increases your chance of catching §5Bouncy Beach Balls§7 and §6Giant Bouncy Beach Balls§7 during the {event}§7 by {0}§7.": "§7在{event}§7期間，釣起§5彈力沙灘球§7與§6巨型彈力沙灘球§7的機率提升 {0}§7。",
+            "§7Increases your chance of catching §5Bouncy Beach Balls§7 and §6Giant Bouncy Beach Balls§7 during the {event}§7 by {0}§7.": "§7在{event}§7期間，釣起§5彈跳沙灘球§7與§6巨型彈跳沙灘球§7的機率提升 {0}§7。",
             "§7Gain a {0}§7 chance to materialize some {item}§7 in your inventory upon catching §6Treasure§7. Materializes {item2}§7 instead during the {event}§7.": "§7釣起§6寶藏§7時，有 {0}§7 的機率在你的物品欄中憑空生成一些{item}§7。在{event}§7期間改為生成{item2}§7。"
           },
           "Spinosaurus": {
