@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T19:00:49Z",
-  "notice": "Spec: find near templates (only a name differs) before translating",
+  "generated": "2026-12-20T17:26:31Z",
+  "notice": "Publish actionbar.json to the cloud data repo (it was left out of the workflow's lists)",
   "files": {
     "vocab.json": {"sha256": "fb884c7f6a4e0bfa38d609a39856060c2e3509c025f2a9a0f5faac81c0c0eab6", "size": 430990},
     "engine.json": {"sha256": "b39629ffafe339b2487af42756a5a2a207cb89c5ec465b2c36ec9cea04987343", "size": 12268},
@@ -14,6 +14,7 @@
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
     "bossbar.json": {"sha256": "b62bf2a9d17efe751440ccef1f516f93102d0bee77cff56d03972d56855e0427", "size": 545},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
-    "tab.json": {"sha256": "817556f730ff134c7eddc94bf86bb8075a60bdf9b243d4bd6029801c6a441da5", "size": 6381}
+    "tab.json": {"sha256": "817556f730ff134c7eddc94bf86bb8075a60bdf9b243d4bd6029801c6a441da5", "size": 6381},
+    "actionbar.json": {"sha256": "d05be8924c8622c00a28cc43949e15e8b44e35459771553d26931bf3d3a46d10", "size": 502}
   }
 }

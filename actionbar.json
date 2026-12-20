@@ -1,0 +1,10 @@
+{
+  "_comment": "Action Bar（快捷欄上方狀態與短訊息）面向。Hypixel 常以連續三個以上空格將多段接在同一行，模組先依此切段，再逐段查表與錄製（不含英文字母的純數字與符號段略過）。用取鍵鍵（預設 J）抓取。字彙與佔位符見 vocab.json。",
+
+  "actionbar": {
+    "NOT ENOUGH MANA": "魔力不足",
+    "{#} {area}": "{#} {area}",
+    "{#} {island}": "{#} {island}",
+    "{#} {player}'s {area}": "{#} {player}的{area}"
+  }
+}
