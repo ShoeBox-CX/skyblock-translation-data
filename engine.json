@@ -43,7 +43,7 @@
     "names": "rabbits",
     "count_names": "rabbits.Faction",
     "followed_by": [" DUPLICATE", " Faction"],
-    "preceded_by": ["already found "]
+    "preceded_by": ["already found ", "Finding a duplicate "]
   },
 
   "_comment_plural_terms": "開著時，groups 裡群組的詞彙，原文寫成規則複數也認成同一組佔位符，用單數的中文（God Potions → {item}，顯示「神仙藥水」）。規則只改最後一個字：一律 +s；結尾是 s、x、z、ch、sh 的再加 +es；子音 + y 結尾的去 y 加 ies。最後一個字全大寫的，字尾也用大寫（GEMSTONES）。複數形式本身已經是字彙庫（任何群組）的另一個詞時不算。不規則複數（Leaf → Leaves）不做，照舊手動加進字彙庫；所有格（Zombie's）不算。優先度、group_specificity、veto 重試、template-first 都跟它的單數一樣（複數就是同群組多一個詞）；protect 的詞組也照同樣規則保護它的複數（Chocolate Rabbit → Chocolate Rabbits），不限群組。groups：item 底下的 powder、whisper、reforge.stone 是 item 的子群組，跟著列，否則複數的群組會比單數寬。npc、boss、area、island、player、rabbit 等專有名詞不套用。exclude：不是那個詞的複數的形式 → 理由。名稱開關關掉時顯示原文的複數。關掉（enabled: false）就回到改之前的 key（逐位元組相同）。docs/specs/2026-12-21-plural-terms.md。",

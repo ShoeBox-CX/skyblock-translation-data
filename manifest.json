@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T15:57:09Z",
-  "notice": "Paid-content lines from play: Cookie Buff bits, Fire Sale skin, rune fusing, Fame Rank hover, gem and bits prices; Snowrider Rune",
+  "generated": "2026-12-21T17:07:21Z",
+  "notice": "Translation packs 1222-01..21 from the collaborator (PRs #253-#273), reviewed",
   "files": {
     "vocab.json": {"sha256": "54af749e78404964d3540afadbae1e8fe1eccab32b1e64605b7e670910ab41d6", "size": 465417},
-    "engine.json": {"sha256": "f13a586592c7f0167506ca1526240ad37ec3f0b8e4f3daabf4d3225f980e1d18", "size": 16504},
+    "engine.json": {"sha256": "c2ffee9e86bd41866aabc7d876964f68be007f344521230aadb3cbe280a131a6", "size": 16528},
     "tooltips.json": {"sha256": "1299530b89ea064e6b5ffc769de4bd3701cb292c55c2dc8e57adcdd5a75aa9b6", "size": 318411},
     "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
     "uiname.json": {"sha256": "063939ef05167eeda82245962f931a620aecebb77c8ef9c901f6f152422aa4fe", "size": 88114},
@@ -12,7 +12,7 @@
     "scoreboard.json": {"sha256": "af156b41ed797c201d2654f667c8a59d6c6fa1ccf0e439699549323c2fbbd6b1", "size": 3721},
     "chat.json": {"sha256": "cc74c9f33e7abca53e0dbf814502503dfbcb65eaac4649085ee43773f170f3e4", "size": 38691},
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
-    "bossbar.json": {"sha256": "b62bf2a9d17efe751440ccef1f516f93102d0bee77cff56d03972d56855e0427", "size": 545},
+    "bossbar.json": {"sha256": "aab2d9b394b5a1a1c9fa7f38154f956a56272fa045de24ddabe66a6a5e1652e7", "size": 786},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
     "tab.json": {"sha256": "817556f730ff134c7eddc94bf86bb8075a60bdf9b243d4bd6029801c6a441da5", "size": 6381},
     "actionbar.json": {"sha256": "d05be8924c8622c00a28cc43949e15e8b44e35459771553d26931bf3d3a46d10", "size": 502}
