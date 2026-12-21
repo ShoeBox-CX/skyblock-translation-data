@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T17:40:20Z",
-  "notice": "Protect 124 Hunting attribute names; translation pack translate/1222-attr",
+  "generated": "2026-12-21T18:07:38Z",
+  "notice": "Attribute names inside other lines follow the retranslation; 19 shard names",
   "files": {
-    "vocab.json": {"sha256": "54af749e78404964d3540afadbae1e8fe1eccab32b1e64605b7e670910ab41d6", "size": 465417},
+    "vocab.json": {"sha256": "dd966ab720bc01a821e1162658665fb0d30020a538c286dfc9bf83cbb613ad3f", "size": 466253},
     "engine.json": {"sha256": "cc53d7dbd7ce2274c5b4dfb1575ec80c631d2638309240349bb22b82bd24a282", "size": 18758},
     "tooltips.json": {"sha256": "1299530b89ea064e6b5ffc769de4bd3701cb292c55c2dc8e57adcdd5a75aa9b6", "size": 318411},
     "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
