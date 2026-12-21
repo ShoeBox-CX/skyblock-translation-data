@@ -861,10 +861,10 @@
 
         "View and edit your SkyBlock settings.": "查看並編輯你的 Skyblock 設定。",
 
-        "§7Obtain the §dCookie Buff §7from Booster Cookies in the hub's Community Shop.": "§7食用大廳島嶼社區商店的 Booster Cookie 獲得§d餅乾加成§7。",
+        "§7Obtain the §dCookie Buff §7from Booster Cookies in the hub's Community Shop.": "§7食用大廳島嶼社區商店的加成者餅乾獲得§d餅乾加成§7。",
         "§7Status: §cNot active!": "§7狀態：§c未食用！",
         "Duration: {timer}": "持續時間：{timer}",
-        "Bits Available: {0}": "可賺取 Bits 餘額：{0}"
+        "Bits Available: {0}": "可賺取湛藍幣餘額：{0}"
       },
 
       "Stats Menu": {
@@ -3490,8 +3490,8 @@
         "View and manage Tablist Widget settings.": "查看並管理 TAB 介面小工具的設定。"
       },
       "Booster Cookie": {
-        "Acquire Booster Cookies from the {area} in the {island}.": "在{island}上的{area}取得 Booster Cookie。",
-        "§7Ability to gain §bBits§7!": "賺取 <1>Bits</1> 的能力！",
+        "Acquire Booster Cookies from the {area} in the {island}.": "在{island}上的{area}取得加成者餅乾。",
+        "§7Ability to gain §bBits§7!": "賺取<1>湛藍幣</1>的能力！",
         "{0}{#} on all §3Wisdom §7stats": "{0}{#} §7所有§3智慧§7數值",
         "§7Keep §6coins §7on death": "死亡時保留<1>遊戲幣</1>",
         "§ePermafly §7on private islands and gardens": "<1>在個人島嶼和花園時可以</1>無限飛行",
@@ -3505,22 +3505,22 @@
         "§7Increases §6Chocolate Factory §7production by {0}": "將<1>巧克力工廠</1>的產出提升 {0}",
         "§7Allows consuming §9Mixins §7directly from your inventory": "允許你直接喝掉物品欄中的<1>調飲</1>",
         "§7Call §3Abiphone Contacts §7with {command}": "透過 {command} 直接打給 <1>Abiphone 聯絡人</1>",
-        "Farm bits from playing with the Cookie Buff active and completing specific tasks.": "在擁有 Cookie Buff 的期間透過完成各種小任務來賺取 Bits。",
+        "Farm bits from playing with the Cookie Buff active and completing specific tasks.": "在擁有 Cookie Buff 的期間透過完成各種小任務來賺取湛藍幣。",
         "You cannot afford this!": "你買不起這件物品！",
 
-        "Bits are earned from booster cookies and spent in the community shop for unique items.": "Bits 可以透過 Booster Cookie 賺取，並在社區商店用以購買各種獨特物品。",
-        "Bits Purse: {0}": "Bits 錢袋：{0}",
-        "Bits Available: {0}/{1}": "可賺取 Bits 餘額：{0}/{1}",
+        "Bits are earned from booster cookies and spent in the community shop for unique items.": "湛藍幣可以透過加成者餅乾賺取，並在社區商店用以購買各種獨特物品。",
+        "Bits Purse: {0}": "湛藍幣錢袋：{0}",
+        "Bits Available: {0}/{1}": "可賺取湛藍幣餘額：{0}/{1}",
         "Eligible to farm while you have the cookie buff.": "當你擁有 Cookie Buff 時方可賺取。",
-        "Bits Multiplier: {0}": "Bits 倍增效果：{0}",
-        "Per {item}: {0}§b bits §7available": "每片 {item}：{0} <1>bits</1> 賺取餘額",
-        "Your Fame Rank's bit multiplier applies on the bits from every cookie you've ever eaten!": "你名譽階級提供的 Bits 倍增效果會追朔你食用過的所有 Booster Cookie！",
+        "Bits Multiplier: {0}": "湛藍幣倍增效果：{0}",
+        "Per {item}: {0}§b bits §7available": "每片 {item}：{0} <1>湛藍幣</1>賺取餘額",
+        "Your Fame Rank's bit multiplier applies on the bits from every cookie you've ever eaten!": "你名譽階級提供的湛藍幣倍增效果會追朔你食用過的所有加成者餅乾！",
 
-        "Earn fame by §6contributing to city projects §7and spending §bBits {0} §aGems §7with {npc}.": "透過<1>贊助城市計畫</1>以及在{npc}的商店花費 <2>Bits</2> {0} <3>Gems 以累積名譽。</3>",
+        "Earn fame by §6contributing to city projects §7and spending §bBits {0} §aGems §7with {npc}.": "透過<1>贊助城市計畫</1>以及在{npc}的商店花費<2>湛藍幣</2> {0} <3>Gems 以累積名譽。</3>",
         "Election Votes: {0}": "選舉票數：{0}",
         "The election is run every SkyBlock year.": "每個 SkyBlock 年都會舉行選舉。",
         "Your total: {0}§e Fame": "總計：{0} <1>名譽</1>",
-        "You earn {0} fame per bit and {1} per gem spent in the community shop.": "在社區商店每消費 1 Bit 便累積 {0} 名譽；1 Gem 便累積 {1} 名譽。",
+        "You earn {0} fame per bit and {1} per gem spent in the community shop.": "在社區商店每消費 1 湛藍幣便累積 {0} 名譽；1 Gem 便累積 {1} 名譽。",
 
         "Access §dThe Hex §7from anywhere in SkyBlock!": "在 SkyBlock 的任何地方開啟<1>赫喀斯</1>的介面！",
         "Access an {item} from anywhere in SkyBlock!": "在 SkyBlock 的任何地方開啟{item}的介面！",
