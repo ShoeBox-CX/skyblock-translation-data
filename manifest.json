@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T15:40:31Z",
-  "notice": "Paid runes: add Meow Music Rune (missing from the wiki's Fire Sale data)",
+  "generated": "2026-12-21T15:57:09Z",
+  "notice": "Paid-content lines from play: Cookie Buff bits, Fire Sale skin, rune fusing, Fame Rank hover, gem and bits prices; Snowrider Rune",
   "files": {
-    "vocab.json": {"sha256": "e1ee5288f824ee8728b2c9f18d7338bbadfc86f113d74648a21043cabb7b67c2", "size": 465367},
+    "vocab.json": {"sha256": "54af749e78404964d3540afadbae1e8fe1eccab32b1e64605b7e670910ab41d6", "size": 465417},
     "engine.json": {"sha256": "f13a586592c7f0167506ca1526240ad37ec3f0b8e4f3daabf4d3225f980e1d18", "size": 16504},
     "tooltips.json": {"sha256": "1299530b89ea064e6b5ffc769de4bd3701cb292c55c2dc8e57adcdd5a75aa9b6", "size": 318411},
     "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
