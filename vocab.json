@@ -8533,6 +8533,7 @@
 
   "runes": {
     "weapon": {
+      "Explosifall Rune": "秋爆符文",
       "Blood Rune": "血濺符文",
       "Snow Rune": "雪花符文",
       "Smokey Rune": "煙霧符文",
@@ -8564,6 +8565,7 @@
     },
 
     "helmet": {
+      "Blazing Sun Rune": "烈日符文",
       "Spellbound Rune": "咒縛符文",
       "Smitten Rune": "傾心符文",
       "Rainy Day Rune": "雨天符文",
@@ -8572,6 +8574,9 @@
     },
 
     "chestplate": {
+      "Harmony Rune": "和聲符文",
+      "Prancin' Pumpkin Rune": "雀躍南瓜符文",
+      "Sunny Spiral Rune": "陽光螺旋符文",
       "Enchant Rune": "附魔符文",
       "Grand Searing Rune": "大灼燒符文",
       "Grand Freezing Rune": "大冰凍符文",
@@ -8586,6 +8591,8 @@
     },
 
     "boots": {
+      "Flowing Fall Rune": "落花符文",
+      "Rainbow Carpet Rune": "彩虹地毯符文",
       "Zap Rune": "電痕符文",
       "Hot Rune": "熾足符文",
       "Redstone Rune": "紅石符文",
