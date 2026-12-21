@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T18:07:38Z",
-  "notice": "Attribute names inside other lines follow the retranslation; 19 shard names",
+  "generated": "2026-12-21T18:24:34Z",
+  "notice": "Chat: tighter centring test; 「」 around all-caps chat headings (PRs #278, #279)",
   "files": {
     "vocab.json": {"sha256": "dd966ab720bc01a821e1162658665fb0d30020a538c286dfc9bf83cbb613ad3f", "size": 466253},
     "engine.json": {"sha256": "cc53d7dbd7ce2274c5b4dfb1575ec80c631d2638309240349bb22b82bd24a282", "size": 18758},
@@ -10,7 +10,7 @@
     "uiname.json": {"sha256": "063939ef05167eeda82245962f931a620aecebb77c8ef9c901f6f152422aa4fe", "size": 88114},
     "holograms.json": {"sha256": "69705f9d7ed7269a7ada03b890de3e68d7fee05f5ceddd3f6162bda4160984b4", "size": 6874},
     "scoreboard.json": {"sha256": "af156b41ed797c201d2654f667c8a59d6c6fa1ccf0e439699549323c2fbbd6b1", "size": 3721},
-    "chat.json": {"sha256": "cc74c9f33e7abca53e0dbf814502503dfbcb65eaac4649085ee43773f170f3e4", "size": 38691},
+    "chat.json": {"sha256": "d349833162d1ce862be6a27a25bcc2df6885c25e3497d6bf9013ab69e9c332b9", "size": 38931},
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
     "bossbar.json": {"sha256": "23faa87eb06db23daf2abef23843a0733d350aa2028e3ac8a1af580766ba2138", "size": 923},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
