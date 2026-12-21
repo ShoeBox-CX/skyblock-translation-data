@@ -193,7 +193,7 @@
       "§aTrees §7smeared with {collections_res} attract mobs {0} faster.": "<1>塗滿</1>{collections_res}<1>的</1>樹木<1>吸引生物的速度加快</1> {0}<1>。</1>",
       "Increases your {stats} by {0} while held in the {area}, {area2}, {area3}, {island}, {island2}, and {island3}.": "當你在{area}、{area2}、{area3}、{island}、{island2}和{island3}時，將你的 {stats} 提升 {0}。",
       "§7Increases the speed of your §5Pocket Black Holes §7by {0}.": "提升<1>口袋黑洞</1>的吸收速度 {0}。",
-      "Increase the odds of fishing a rare Shard by {0}.": "釣到稀有碎片的機會提升 {0}。",
+      "Increase the odds of fishing a rare Shard by {0}.": "釣到稀有殘片的機會提升 {0}。",
       "{0} chance not to consume bait.": "{0} 機率不消耗魚餌。",
       "Take {0} less damage from Sea Creatures.": "海怪對你造成的傷害減少 {0}。",
       "Pet Exp Boost: {0}": "寵物經驗加成：{0}",
@@ -566,17 +566,17 @@
       "§7Place the Black Hole for {timer}, and it'll start pulling §clow HP §7monsters towards it.": "放置一個持續 {timer} 的黑洞，然後它會開始將<1>低血量</1>的怪物持續拉向自己。",
       "Harness the power of Gravity!": "駕馭重力的力量！",
       "Harness the power of Gravity... and Mushrooms!": "駕馭重力...還有蘑菇的力量！",
-      "§7Monsters below {0} HP can even get their §9Shard §7captured!": "捕捉到低於 {0} 血量的怪物時會獲得牠的<1>碎片</1>！",
-      "§7Grants {0}{stats} on §cCombat Shards §7caught with this Black Hole!": "使用該黑洞捕捉<1>戰鬥碎片</1>時獲得 {0}{stats}！",
+      "§7Monsters below {0} HP can even get their §9Shard §7captured!": "捕捉到低於 {0} 血量的怪物時會獲得牠的<1>殘片</1>！",
+      "§7Grants {0}{stats} on §cCombat Shards §7caught with this Black Hole!": "使用該黑洞捕捉<1>戰鬥殘片</1>時獲得 {0}{stats}！",
       "Throw your fishing net at swimming fish to catch them!": "對那些游泳的魚撒網以捕捉牠們！",
       "Throw Distance: {0}": "撒網距離：{0}",
-      "§7Grants {0}{stats} on §9Water Shards §7caught with this net.": "使用該漁網捕捉<1>水域碎片</1>時獲得 {0}{stats}！",
-      "§6Hunting Traps §7can be placed near the spawn location of a §9Shard §7creature, with time it will eventually catch it.": "<1>可以將</1>狩獵陷阱<1>放置在</1><2>碎片</2><1>生物的棲息地，陷阱終有一時會捕獲碎片的。</1>",
+      "§7Grants {0}{stats} on §9Water Shards §7caught with this net.": "使用該漁網捕捉<1>水域殘片</1>時獲得 {0}{stats}！",
+      "§6Hunting Traps §7can be placed near the spawn location of a §9Shard §7creature, with time it will eventually catch it.": "<1>可以將</1>狩獵陷阱<1>放置在</1><2>殘片</2><1>生物的棲息地，陷阱終有一時會捕獲殘片的。</1>",
       "Reduces the time to capture by {0}.": "捕獲的等待時間減少 {0}。",
       "§7Throw the Lasso at {area} creatures and hold them still until they lose all their §9stamina§7.": "向{area}生物投出套索並束縛住牠們，直至牠們耗盡<1>體力</1>。",
       "§7Reel in creatures caught by the Lasso each time their §9stamina §7depletes.": "當套住的生物<1>體力</1>見底時，進行拉繩的動作。",
       "{mob_type} lose stamina {0} faster.": "{mob_type} 損失體力的速度加快 {0}。",
-      "§7Grants {0}{stats} on §2Forest Shards §7caught with this Lasso.": "使用該套索捕捉<1>森林碎片</1>時獲得 {0}{stats}。",
+      "§7Grants {0}{stats} on §2Forest Shards §7caught with this Lasso.": "使用該套索捕捉<1>森林殘片</1>時獲得 {0}{stats}。",
       "This weapon lets you absorb {0} of the basic combat stats of any weapon.": "此武器能合併任何武器 {0} 的戰鬥數值至自身。",
       "Each strike of this weapon has its damage capped at {0} of the enemy's max {stats}. This weapon cannot cause a fatal blow.": "該武器的每下攻擊最多造成敵人最大{stats}的 {0}。且不會造成致死攻擊。",
 
@@ -633,7 +633,7 @@
     "§7For every {0}{stats} you have, gain a {1} chance to dig up §9Worms§7.": "每當你身上 {0}{stats} 時，挖掘到<1>蠕蟲</1>的機率便提升 {1}。",
     "§7Grants {0}{stats} §7against §3Sea Creatures§7.": "面對<1>海怪</1>時，獲得 {0}{stats}。",
     "§7Grants {0}{stats} §7on {mob_type}§7.": "§7對{mob_type}§7獲得 {0}{stats}。",
-    "§7Grants {0}{stats} §7on §9Water Shards§7.": "§7對§9水域碎片§7獲得 {0}{stats}。",
+    "§7Grants {0}{stats} §7on §9Water Shards§7.": "§7對§9水域殘片§7獲得 {0}{stats}。",
     "§7Grants {0}{stats} §7when mining §9Blocks§7.": "§7挖掘§9方塊§7時，獲得 {0}{stats}。",
     "§7Grants {0}{stats} §7when mining {collections_res} §7or {resource}§7.": "挖掘{collections_res}或{resource}時，獲得 {0}{stats}。",
     "§7Grants {0}{stats} §7while on §bMining Islands§7.": "位於<1>挖掘型島嶼</1>時，獲得 {0}{stats}。",
@@ -874,7 +874,7 @@
         "Stat that includes how many drops you receive when foraging.": "影響你在伐木時的木頭掉落量的數值。",
         "Stats that influence what you catch and how quickly you catch it while fishing.": "影響你在釣魚時能釣上的漁獲以及你能多快釣上它的數值。",
         "Stats that augment various aspects of your gameplay.": "能增強各種遊戲玩法的數值。",
-        "Stats that influence how quickly you hunt mobs and how many shards you get for doing so.": "影響你在狩獵時抓捕怪物的速度以及能獲得多少碎片的數值。",
+        "Stats that influence how quickly you hunt mobs and how many shards you get for doing so.": "影響你在狩獵時抓捕怪物的速度以及能獲得多少殘片的數值。",
         "§7Stats that influence how much §3Skill XP §7you gain.": "§7影響你各項§3技能經驗§7獲取量的數值。",
         "An eerie selection of occult stats unique to this island.": "僅在這個世界存在，一連串令人毛骨悚然的神祕數值。",
 
@@ -991,8 +991,8 @@
         "You are {0} more likely to find {mob_type} mobs.": "你有額外 {0} 機率更容易發現 {mob_type} 生物。",
 
         "{stats} dictates both which fish you're able to grab and how long it takes using a fishing net.": "{stats}決定了你用漁網時能捕捉哪些魚以及捕捉牠們要花多少時間。",
-        "{stats} is the chance to get multiple shards from a Hunt, such as charming a monster, and using Hunting Tools.": "{stats}是一種能在狩獵時獲得多個碎片的機率，例如引誘怪物以及使用狩獵工具。",
-        "{stats}§7 is the chance you have to charm mobs you kill. Charmed mobs will drop their §9Attribute Shard§7.": "{stats}§7是一種能在擊殺怪物後引誘牠們的機率。被引誘的怪物會掉落牠們的§9特性碎片§7。",
+        "{stats} is the chance to get multiple shards from a Hunt, such as charming a monster, and using Hunting Tools.": "{stats}是一種能在狩獵時獲得多個殘片的機率，例如引誘怪物以及使用狩獵工具。",
+        "{stats}§7 is the chance you have to charm mobs you kill. Charmed mobs will drop their §9Attribute Shard§7.": "{stats}§7是一種能在擊殺怪物後引誘牠們的機率。被引誘的怪物會掉落牠們的§9特性殘片§7。",
 
         "{stats} increases how much Combat Skill XP that you gain.": "{stats}提升你能獲得的戰鬥技能經驗。",
         "{stats} increases how much Farming Skill XP that you gain.": "{stats}提升你能獲得的農耕技能經驗。",
@@ -1747,19 +1747,19 @@
         },
         "Hunting": {
           "Hunting Box": {
-            "You can Syphon this shard from your §aHunting Box§7.": "你可以透過§a狩獵盒§7吸收這個碎片。",
+            "You can Syphon this shard from your §aHunting Box§7.": "你可以透過§a狩獵盒§7吸收這個殘片。",
 
-            "This is where all your Shards are stored!": "這是儲存你所有碎片的地方",
-            "From here you can Syphon shards, or turn them into items!": "你可以在這裡吸收碎片，或將其轉換成物品形式！",
-            "Shards: {0}": "碎片種類數：{0}",
+            "This is where all your Shards are stored!": "這是儲存你所有殘片的地方",
+            "From here you can Syphon shards, or turn them into items!": "你可以在這裡吸收殘片，或將其轉換成物品形式！",
+            "Shards: {0}": "殘片種類數：{0}",
 
-            "Owned: {0}§b Shard": "擁有：{0}§b 個碎片",
-            "Owned: {0}§b Shards": "擁有：{0} <1>個碎片</1>",
+            "Owned: {0}§b Shard": "擁有：{0}§b 個殘片",
+            "Owned: {0}§b Shards": "擁有：{0} <1>個殘片</1>",
             "Syphon {0} more to level up!": "再汲取 {0} 個以升級！",
             "Attribute Maxed!": "特性等級已滿！",
 
             "{mob}": "{mob}",
-            "{mob} NEW SHARD": "{mob} §d§l新碎片"
+            "{mob} NEW SHARD": "{mob} §d§l新殘片"
           },
           "Attribute Menu": {
             "View a complete list of all Attributes!": "查看所有特性的完整清單！",
@@ -1775,10 +1775,10 @@
             "Enabled: §cNo": "啟用：§c否",
             "Attribute Level: {0}": "特性等級：{0}",
             "Attribute Level: {0} §7(§c§lMAX!§r§7)": "特性等級：{0}§7（§c§l已滿！§r§7）",
-            "Syphon {0} shard to unlock!": "汲取 {0} 個碎片以解鎖！",
-            "Syphon {0} shard to level up!": "汲取 {0} 個碎片以升級！",
-            "Syphon {0} shards to level up!": "汲取 {0} 個碎片以升級！",
-            "Syphon {0} shards to max!": "汲取 {0} 個碎片以達上限！",
+            "Syphon {0} shard to unlock!": "汲取 {0} 個殘片以解鎖！",
+            "Syphon {0} shard to level up!": "汲取 {0} 個殘片以升級！",
+            "Syphon {0} shards to level up!": "汲取 {0} 個殘片以升級！",
+            "Syphon {0} shards to max!": "汲取 {0} 個殘片以達上限！",
             "Syphon {0} more to max!": "汲取 {0} 個以達上限！"
           },
 
@@ -3159,7 +3159,7 @@
             "§7Reduce the damage taken from zombies by {0}§7.": "§7受到殭屍的傷害減少 {0}§7。"
           },
           "Frog": {
-            "§7Increases your chance of fishing up §9Water Shards §7by {0} §7while on §2Foraging Islands§7.": "§7在§2伐木型島嶼§7上時，你釣起§9水域碎片§7的機率提升 {0}§7。",
+            "§7Increases your chance of fishing up §9Water Shards §7by {0} §7while on §2Foraging Islands§7.": "§7在§2伐木型島嶼§7上時，你釣起§9水域殘片§7的機率提升 {0}§7。",
             "§7Grants {0}{stats} §7for {1} §7seconds every time you jump.": "§7每次跳躍時，在 {1} §7秒內獲得 {0}{stats}§7。",
             "§7Grants {0}{stats} §7for every other {pet} {item} §7on the island, up to {1} §7frogs.": "§7島上每多一隻其他的{pet} {item}§7，即獲得 {0}{stats}§7，最多 {1} §7隻青蛙。"
           },
