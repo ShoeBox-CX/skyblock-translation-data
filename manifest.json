@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T03:38:21Z",
-  "notice": "Spec: runes as a placeholder group ({rune})",
+  "generated": "2026-12-21T07:09:31Z",
+  "notice": "Rune-group spec done (PR #223)",
   "files": {
-    "vocab.json": {"sha256": "f551717f0d1845c22d097b2f289f3acac7daa0b63517efa12a4a13ddf7e65eb7", "size": 431323},
+    "vocab.json": {"sha256": "aa96e16c17d35ad1074c4f7a69f8db9c9253c0348d014fdbe424c6860f3232e8", "size": 431344},
     "engine.json": {"sha256": "9c649b59b91ccc5214997dad669dfce2cc581251aecc2dbdc11c4a945ae0c7e0", "size": 16229},
     "tooltips.json": {"sha256": "2a5f379fe202678c319ba97748b02303b96f4e75e04ace6e652efa87ec74b348", "size": 318372},
     "guiname.json": {"sha256": "677fa8a1867197e5ec5e4f4f5e857925aa26774c3311f2a790aac71129fa8c33", "size": 8240},
-    "uiname.json": {"sha256": "b63738f318030c379266aabc8006ca934d023b2639341d4a4f1f8e77496b61d5", "size": 88034},
+    "uiname.json": {"sha256": "13cfc838c166f1ac5e13db05ea0387533871e948a8e9c66b22f6fcc5dd0734e3", "size": 88114},
     "holograms.json": {"sha256": "a1bb5067bce2cbf03e606935d18b57d48e4493f74246f7c377ad2f2fb7e1bcce", "size": 6874},
     "scoreboard.json": {"sha256": "cbfac1c74ac5e941b3e8e5a278949d2454db6958dea0524fb10b1ff8556130c5", "size": 3086},
     "chat.json": {"sha256": "042bce70c94b038f5bebb746d3d24a299798836ad06bdd3aa677ab1c4a6887a1", "size": 38691},

@@ -10552,6 +10552,7 @@
     "rarity": "rarities",
     "category": "categories",
     "item": "itemNames",
+    "rune": "runes",
     "reforge.stone": "itemNames.Reforge Stone",
     "island": "locations.islands",
     "area": "locations.areas",

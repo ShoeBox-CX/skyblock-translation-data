@@ -3,6 +3,8 @@
   "uiname": {
     "{item} ({enchantment} {roman})": "{item}（{enchantment} {roman}）",
     "{weather}": "{weather}",
+    "{#} {rune}": "{#} {rune}",
+    "{#} {rune} {roman}": "{#} {rune} {roman}",
 
     "Back": "返回",
     "Pet": "寵物",
