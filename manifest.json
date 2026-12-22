@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T15:49:20Z",
-  "notice": "Class ability colours; ULTIMATE <ability> kept whole as 「終極技能」",
+  "generated": "2026-12-22T19:01:19Z",
+  "notice": "Wolf Repellent: first line, hit cooldown and ability name",
   "files": {
-    "vocab.json": {"sha256": "f74a17d5f29958821e2307d9824e4e8892ed9c433277c3888d776a0f675b9a33", "size": 466356},
+    "vocab.json": {"sha256": "adf8e6ba31a9279007077c3cfde3df9ae365df1f31e8c9f0eb6b1d404ff7097e", "size": 466387},
     "engine.json": {"sha256": "f6aa48d11b0b16dd3c3d5b1a7c7e2e65c75f245dcbe0d8bada272fe036f51c89", "size": 19610},
     "tooltips.json": {"sha256": "1299530b89ea064e6b5ffc769de4bd3701cb292c55c2dc8e57adcdd5a75aa9b6", "size": 318411},
     "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
