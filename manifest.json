@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T18:24:34Z",
-  "notice": "Chat: tighter centring test; 「」 around all-caps chat headings (PRs #278, #279)",
+  "generated": "2026-12-22T10:02:17Z",
+  "notice": "Misses from the 2026-12-22 night session; Waxin' Wally as an NPC",
   "files": {
-    "vocab.json": {"sha256": "dd966ab720bc01a821e1162658665fb0d30020a538c286dfc9bf83cbb613ad3f", "size": 466253},
+    "vocab.json": {"sha256": "0f01203a93b62a1e7c70867c8bea9e7976dee8d64bfe43cf49693d6a467280d8", "size": 466291},
     "engine.json": {"sha256": "cc53d7dbd7ce2274c5b4dfb1575ec80c631d2638309240349bb22b82bd24a282", "size": 18758},
     "tooltips.json": {"sha256": "1299530b89ea064e6b5ffc769de4bd3701cb292c55c2dc8e57adcdd5a75aa9b6", "size": 318411},
     "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
