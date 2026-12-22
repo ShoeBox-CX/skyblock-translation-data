@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T12:44:55Z",
-  "notice": "Dungeon misses from the evening run",
+  "generated": "2026-12-22T15:09:08Z",
+  "notice": "Dungeon messages SkyHanni hides; blessings named X之祝福",
   "files": {
     "vocab.json": {"sha256": "148130c0076833ce7785cc493a6102fcfc3e8cac867febd2098b0ac77538aad0", "size": 466356},
-    "engine.json": {"sha256": "da3335043ea093cb2aed13bacc4b6db286f5d84b8fef4599d104f5ddacf4a07c", "size": 19377},
+    "engine.json": {"sha256": "5388d57c1e4a23c3fd4d6f28e63affe9400ef8d754cf3f8e0c0681081dfb9f60", "size": 19457},
     "tooltips.json": {"sha256": "1299530b89ea064e6b5ffc769de4bd3701cb292c55c2dc8e57adcdd5a75aa9b6", "size": 318411},
     "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
     "uiname.json": {"sha256": "063939ef05167eeda82245962f931a620aecebb77c8ef9c901f6f152422aa4fe", "size": 88114},
