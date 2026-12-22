@@ -115,6 +115,11 @@
     "Server: (?:m|mini|mega)\\d+[A-Za-z]*"
   ],
 
+  "_comment_centred_chat_lines": "翻譯後一定要重新置中的聊天句子（整行正規表示式，比對原文那一行去掉開頭空格、§ 色碼與頭尾空白後的純文字）。給英文太長、Hypixel 只補了幾個空格的置中句子用：清單上的句子跳過開頭空格數和中心位置的檢查。只影響聊天室置中。寫壞的正規表示式會記警告並跳過該條。",
+  "centred_chat_lines": [
+    "You have [\\d,]+ pending Bestiary Milestones to be claimed!"
+  ],
+
   "time_units": {
     "y": "年",
     "d": "天",
