@@ -7962,7 +7962,7 @@
     "Hurtful": "傷人的",
     "Strong": "強壯的",
     "Mythical": "神話的",
-    "Plesant": "宜人的",
+    "Pleasant": "宜人的",
     "Sweet": "甜蜜的",
     "Scorching": "灼熱的",
     "Buttery": "奶油的",
@@ -7976,7 +7976,8 @@
     "Disciplined": "自律的",
     "Inspired": "鼓舞的",
     "Ominous": "不祥的",
-    "Prepared": "有備的"
+    "Prepared": "有備的",
+    "Labgrown": "培育的"
   },
 
   "stats": {
