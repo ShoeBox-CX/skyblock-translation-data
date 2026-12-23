@@ -7,8 +7,7 @@
     "EVENT {event} ACTIVE IN RAMPART'S QUARRY for {0}:{1}": "活動 {event} 正在<1>壁壘採石場</1>進行，剩餘 {0}<2>:</2>{1}",
     "{boss}": "{boss}",
     "{boss}'s Giants": "{boss}的巨人",
-    "The Watcher": "守望者",
-    "The Watcher {0}/{1}": "守望者 {0}/{1}",
-    "Wither {npc}": "凋零{npc}"
+    "The Watcher": "觀察者",
+    "The Watcher {0}/{1}": "觀察者 {0}/{1}"
   }
 }
