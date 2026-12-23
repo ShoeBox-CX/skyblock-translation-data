@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T12:02:29Z",
-  "notice": "Translate the Basic Reforges and Autopet menus; one name for Autopet",
+  "generated": "2026-12-23T17:01:57Z",
+  "notice": "",
   "files": {
     "vocab.json": {"sha256": "e311f1e62b5bac69440731697d3017a22e34649680b3a5f22a72cd021cab7c1f", "size": 466679},
     "engine.json": {"sha256": "e57d59acbcef6bbfdae41b34e9e8bbbf4fa55b2f774cc16da6ee9783f9344a62", "size": 19666},
@@ -15,6 +15,17 @@
     "bossbar.json": {"sha256": "71625f2c87531fbee225304765c61898e376a5961f5d13a7a02279d4d32eb0f1", "size": 1104},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
     "tab.json": {"sha256": "817556f730ff134c7eddc94bf86bb8075a60bdf9b243d4bd6029801c6a441da5", "size": 6381},
-    "actionbar.json": {"sha256": "d05be8924c8622c00a28cc43949e15e8b44e35459771553d26931bf3d3a46d10", "size": 502}
+    "actionbar.json": {"sha256": "d05be8924c8622c00a28cc43949e15e8b44e35459771553d26931bf3d3a46d10", "size": 502},
+    "machine-tooltips.json": {"sha256": "c9c82220d835d6543e454f5b81a1d1177d31d1212e3670e34b26fca6494d7643", "size": 1532984},
+    "machine-guiname.json": {"sha256": "3cd30042dc6d4ad53aa9c9fd37f12886dd2b78d476adad72ed48a58f25d26e66", "size": 51917},
+    "machine-uiname.json": {"sha256": "9377bc6937703d91d9db77ce465d22aa8bc871a8dd52fe4bdf1abdff9d6e91b3", "size": 123107},
+    "machine-holograms.json": {"sha256": "58f7d61efa00f4fb12ae3a1f6217779ecfca71d5a4a04fccdffd59373c640c7d", "size": 45150},
+    "machine-scoreboard.json": {"sha256": "baf4bdf9077e18c6574d3df8d8c14c705e9f606edad865f8f76317f967d451a8", "size": 2657},
+    "machine-title.json": {"sha256": "914ba29c788a8d2fa82d40977ba297f85bfbb99e240567fe78cd104a4b0a42f3", "size": 1626},
+    "machine-vocab.json": {"sha256": "83119c0d8631ef3f8676bfa854bec278d51a2e2bef39c56fe38300f034891207", "size": 33149},
+    "machine-chat.json": {"sha256": "d4a230da13c9aa61a4a2b3512735dde904d2e57fb4662f32d87caef3598d0da6", "size": 2215880},
+    "machine-tab.json": {"sha256": "f7f664256447bfff2790558d6fe5f9cf2be8adf808d28521c135ecd31b446677", "size": 10974},
+    "machine-hovertext.json": {"sha256": "2459263c22089d426c51629b00a1f911c5a44ec861239898219a328e3904ee34", "size": 26294},
+    "machine-actionbar.json": {"sha256": "995f2b0426ff5e70f49280cfc1bdd39aded27d582e0c86e4beda886275c7a3b3", "size": 1924}
   }
 }

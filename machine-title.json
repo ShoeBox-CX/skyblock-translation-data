@@ -1,0 +1,23 @@
+{
+  "_comment": "機翻暫存區（title 面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效，但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 title.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
+  "title": {
+    "Active for {0} seconds!": "效果持續 {0} 秒！",
+    "CROP FEVER!": "作物熱！",
+    "CRAZY {rarity} DROP!": "瘋狂{rarity}掉落！",
+    "A Mineshaft portal spawned nearby!": "附近生成了一個礦井傳送門！",
+    "MINESHAFT!": "礦井！",
+    "{player} activated a terminal! ({0}/{1})": "{player}啟動了一個終端機！（{0}/{1}）",
+    "{player} activated a lever! ({0}/{1})": "{player}拉動了一根拉桿！（{0}/{1}）",
+    "BEING REVIVED": "正在被復活",
+    "You will be revived in {timer}": "你將在 {timer} 後復活",
+    "{0}/{1} {item} are now active!": "{0}/{1} 個{item}已啟動！",
+    "{player} completed a device! ({0}/{1})": "{player}完成了一個裝置！（{0}/{1}）",
+    "The gate has been destroyed!": "大門已被摧毀！",
+    "{#} {boss} is enraged! {#2}": "{#} {boss}暴怒了！{#2}",
+    "The Energy Laser is charging up!": "能量雷射正在充能！",
+    "Hopefully your teammates will be able to revive you!": "希望你的隊友能夠復活你！",
+    "You became a ghost!": "你變成幽靈了！",
+    "The gate will open in {0} seconds!": "大門將在 {0} 秒後開啟！",
+    "The Core entrance is opening!": "核心入口正在開啟！"
+  }
+}

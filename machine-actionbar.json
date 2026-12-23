@@ -1,0 +1,23 @@
+{
+  "_comment": "機翻暫存區（actionbar 面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效，但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 actionbar.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
+  "actionbar": {
+    "{0} Bits from Cookie Buff!": "{0} 湛藍幣，來自餅乾增益！",
+    "{0}/{1} Drill Fuel": "{0}/{1} 鑽頭燃料",
+    "{0} SkyBlock XP (Attribute Levels) ({1}/{2})": "{0} SkyBlock 經驗<1>（特性等級）</1>（{1}/{2}）",
+    "{0} SkyBlock XP (Collections) ({1}/{2})": "{0} SkyBlock 經驗<1>（收藏）</1>（{1}/{2}）",
+    "{0} SkyBlock XP (Complete Objective) ({1}/{2})": "{0} SkyBlock 經驗<1>（完成目標）</1>（{1}/{2}）",
+    "{0} SkyBlock XP (Skill Level Up) ({1}/{2})": "{0} SkyBlock 經驗<1>（技能等級提升）</1>（{1}/{2}）",
+    "{0} SkyBlock XP (Accessory Bag) ({1}/{2})": "{0} SkyBlock 經驗<1>（飾品袋）</1>（{1}/{2}）",
+    "{0} SkyBlock XP ({area} Donations) ({1}/{2})": "{0} SkyBlock 經驗<1>（</1>{area}<2>捐贈）</2>（{1}/{2}）",
+    "{0} SkyBlock XP ({item} Of Fresh Air) ({1}/{2})": "{0} SkyBlock 經驗<1>（一</1>{item}<2>新鮮空氣）</2>（{1}/{2}）",
+    "{timer}{#} Left": "剩餘{timer}{#}",
+    "{0}/{1}{stats}": "{0}/{1}{stats}",
+    "{0}{stats}": "{0}{stats}",
+    "{0} SkyBlock XP (Pet Score) ({1}/{2})": "{0} SkyBlock 經驗<1>（寵物分數）</1>（{1}/{2}）",
+    "{0} SkyBlock XP ({island} Chapters) ({1}/{2})": "{0} SkyBlock 經驗<1>（</1>{island}<2>章節）</2>（{1}/{2}）",
+    "{0}/{1} Secrets": "{0}/{1} 祕密",
+    "{0} SkyBlock XP (Boss Collections) ({1}/{2})": "{0} SkyBlock 經驗<1>（頭目收藏）</1>（{1}/{2}）",
+    "{0} {resource}": "{0} {resource}",
+    "{#} Communal Stew": "{#} 共享燉湯"
+  }
+}
