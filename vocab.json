@@ -2596,6 +2596,15 @@
       "Rotting Branch": "腐爛樹枝"
     },
 
+    "Dungeon Chest": {
+      "Wood Chest": "木製寶箱",
+      "Gold Chest": "黃金寶箱",
+      "Diamond Chest": "鑽石寶箱",
+      "Emerald Chest": "綠寶石寶箱",
+      "Obsidian Chest": "黑曜石寶箱",
+      "Bedrock Chest": "基岩寶箱"
+    },
+
     "Power Stone": {
       "Acacia Birdhouse": "相思木鳥屋",
       "Beating Heart": "脈動心臟",

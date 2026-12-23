@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T05:26:39Z",
-  "notice": "SkyBlock with a capital B in hand values; real line breaks in two enchant texts",
+  "generated": "2026-12-23T06:56:38Z",
+  "notice": "Centre the dungeon floor heading; dungeon reward chests are 寶箱; 「跟隨」",
   "files": {
-    "vocab.json": {"sha256": "e354467b9e02ec85fe806ef536dbb129475abcac27b9cdde5682700dcebef67b", "size": 466417},
-    "engine.json": {"sha256": "f6aa48d11b0b16dd3c3d5b1a7c7e2e65c75f245dcbe0d8bada272fe036f51c89", "size": 19610},
+    "vocab.json": {"sha256": "199498e1f10b993ad6aa3d19d0bd7b758931130689edd0b66c40c1d4eb20aa6e", "size": 466682},
+    "engine.json": {"sha256": "e57d59acbcef6bbfdae41b34e9e8bbbf4fa55b2f774cc16da6ee9783f9344a62", "size": 19666},
     "tooltips.json": {"sha256": "07d3094af329afd3ff896afa9b39235dc5553d2ba2795620cb6ab55e28654fa4", "size": 318411},
     "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
     "uiname.json": {"sha256": "7a0781186bd5775b947150532a3c316df69ce2f423f2e4cf4a5bfc34e6f5f08b", "size": 90179},
