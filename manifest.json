@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T11:33:42Z",
-  "notice": "Mythological mob dig-up lines: bracketed, one wording per exclamation; Wither Shard renamed",
+  "generated": "2026-12-23T11:42:51Z",
+  "notice": "Fill 144 recorded misses, boss-bar names, two split Rift sentences",
   "files": {
     "vocab.json": {"sha256": "e311f1e62b5bac69440731697d3017a22e34649680b3a5f22a72cd021cab7c1f", "size": 466679},
     "engine.json": {"sha256": "e57d59acbcef6bbfdae41b34e9e8bbbf4fa55b2f774cc16da6ee9783f9344a62", "size": 19666},
@@ -12,7 +12,7 @@
     "scoreboard.json": {"sha256": "af156b41ed797c201d2654f667c8a59d6c6fa1ccf0e439699549323c2fbbd6b1", "size": 3721},
     "chat.json": {"sha256": "dabccb4de331618ba21b0bf8e05a1b6c2029b08e6692f5911685a29e83570ace", "size": 38973},
     "title.json": {"sha256": "19b35c4d179cb5adff6d074cf7ea9c134be10b9f14a70d9da5b11de94c664fb7", "size": 1050},
-    "bossbar.json": {"sha256": "23faa87eb06db23daf2abef23843a0733d350aa2028e3ac8a1af580766ba2138", "size": 923},
+    "bossbar.json": {"sha256": "71625f2c87531fbee225304765c61898e376a5961f5d13a7a02279d4d32eb0f1", "size": 1104},
     "hovertext.json": {"sha256": "7c99bd3e1a3747d2c2c40c15974faf8edd3a1919eba4a250df994988f876a67c", "size": 884},
     "tab.json": {"sha256": "817556f730ff134c7eddc94bf86bb8075a60bdf9b243d4bd6029801c6a441da5", "size": 6381},
     "actionbar.json": {"sha256": "d05be8924c8622c00a28cc43949e15e8b44e35459771553d26931bf3d3a46d10", "size": 502}

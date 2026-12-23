@@ -4,6 +4,11 @@
   "bossbar": {
     "PASSIVE EVENT {event} RUNNING FOR {0}:{1}": "被動活動 {event} 進行中，剩餘 {0}<1>:</1>{1}",
     "EVENT {event} ACTIVE IN GOBLIN BURROWS for {0}:{1}": "活動 {event} 正在<1>哥布林地穴</1>進行，剩餘 {0}<2>:</2>{1}",
-    "EVENT {event} ACTIVE IN RAMPART'S QUARRY for {0}:{1}": "活動 {event} 正在<1>壁壘採石場</1>進行，剩餘 {0}<2>:</2>{1}"
+    "EVENT {event} ACTIVE IN RAMPART'S QUARRY for {0}:{1}": "活動 {event} 正在<1>壁壘採石場</1>進行，剩餘 {0}<2>:</2>{1}",
+    "{boss}": "{boss}",
+    "{boss}'s Giants": "{boss}的巨人",
+    "The Watcher": "守望者",
+    "The Watcher {0}/{1}": "守望者 {0}/{1}",
+    "Wither {npc}": "凋零{npc}"
   }
 }
