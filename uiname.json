@@ -168,12 +168,12 @@
     "{collections_res} x{0}": "{collections_res} x{0}",
     "{0} {1}{2}{3} {item}": "{0} {1}{2}{3} {item}",
 
-    "Your SkyBlock Level Ranking": "你的 Skyblock 等級排行",
+    "Your SkyBlock Level Ranking": "你的 SkyBlock 等級排行",
     "Level {0}": "等級 {0}",
     "No Milestone!": "已無里程碑！",
-    "{0} SkyBlock XP Guide": "{0} Skyblock 經驗指南",
+    "{0} SkyBlock XP Guide": "{0} SkyBlock 經驗指南",
     "Prefix Emblems": "前綴徽章",
-    "SkyBlock Levels in Chat": "聊天室中顯示 Skyblock 等級",
+    "SkyBlock Levels in Chat": "聊天室中顯示 SkyBlock 等級",
 
     "Chapter":{
       "Chapters": "篇章",
@@ -210,7 +210,7 @@
     "Exp Share Slot {0}{1}": "經驗共享欄位 {0}{1}",
     "No pet in slot": "欄位中沒有寵物",
 
-    "SkyBlock Hub": "Skyblock 大廳",
+    "SkyBlock Hub": "SkyBlock 大廳",
     "{island}": "{island}",
     "{island} - Spawn": "{island} - 重生點",
     "{island} - Entrance": "{island} - 入口",

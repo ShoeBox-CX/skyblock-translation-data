@@ -779,7 +779,7 @@
       },
 
       "Skyblock Menu": {
-        "View all of your SkyBlock progress, including your Skills, Collections, Recipes, and more!": "查看你所有的 Skyblock 進度，包含你的技能、收藏、配方以及更多內容！",
+        "View all of your SkyBlock progress, including your Skills, Collections, Recipes, and more!": "查看你所有的 SkyBlock 進度，包含你的技能、收藏、配方以及更多內容！",
 
         "View your equipment, stats, achievements, and more!": "查看你的裝備、數值、成就以及更多資訊！",
         "and more...": "還有更多...",
@@ -787,7 +787,7 @@
         "View your Skill progression and rewards.": "查看你的技能進度與獎勵。",
         "{0}§6 Skill Avg. §8(non-cosmetic)": "平均技能等級 {0}。<1>(不含裝飾類技能)</1>",
 
-        "View all of the items available in SkyBlock. Collect more of an item to unlock rewards on your way to becoming a master of SkyBlock!": "查看所有可以在 Skyblock 獲取的資源。在遊玩途中收集資源以解鎖眾多獎勵，成為 Skyblock 的大師！",
+        "View all of the items available in SkyBlock. Collect more of an item to unlock rewards on your way to becoming a master of SkyBlock!": "查看所有可以在 SkyBlock 獲取的資源。在遊玩途中收集資源以解鎖眾多獎勵，成為 SkyBlock 的大師！",
         "Collections Unlocked: {0}": "收藏已解鎖：{0}",
         "Collections Maxed Out: {0}": "收藏全解鎖進度：{0}",
         "Boss Collections Unlocked: {0}": "頭目收藏已解鎖：{0}",
@@ -796,15 +796,15 @@
         "Through your adventure, you will unlock recipes for all kinds of special items! You can view how to craft these items here.": "在冒險的旅途中，你將解鎖各種稀奇古怪的道具！你可以在此查看它們的合成方法。",
         "Recipes Unlocked: {0}": "配方解鎖進度：{0}",
 
-        "Your SkyBlock Level: {0}{1}{2}": "你的 Skyblock 等級：{0}{1}{2}",
-        "Determine how far you've progressed in SkyBlock and earn rewards from completing unique tasks.": "量化你在 Skyblock 中的遊玩進度，並透過完成各項任務獲得獎勵。",
+        "Your SkyBlock Level: {0}{1}{2}": "你的 SkyBlock 等級：{0}{1}{2}",
+        "Determine how far you've progressed in SkyBlock and earn rewards from completing unique tasks.": "量化你在 SkyBlock 中的遊玩進度，並透過完成各項任務獲得獎勵。",
         "Progress to Level {0}:": "等級 {0} 進度：",
 
         "§7Each island has its own series of §bChapters §7for you to complete!": "每座島嶼都有自己一系列的<1>篇章</1>等待你去完成！",
         "§7Complete tasks within a Chapter to earn small §6rewards§7, or complete entire Chapters to earn big ones!": "完成篇章中的任務來獲得一些小<1>獎勵</1>，或是完成整個篇章獲得一個大獎勵！",
         "§7Some islands also have §aQuests §7for you to complete! Some items can only be obtained through Quests.": "有些島嶼也有<1>任務</1>等著你去完成！而且有些道具只能透過任務獲取。",
 
-        "View the SkyBlock Calendar, upcoming events, and event rewards!": "查看 Skyblock 月曆、即將到來的活動還有活動獎勵！",
+        "View the SkyBlock Calendar, upcoming events, and event rewards!": "查看 SkyBlock 月曆、即將到來的活動還有活動獎勵！",
         "Date: {0}st {month} {1}": "日期：{1}§a年 {month.calendar} {0}§a日",
         "Date: {0}nd {month} {1}": "日期：{1}§a年 {month.calendar} {0}§a日",
         "Date: {0}rd {month} {1}": "日期：{1}§a年 {month.calendar} {0}§a日",
@@ -853,13 +853,13 @@
         "Right-click for hub warp!": "右鍵傳送至大廳島嶼！",
         "Right-click to warp home!": "右鍵傳送至個人島嶼！",
 
-        "You can have multiple SkyBlock profiles at the same time.": "你可以同時擁有多個 Skyblock 檔案。",
+        "You can have multiple SkyBlock profiles at the same time.": "你可以同時擁有多個 SkyBlock 檔案。",
         "Each profile has its own island, inventory, quest log...": "每個檔案都有各自的個人島嶼、庫存、任務紀錄...",
         "Profiles: {0}{1}{2}": "檔案：{0}{1}{2}",
         "Playing on: {profile}": "正在遊玩：{profile}",
         "Play with friends using {0}coopadd {1}name{2}!": "透過 {0}coopadd {1}遊戲名稱{2} 與好友一起共島遊玩！",
 
-        "View and edit your SkyBlock settings.": "查看並編輯你的 Skyblock 設定。",
+        "View and edit your SkyBlock settings.": "查看並編輯你的 SkyBlock 設定。",
 
         "§7Obtain the §dCookie Buff §7from Booster Cookies in the hub's Community Shop.": "§7食用大廳島嶼社區商店的加成者餅乾獲得§d餅乾加成§7。",
         "§7Status: §cNot active!": "§7狀態：§c未食用！",
@@ -882,12 +882,12 @@
         "Drink Potions or splash them on the ground to buff yourself!": "喝下或使用噴濺藥水給予自己加成！",
         "Currently Active: {0}": "目前啟用的效果：{0}",
 
-        "§7View the available §eHypixel §7achievements for SkyBlock.": "查看當前可以在 Skyblock 獲得的 <1>Hypixel</1> 成就。",
+        "§7View the available §eHypixel §7achievements for SkyBlock.": "查看當前可以在 SkyBlock 獲得的 <1>Hypixel</1> 成就。",
         "§7These achievements reward §eAchievement Points§7, which let you unlock rewards on the Hypixel Network.": "完成成就會獎勵你<1>成就點數</1>，這能用來在 Hypixel 伺服器解鎖各種獎勵。",
         "§7Unlocked: {0}{1}{2} §8({3}§8)": "已解鎖：{0}{1}{2} <1>(</1>{3}<2>)</2>",
         "§7Points: {0}{1}{2} §8({3}§8)": "點數：{0}{1}{2} <1>(</1>{3}<2>)</2>",
 
-        "§7Toggle whether you want to see §aALL §7SkyBlock statistics, or just the ones you have.": "切換查看<1>全部</1> Skyblock 數值，或僅顯示你擁有的。",
+        "§7Toggle whether you want to see §aALL §7SkyBlock statistics, or just the ones you have.": "切換查看<1>全部</1> SkyBlock 數值，或僅顯示你擁有的。",
         "§7Show all stats: §aYes": "顯示所有數值：<1>是</1>",
         "§7Show all stats: §cNope": "顯示所有數值：<1>否</1>",
 
@@ -1087,7 +1087,7 @@
 
         "Combat": {
           "Bestiary": {
-            "The Bestiary is a compendium of mobs in SkyBlock. It contains detailed information on loot drops, your mob stats, and more!": "怪物圖鑑講述了 Skyblock 所有怪物的概要。裡面收錄著其掉落物的詳細資訊、怪物屬性、以及更多資訊。",
+            "The Bestiary is a compendium of mobs in SkyBlock. It contains detailed information on loot drops, your mob stats, and more!": "怪物圖鑑講述了 SkyBlock 所有怪物的概要。裡面收錄著其掉落物的詳細資訊、怪物屬性、以及更多資訊。",
             "§7Kill mobs within §aFamilies §7to progress and earn §arewards§7, including {stats} §7bonuses towards mobs in the Family.": "擊殺同個<1>族群</1>的怪物以推進進度和獲得<2>獎勵</2>，其中包含針對該族群的 {stats} 加成。",
             "Families Found: {0}": "已發現族群：{0}",
             "Families Completed: {0}": "已完成族群：{0}",
@@ -1338,7 +1338,7 @@
             "{0} Powder Ghasts": "{0} §6粉末幽靈",
             "Gain {0}{stats} when mining Gemstones.": "當你挖掘寶石時，獲得 {0}{stats}。",
             "Grants {0}{stats} when mining {collections_res}.": "當你在挖掘{collections_res}時，獲得 {0}{stats}。",
-            "§7Every SkyBlock day, you receive a random buff while on any §bMining Island§7.": "當你在任何<1>挖掘型島嶼</1>時，每個 Skyblock 日會賦予你隨機一項加成。",
+            "§7Every SkyBlock day, you receive a random buff while on any §bMining Island§7.": "當你在任何<1>挖掘型島嶼</1>時，每個 SkyBlock 日會賦予你隨機一項加成。",
             "Possible Buffs": "加成列表",
             "{0} Gain {1}{stats}.": "{0} 獲得 {1}{stats}。",
             "{0} Gain {1} more Powder while mining.": "{0} 挖掘時獲得的粉末 {1}。",
@@ -1484,7 +1484,7 @@
             "Increase {stats} by {0} and {stats2} by {1}.": "將 {stats} 提升 {0} 以及將 {stats2} 提升 {1}。",
             "Increase {stats} by {0} and {stats2} by {1} for the first {2} trees cut every day.": "砍伐每天的前 {2} 棵樹時，將 {stats} 提升 {0} 以及將 {stats2} 提升 {1}。",
             "Trees Remaining: {0}": "剩餘樹木：{0}",
-            "Every SkyBlock day, you receive a random effect.": "每個 Skyblock 日，你會隨機獲得其中一個效果。",
+            "Every SkyBlock day, you receive a random effect.": "每個 SkyBlock 日，你會隨機獲得其中一個效果。",
             "A particle appears on every nearby tree. Cutting the marked log grants you a {0} {stats} on that hit.": "一種粒子效果會在你周遭的樹木上顯現。砍下被標記的木頭會使你的那一擊獲得 {0} {stats}。",
             "§aFig§7 and §2{item} §7give {0} {whisper} and §6{item2} §7give {1} {whisper2}.": "無花果<1>和</1>{item}<1>給予</1> {0} {whisper}<1>，而</1>{item2}<1>則是給予</1> {1} {whisper2}<1>。</1>",
             "The first §2Tree Gift §7you obtain every day will contain a §2Basic Safari Ticket§7.": "你每天獲得的第一份<1>樹之餽贈</1>會包含一張<2>基礎獵遊門票</2>。",
@@ -1499,7 +1499,7 @@
             "(Caps at {0} {1}).": "（上限為 {0} {1}）。",
             "Every time you obtain {resource}, there is a {0} chance for it to double.": "每當你獲得{resource}時，有 {0} 的機率使其翻倍。",
             "Grants a {0} chance to receive an extra §2Safari Ticket §7from {event} rewards.": "領取{event}的獎勵時，有 {0} 的機率額外獲得一張<1>獵遊門票</1>。",
-            "Every SkyBlock day, gain a random effect while on any §2Foraging Island§7.": "每個 Skyblock 日，當你在§2伐木型島嶼§7時隨機獲得其中一個效果。",
+            "Every SkyBlock day, gain a random effect while on any §2Foraging Island§7.": "每個 SkyBlock 日，當你在§2伐木型島嶼§7時隨機獲得其中一個效果。",
             "{0} §6Honeyhives §7refill {1} faster.": "{0} §6蜂巢§7的補充速度提升 {1}。",
             "{0} §aTrees §7lathered with {collections_res} attract {mob_type} {1} faster.": "{0} §7塗抹{collections_res}的§a樹木§7吸引 {mob_type} 生物的速度提升 {1}。",
             "{0} §7Gain {1} {collections_res} from §6Honeyhives §7and §aTrees §7lathered with {collections_res2}.": "{0} 從§6蜂巢§7以及塗抹{collections_res2}的§a樹木§7獲得的{collections_res}為 {1}。",
@@ -1974,7 +1974,7 @@
           "§7View your §aForaging Collections§7!": "查看你的伐木收藏！",
           "§7View your §aFishing Collections§7!": "查看你的釣魚收藏！",
           "§7View your §aRift Collections§7!": "查看你的隙界收藏！",
-          "View your progress and claim rewards you have obtained from defeating SkyBlock bosses!": "查看你的進度並領取你擊敗 Skyblock 的頭目們後獲得的獎勵！",
+          "View your progress and claim rewards you have obtained from defeating SkyBlock bosses!": "查看你的進度並領取你擊敗 SkyBlock 的頭目們後獲得的獎勵！",
           "View all your {collections_res} Collection progress and rewards!": "查看你所有的{collections_res}收藏進度以及獎勵！",
           "§7View all your {boss} Collection progress and rewards!": "查看你所有的{boss}收藏進度以及獎勵！",
           "You have {0} unclaimed reward!": "你有 {0} 個未領取的獎勵！",
@@ -2061,7 +2061,7 @@
         "§7View all of the §aSpecial Recipes §7that you've unlocked!": "§7查看你解鎖的所有§a特殊配方§7！",
         "View your available trades. These trades are always available and accessible through the SkyBlock Menu.": "查看你能進行的交易。這些交易選項能透過該交易介面隨時隨地進行。",
         "Trades Unlocked: {0}": "交易解鎖：{0}",
-        "Search all recipes in SkyBlock. May include recipes which aren't in the recipe book.": "搜尋 Skyblock 中的所有配方。其中可能包含未收錄至配方書中的配方。",
+        "Search all recipes in SkyBlock. May include recipes which aren't in the recipe book.": "搜尋 SkyBlock 中的所有配方。其中可能包含未收錄至配方書中的配方。",
 
         "{0}recipe {1}query{2}": "{0}recipe {1}關鍵字{2}",
         "Craft this recipe by using a crafting table or Supercraft.": "透過一般合成或超級合成來製作這項配方。",
@@ -2081,7 +2081,7 @@
         "Stranded Mode": "孤島模式",
         "Your level: {0}": "你的等級：{0}",
         "You have: {0} XP": "你擁有：{0} 經驗值",
-        "You have completed {0} of the total SkyBlock XP Tasks.": "你完成了全部 Skyblock 經驗任務的 {0}。",
+        "You have completed {0} of the total SkyBlock XP Tasks.": "你完成了全部 SkyBlock 經驗任務的 {0}。",
         "Global Ranking: {0}{1}": "全服排行：{0}{1}",
         "You are in the top {0} of {1} Classic players!": "你在 {1} 名經典模式玩家中排名前 {0}！",
         "You are in the top {0} of {1} Ironman players!": "你在 {1} 名鐵人模式玩家中排名前 {0}！",
@@ -2089,17 +2089,17 @@
         "Your Level": "你的等級",
         "Next Level": "下個等級",
         "Progress to Level Up:": "升等進度：",
-        "Learn more about the different ways to earn SkyBlock XP.": "學習更多關於獲取 Skyblock 經驗的各種方式。",
+        "Learn more about the different ways to earn SkyBlock XP.": "學習更多關於獲取 SkyBlock 經驗的各種方式。",
         "Also see a specific breakdown of where all your XP comes from!": "此外，也可以查看你所有經驗值的具體來源！",
-        "§7Your §6SkyBlock XP Guide §7tracks the progress you have made through SkyBlock.": "你的 <1>Skyblock 經驗指南</1> 追蹤著你在 Skyblock 的所有進度。",
-        "§7Complete tasks within your current game stage to increase your §bSkyBlock Level §7and become a §dMaster §7of SkyBlock!": "完成你當前遊戲階段的任務來提升你的 <1>Skyblock 等級</1>並成為 Skyblock 的<2>大師</2>！",
-        "View all the rewards you can unlock by leveling up your SkyBlock Level.": "查看所有你可以藉由升級 Skyblock 等級解鎖的獎勵。",
+        "§7Your §6SkyBlock XP Guide §7tracks the progress you have made through SkyBlock.": "你的 <1>SkyBlock 經驗指南</1> 追蹤著你在 SkyBlock 的所有進度。",
+        "§7Complete tasks within your current game stage to increase your §bSkyBlock Level §7and become a §dMaster §7of SkyBlock!": "完成你當前遊戲階段的任務來提升你的 <1>SkyBlock 等級</1>並成為 SkyBlock 的<2>大師</2>！",
+        "View all the rewards you can unlock by leveling up your SkyBlock Level.": "查看所有你可以藉由升級 SkyBlock 等級解鎖的獎勵。",
         "Progress to Max: {0}": "全解鎖進度：{0}",
         "Add some spice by having an emblem next to your name in chat and in tab!": "藉由在聊天室及 TAB 中的名字旁邊掛上徽章來彰顯你的個人風格吧！",
         "Emblems are unlocked through various activities such as leveling up or completing achievements!": "徽章可以透過各種方式解鎖，例如升級或是完成特定成就！",
         "Emblems also show important data associated with them in chat!": "徽章也會在聊天室中顯示與其相關的重要數據！",
-        "View other players' SkyBlock Level and their selected emblem in their chat messages.": "透過其他玩家的聊天室訊息查看他們的 Skyblock 等級和所選徽章。",
-        "Wow! You don't have any more SkyBlock Level milestones to reach!": "哇嗚！你已經沒有的 Skyblock 等級里程碑需要完成了！"
+        "View other players' SkyBlock Level and their selected emblem in their chat messages.": "透過其他玩家的聊天室訊息查看他們的 SkyBlock 等級和所選徽章。",
+        "Wow! You don't have any more SkyBlock Level milestones to reach!": "哇嗚！你已經沒有的 SkyBlock 等級里程碑需要完成了！"
       },
 
       "Quest & Chapters": {
@@ -3322,7 +3322,7 @@
         "Balance: {0}": "存款：{0}"
       },
       "Fast Travel": {
-        "Explore more of SkyBlock to find this location!": "繼續探索 Skyblock 來尋找這些地區！",
+        "Explore more of SkyBlock to find this location!": "繼續探索 SkyBlock 來尋找這些地區！",
         "§7Main skill: §bFarming": "主題技能：<1>農耕</1>",
         "§7Main skill: §bMining": "主題技能：<1>挖掘</1>",
         "§7Main skill: §bCombat": "主題技能：<1>戰鬥</1>",
