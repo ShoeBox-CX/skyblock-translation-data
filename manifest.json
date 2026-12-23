@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T11:42:51Z",
-  "notice": "Fill 144 recorded misses, boss-bar names, two split Rift sentences",
+  "generated": "2026-12-23T12:02:29Z",
+  "notice": "Translate the Basic Reforges and Autopet menus; one name for Autopet",
   "files": {
     "vocab.json": {"sha256": "e311f1e62b5bac69440731697d3017a22e34649680b3a5f22a72cd021cab7c1f", "size": 466679},
     "engine.json": {"sha256": "e57d59acbcef6bbfdae41b34e9e8bbbf4fa55b2f774cc16da6ee9783f9344a62", "size": 19666},
-    "tooltips.json": {"sha256": "07d3094af329afd3ff896afa9b39235dc5553d2ba2795620cb6ab55e28654fa4", "size": 318411},
-    "guiname.json": {"sha256": "9e70f50b86fe7f661f07a083a3f7517bd75fc5339be3ede4845e72e52f6ce3ce", "size": 8257},
-    "uiname.json": {"sha256": "7a0781186bd5775b947150532a3c316df69ce2f423f2e4cf4a5bfc34e6f5f08b", "size": 90179},
+    "tooltips.json": {"sha256": "289d67cfec274ffcebf42d644ec530ae94c766799504b3d4481cafd00d348858", "size": 318411},
+    "guiname.json": {"sha256": "83ed6c3ecbab03e262fe1a7cda9f7e054f89c44b80fea9bf504303d239665da9", "size": 8288},
+    "uiname.json": {"sha256": "a6f2e742ca7e916ea2c5f337ceafc1ba60df611f420d1c7acde4bcc785cde12b", "size": 91653},
     "holograms.json": {"sha256": "7b60fdfc818e898e0a50843be6edf90653a78935af03431860c806ac1b32726e", "size": 6895},
     "scoreboard.json": {"sha256": "af156b41ed797c201d2654f667c8a59d6c6fa1ccf0e439699549323c2fbbd6b1", "size": 3721},
     "chat.json": {"sha256": "dabccb4de331618ba21b0bf8e05a1b6c2029b08e6692f5911685a29e83570ace", "size": 38973},
