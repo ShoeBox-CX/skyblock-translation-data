@@ -109,6 +109,19 @@
 
   "literal_symbols": ["—", "–", "…", "‘", "’", "“", "”", "™", "©", "&", "/", "[", "]", "§"],
 
+  "_comment_loadout_names": "玩家自己替裝備配置（Loadouts）取的名稱照原樣顯示，不翻譯；預設名稱（符合 default_name 的整串正規表示式）照常翻譯。list_title／list_hint 認清單格子（標題去掉頁碼後等於 list_title，而且有一行等於 list_hint，結尾 ! 有沒有都算），格子第 0 行是自訂名稱就原樣顯示；editor_button 認編輯畫面（容器裡有一格叫這個名字），標題是自訂名稱就原樣顯示，並記住目前編輯的名稱；back_button 是返回按鈕第 0 行，第二行的名稱等於記住的名稱才套 back_line。current_name／back_line／chat 是句型：鍵和值各要剛好一個 {name}，名稱放回原文的文字和顏色，句子用原文第一段的顏色；不查表、不記漏翻。not_names 是不算名稱的整串正規表示式。整塊不存在或 default_name 空白＝整個停用；某一欄空白＝那一部分停用；正規表示式寫壞會記警告並整個停用；句型的 {name} 不是剛好一個會記警告並跳過那一條。",
+  "loadout_names": {
+    "list_title": "Loadouts",
+    "list_hint": "Right-click to edit",
+    "editor_button": "Rename Loadout",
+    "back_button": "Go Back",
+    "default_name": "Loadout \\d+",
+    "not_names": ["your Ship with .*"],
+    "current_name": {"Current Name: {name}": "目前名稱：{name}"},
+    "back_line": {"To {name}": "返回{name}"},
+    "chat": {"You equipped {name}!": "你裝備了「{name}」！"}
+  },
+
   "_comment_ignore_lines": "漏翻記錄器與 /missing-pull 要略過的整行正規表示式（樣本去掉 § 色碼與頭尾空白後整行比對，不是部分比對）。用來擋沒有翻譯價值的伺服器代碼或日期行；不影響翻譯顯示。寫壞的正規表示式會記警告並跳過該條。",
   "ignore_lines": [
     "\\d{2}/\\d{2}/\\d{2} +(?:m|mini|mega)\\d+[A-Za-z]*",
