@@ -13,11 +13,12 @@
     "{timer}{#} Left": "剩餘{timer}{#}",
     "{0}/{1}{stats}": "{0}/{1}{stats}",
     "{0}{stats}": "{0}{stats}",
-    "{0} SkyBlock XP (Pet Score) ({1}/{2})": "{0} SkyBlock 經驗<1>（寵物分數）</1>（{1}/{2}）",
+    "{0} SkyBlock XP (Pet Score) ({1}/{2})": "{0} SkyBlock 經驗<1>（寵物積分）</1>（{1}/{2}）",
     "{0} SkyBlock XP ({island} Chapters) ({1}/{2})": "{0} SkyBlock 經驗<1>（</1>{island}<2>章節）</2>（{1}/{2}）",
     "{0}/{1} Secrets": "{0}/{1} 祕密",
     "{0} SkyBlock XP (Boss Collections) ({1}/{2})": "{0} SkyBlock 經驗<1>（頭目收藏）</1>（{1}/{2}）",
     "{0} {resource}": "{0} {resource}",
-    "{#} Communal Stew": "{#} 共享燉湯"
+    "{#} Communal Stew": "{#} 共享燉湯",
+    "GIANT MUSHROOM RACE {0}:{1}": "巨型蘑菇競速 {0}<1>:</1>{1}"
   }
 }

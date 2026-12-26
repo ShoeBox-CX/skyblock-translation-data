@@ -30,6 +30,8 @@
 
   "_comment_dye_names_literal": "開著時，任何詞彙群組的名稱後面如果緊接一個空格再接 Dye、Dyed 或 Dyes（大寫 D、完整的字），就是染料名，不認成任何群組，在 key 裡照原文寫（✿ Mythological Dyed 是 {#} Mythological Dyed，不是 {mob_type} Dyed）。只管算 key：template-first 照舊可以用表裡既有的範本（{#} {profile} Dyed）。關掉就回到改之前的 key（逐位元組相同）。",
   "dye_names_literal": true,
+  "_comment_place_icons": "Hypixel 會在地名前面加一個地標圖示（私用區 U+E067）和一個空格，表裡沒寫圖示的句子就對不上。列在這裡的圖示：全部都查不到時，template-first 的詞彙空格（{island}、{area}、{npc}…）可以把「圖示＋一個空格＋名稱」整段填進去，圖示照樣畫在名稱前面。key 不變，寫了 {#} 的條目照舊優先。名稱在表裡寫成一般文字的句子不適用。清空就停用。docs/specs/2026-12-26-place-icon.md。",
+  "place_icons": ["\uE067"],
 
   "_comment_proper_noun_literals": "「NPC」「Boss」開關關掉時，譯文裡寫死的 NPC／Boss 名字（vocab.json 的 NPC 群組，NPC.Boss 底下的跟 Boss 開關）在顯示時換回英文：英文原文的字面文字（佔位符以外）有那個英文名字（整個字、分大小寫），譯文的字面文字也有它的中文，才把那段中文換成英文（迪萬鑽頭 → Divan 鑽頭）。物品類佔位符（{item}、{resource}、{collections_res}、{powder}、{whisper}、{reforge.stone}）填進去的名字也一樣換。只改畫面，不動 key。exclude：不換的英文名字（一般單字）。pet_names：{pet} 填進去時也要換的寵物名，其他寵物名不換。付費內容（vocab.json 的 PaidContent，「付費內容」開關）不分大小寫比對，paid_case_sensitive 列的例外照大小寫比（小寫的 gem 多半是寶石原石，2026-12-21）。docs/specs/2026-12-17-names-in-values.md。",
   "proper_noun_literals": {
@@ -42,8 +44,32 @@
   "rabbit": {
     "names": "rabbits",
     "count_names": "rabbits.Faction",
-    "followed_by": [" DUPLICATE", " Faction"],
-    "preceded_by": ["already found ", "Finding a duplicate "]
+    "followed_by": [" DUPLICATE", " NEW RABBIT", " Faction"],
+    "preceded_by": ["already found ", "Finding a duplicate ", "HOPPITY'S HUNT You found "]
+  },
+
+  "_comment_plot_names": "花園地塊（Plot）可以自己取名，名稱照原樣、句子照常翻譯（docs/specs/2026-12-26-garden-plot-names.md）。看位置不看名稱：只有下面句型裡的那個位置算地塊名稱，別處的同名文字照常翻譯。每條是正規表示式，用 find() 比對整段文字，第 1 個群組是名稱（list 則是清單）；照順序試，先 single 再 list，第一條中的就停，一段文字最多一個。順序有意義：噴灑那條要在「結尾是驚嘆號」之前。名稱算一個數字佔位符（{0}…），在其他偵測之前認走；清單整串算一個。translated 是預設名稱的中文；typed_name_titles 是輸入新名稱的畫面標題，那裡只有名稱一行的物品照原樣、不翻也不記錄。每條句型要含 Plot、plot name、Current Name:、Preset:、pest in、pests in 其中一個字樣（程式先用它們擋掉無關的行）。寫壞的正規表示式記警告、只跳過那一條。拿掉這一段就回到改之前的 key。",
+  "plot_names": {
+    "single": [
+      "You sprayed Plot - (.{1,40}) with (?:[\\d,]+ )?[^!]+!$",
+      "on Plot - (.{1,40}) ran out!$",
+      "^\\W*Plot - (.{1,40}) is now clean!$",
+      "^\\W*Plot - (.{1,40}) was sprayed with .+$",
+      "(?:appeared in|spawned in|Unlocked Garden|teleport to|Teleported you to) Plot - (.{1,40})!$",
+      "^\\W*Plot - (.{1,40}?) [\\uE000-\\uF8FFൠ](?: x[\\d,]+)?\\s*$",
+      "^\\W*Plot - (.{1,40}?)\\s*$",
+      "^Plot Modification: (.{1,40}?)\\s*$",
+      "^Changed plot name to (.{1,40})!$",
+      "^\\s*Current Name: (?!Loadout \\d+\\s*$)(.{1,40}?)\\s*$",
+      "^\\s*Preset: (?!(?:Wheat|Carrot|Potato|Melon|Pumpkin|Sugar Cane|Cocoa|Cocoa Beans|Cactus|Mushroom|Nether Wart|Sunflower|Moonflower|Wild Rose)\\s*$)(.{1,40}?)\\s*$",
+      "^\\s*(?:\\d+|\\?|1\\+\\?) [Pp]ests? in (.{1,40}?)\\s*$"
+    ],
+    "list": [
+      "^\\s*Plots: (.+?)\\s*$",
+      "spawned in Plots (.+)!$"
+    ],
+    "translated": {"The Barn": "穀倉"},
+    "typed_name_titles": ["Enter Plot Name!"]
   },
 
   "_comment_plural_terms": "開著時，groups 裡群組的詞彙，原文寫成規則複數也認成同一組佔位符，用單數的中文（God Potions → {item}，顯示「神仙藥水」）。規則只改最後一個字：一律 +s；結尾是 s、x、z、ch、sh 的再加 +es；子音 + y 結尾的去 y 加 ies。最後一個字全大寫的，字尾也用大寫（GEMSTONES）。複數形式本身已經是字彙庫（任何群組）的另一個詞時不算。不規則複數（Leaf → Leaves）不做，照舊手動加進字彙庫；所有格（Zombie's）不算。優先度、group_specificity、veto 重試、template-first 都跟它的單數一樣（複數就是同群組多一個詞）；protect 的詞組也照同樣規則保護它的複數（Chocolate Rabbit → Chocolate Rabbits），不限群組。groups：item 底下的 powder、whisper、reforge.stone 是 item 的子群組，跟著列，否則複數的群組會比單數寬。npc、boss、area、island、player、rabbit 等專有名詞不套用。exclude：不是那個詞的複數的形式 → 理由。名稱開關關掉時顯示原文的複數。關掉（enabled: false）就回到改之前的 key（逐位元組相同）。docs/specs/2026-12-21-plural-terms.md。",
@@ -128,12 +154,19 @@
     "Server: (?:m|mini|mega)\\d+[A-Za-z]*",
     "[\\d,]+\\. .+ - \\d+:\\d{2}(?:\\.\\d+)?",
     "Sending to server (?:m|mini|mega)\\d+[A-Za-z]*\\.\\.\\.",
-    "Profile ID: [0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
+    "Profile ID: [0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}",
+    "/[a-z]+(?: [a-z0-9_]+)?"
+  ],
+
+  "_comment_mod_item_lines": "其他模組自己做出來的物品會有的那一行（整行正規表示式，比對方式同 ignore_lines）。說明框裡有這一行的物品照樣翻譯，但整個不記進漏翻，因為不是伺服器送來的。寫壞的正規表示式會記警告並跳過該條。",
+  "mod_item_lines": [
+    "\\(From SkyHanni\\)"
   ],
 
   "_comment_centred_chat_lines": "翻譯後一定要重新置中的聊天句子（整行正規表示式，比對原文那一行去掉開頭空格、§ 色碼與頭尾空白後的純文字）。給英文太長、Hypixel 只補了幾個空格的置中句子用：清單上的句子跳過開頭空格數和中心位置的檢查。只影響聊天室置中。寫壞的正規表示式會記警告並跳過該條。",
   "centred_chat_lines": [
     "You have [\\d,]+ pending Bestiary Milestones to be claimed!",
+    "Event rewards are deleted after [\\d,]+ SkyBlock years!",
     "Click HERE to re-queue into .+!", "(Master Mode )?The Catacombs - Floor [IVX]+( Stats)?"
   ],
 
@@ -143,5 +176,10 @@
     "h": "小時",
     "m": "分鐘",
     "s": "秒"
+  },
+
+  "_comment_time_units_by_menu": "同一個字母在某個選單裡不是時間時用：第一層是 guiname 的 key（畫面標題對到的那一個，跟 uiname_by_menu 一樣），第二層是字母 → 中文，比 time_units 先查。只作用在選單按鈕，不影響自己物品欄裡的物品。鐵軌系統的「(203m)」是距離，不是分鐘。",
+  "time_units_by_menu": {
+    "Dwarven Mines Rail System": { "m": "公尺" }
   }
 }

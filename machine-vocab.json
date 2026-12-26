@@ -17,7 +17,7 @@
     "Are you serious": "你是認真的嗎",
     "Are you the murderer": "你是兇手嗎",
     "Armor": "盔甲",
-    "BARBARIANS": "野蠻人",
+    "BARBARIANS": "蠻族",
     "Barry said you could help": "巴瑞說你能幫忙",
     "Because I felt like it": "因為我想這麼做",
     "Because it increases the odds": "因為這樣會提高機率",
@@ -80,7 +80,7 @@
     "Hold up, how do you know that": "等等，你怎麼知道的",
     "Hold up, was that really me, or another version of me": "等一下，那真的是我，還是另一個版本的我",
     "How am I supposed to help": "我要怎麼幫忙",
-    "How are perks chosen": "天賦是怎麼選出來的",
+    "How are perks chosen": "政見是怎麼選出來的",
     "How can I get Safari Tickets": "我要怎麼拿到獵遊門票",
     "How can I get more Carnival Tickets": "我要怎麼拿到更多嘉年華票券",
     "How can I help": "我能幫什麼忙",
@@ -380,7 +380,7 @@
     "Full Set": {
       "Absolute Tank": "絕對坦克",
       "Absolute Unit": "巨無霸",
-      "Armor of the Pack": "群狼護甲",
+      "Armor of the Pack": "群狼盔甲",
       "Bat Powers Activate!": "蝙蝠之力，啟動！",
       "Beast Swipe": "野獸橫掃",
       "Beasts' Biggest Fear!": "野獸的最大恐懼！",
@@ -436,7 +436,14 @@
       "Wise Blood": "睿智之血",
       "Witherborn": "凋零之子",
       "Young Blood": "迅捷之血",
-      "Zombie Knight": "殭屍騎士"
+      "Zombie Knight": "殭屍騎士",
+      "Living Metal Suit": "活體金屬套裝",
+      "Farmer Aura": "農夫光環",
+      "Pumpkin Buff": "南瓜增益",
+      "Battalion": "軍團",
+      "Heat Resistance": "耐熱",
+      "Haste": "挖掘加速",
+      "Bonus Farming Fortune": "額外農耕幸運"
     },
     "Piece": {
       "Anti-Toxin": "抗毒",
@@ -492,6 +499,8 @@
   },
   "abilities": {
     "title": {
+      "Bullet Time": "子彈時間",
+      "Combo Mania": "連擊狂熱",
       "A bit of Impalement": "一點點穿刺",
       "Acupuncture": "針灸",
       "Alchemist's Bliss": "鍊金樂",
@@ -693,7 +702,23 @@
       "Webcutter": "斬網",
       "Weird Transmission": "怪異傳送",
       "Whassup?": "在幹嘛？",
-      "Wraith Drain": "怨靈汲取"
+      "Wraith Drain": "怨靈汲取",
+      "Wizards All The Way Around": "四面八方都是巫師",
+      "Capture": "捕捉",
+      "Certain Capture": "必定捕捉",
+      "Bounce Bonanza": "彈跳狂歡",
+      "Bounce Bonanza EX": "彈跳狂歡 EX",
+      "Inhale": "吸氣",
+      "Phwomp": "咻砰",
+      "Enrage": "狂怒",
+      "Future Footsteps": "未來足跡",
+      "Potato King": "馬鈴薯之王",
+      "Split or Steal": "平分或獨吞",
+      "Stats": "數據",
+      "Witherlord": "凋零領主",
+      "Healing Boost": "治療加成",
+      "Absorption Potion": "傷害吸收藥水",
+      "Stun Potion": "暈眩藥水"
     }
   }
 }

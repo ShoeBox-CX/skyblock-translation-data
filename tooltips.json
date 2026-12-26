@@ -101,16 +101,16 @@
     "Tools": {
       "Fuel: {0}/{1}": "燃料：{0}/{1}",
       "§7Fuel Tank: §cNot Installed": "燃料箱：<1>未安裝</1>",
-      "Increases fuel capacity with part installed.": "安裝此部件以提升燃料上限。",
+      "Increases fuel capacity with part installed.": "安裝此零件以提升燃料上限。",
       "{0} Max Fuel Capacity": "{0} 燃料最大上限",
       "{0} Pickaxe Ability Cooldown": "{0} 挖掘技能冷卻時間",
       "§7Drill Engine: §cNot Installed": "鑽頭引擎：<1>未安裝</1>",
-      "Increases {stats} with part installed.": "安裝此部件以提升 {stats}。",
+      "Increases {stats} with part installed.": "安裝此零件以提升 {stats}。",
       "§7Upgrade Module: §cNot Installed": "升級模組：<1>未安裝</1>",
-      "Applies a passive upgrade with part installed.": "安裝此部件以應用一項被動能力。",
-      "{item} Part": "{item}部件",
+      "Applies a passive upgrade with part installed.": "安裝此零件以應用一項被動能力。",
+      "{item} Part": "{item}零件",
 
-      "Talk to {npc} in the {island} to apply parts to this rod.": "和{island}的{npc}交談以將各部件套用至此釣竿上。",
+      "Talk to {npc} in the {island} to apply parts to this rod.": "和{island}的{npc}交談以將各零件套用至此釣竿上。",
       "ථ {item}": "ථ {item}",
       "§9ථ Hook §8§lNONE": "ථ 魚鉤 <1>無</1>",
       "§7Talk to {npc} in the {island} to apply this §9Hook §7to a {item}.": "和{island}的{npc}交談以將此<1>魚鉤</1>套用至{item}上。",
@@ -151,7 +151,7 @@
       "§7Maximum Contacts: {0} §c({1}) §5({2})": "§7聯絡人上限：{0} §c({1}) §5({2})",
       "Maximum Discs: {0}": "唱片上限：{0}",
       "Features:": "功能：",
-      "Contacts Directory": "聯絡人指南",
+      "Contacts Directory": "聯絡人目錄",
       "Do Not Disturb Mode": "勿擾模式",
       "Ringtones": "鈴聲設定",
       "Tic Tac Toe": "井字遊戲",
@@ -223,7 +223,7 @@
       "Applicable on: {item}": "可附加於：{item}",
       "Applicable on: {item}, {item2}": "可附加於：{item}、{item2}",
       "Applicable on: §9Melee Weapon": "可附加於：<1>近戰武器</1>",
-      "Applicable on: §9Armor": "可附加於：<1>防具</1>",
+      "Applicable on: §9Armor": "可附加於：<1>盔甲</1>",
       "Applicable on: §9Equipment": "可附加於：§9副裝",
       "Applicable on: §9Helmet": "可附加於：§9頭盔",
       "Applicable on: §9Chestplate": "可附加於：§9胸甲",
@@ -236,13 +236,13 @@
       "Applicable on: §9Bracelet": "可附加於：§9手鐲",
       "Applicable on: §9Longsword§7, §9Sword": "可附加於：§9長劍§7、§9劍",
       "Applicable on: §9Axe": "可附加於：§9斧",
-      "Applicable on: §9Farming Tool": "可附加於：§9農具",
+      "Applicable on: §9Farming Tool": "可附加於：§9農耕工具",
       "Applicable on: §9Mining Tools": "可附加於：§9挖掘工具",
       "Applicable on: §9Held Item§7, {item}": "可附加於：§9手持類道具§7，{item}",
 
-      "Applies the §b४ Fighting §7booster when combined with Foraging Armor, Equipment, or Axes.": "綁定在伐木類防具、副裝或斧頭時，將 <1>४ 戰鬥</1> 加成器附加上去。",
+      "Applies the §b४ Fighting §7booster when combined with Foraging Armor, Equipment, or Axes.": "綁定在伐木類盔甲、副裝或斧頭時，將 <1>४ 戰鬥</1> 加成器附加上去。",
       "Increases damage against §2Foraging Island §7mobs.": "增加對<1>伐木型島嶼</1>怪物造成的傷害。",
-      "Applies the {stats} booster when combined with Foraging Armor, Equipment, or Axes.": "綁定在伐木類防具、副裝或斧頭時，將 {stats} 加成器附加上去。",
+      "Applies the {stats} booster when combined with Foraging Armor, Equipment, or Axes.": "綁定在伐木類盔甲、副裝或斧頭時，將 {stats} 加成器附加上去。",
       "Grants {stats}.": "獲得 {stats}。",
       "Apply to an item with a {item} to upgrade it to an §aUncommon {item2}§7, which increases the amount of {stats} it gives.": "附加至以具有{item}的物品以將其升級為<1>罕見</1>{item2}，使加成器給予的 {stats} 提升。",
       "Apply to an item with a {item} to upgrade it to an §aUncommon {item2}§7, which increases damage against §2Foraging Island §7mobs.": "附加至以具有{item}的物品以將其升級為<1>罕見</1>{item2}，這能增加對<2>伐木型島嶼</2>怪物造成的傷害。",
@@ -257,7 +257,7 @@
       "§7Applies the §9Ambered §7reforge when combined with a mining tool.": "與挖掘工具結合時，賦予<1>琥珀的</1>重鑄。",
       "§7Applies the §9Ancient §7reforge when combined with armor.": "§7與盔甲結合時，賦予§9遠古的§7重鑄。",
       "§7Applies the §9Auspicious §7reforge when combined with a mining tool.": "與挖掘工具結合時，賦予<1>吉兆的</1>重鑄。",
-      "§7Applies the §9Beady §7reforge when combined with a vacuum.": "§7與吸塵器結合時，賦予§9珠光的§7重鑄。",
+      "§7Applies the §9Beady §7reforge when combined with a vacuum.": "§7與吸蟲器結合時，賦予§9珠光的§7重鑄。",
       "§7Applies the §9Blessed §7reforge when combined with a farming tool.": "§7與農耕工具結合時，賦予§9祝福的§7重鑄。",
       "§7Applies the §9Blood-Soaked §7reforge when combined with a cloak.": "§7與斗篷結合時，賦予§9浴血的§7重鑄。",
       "§7Applies the §9Bloodshot §7reforge when combined with a belt.": "與腰帶結合時，賦予<1>血絲的</1>重鑄。",
@@ -265,7 +265,7 @@
       "§7Applies the §9Bountiful §7reforge when combined with a farming tool.": "§7與農耕工具結合時，賦予§9豐足的§7重鑄。",
       "§7Applies the §9Bulky §7reforge when combined with a melee weapon.": "與近戰武器結合時，賦予<1>壯碩的</1>重鑄。",
       "§7Applies the §9Bustling §7reforge when combined with armor.": "§7與盔甲結合時，賦予§9繁忙的§7重鑄。",
-      "§7Applies the §9Buzzing §7reforge when combined with a vacuum.": "§7與吸塵器結合時，賦予§9嗡鳴的§7重鑄。",
+      "§7Applies the §9Buzzing §7reforge when combined with a vacuum.": "§7與吸蟲器結合時，賦予§9嗡鳴的§7重鑄。",
       "§7Applies the §9Calcified §7reforge when combined with armor.": "與盔甲結合時，賦予<1>鈣化的</1>重鑄。",
       "§7Applies the §9Candied §7reforge when combined with armor.": "§7與盔甲結合時，賦予§9糖漬的§7重鑄。",
       "§7Applies the §9Chomp §7reforge when combined with a fishing rod.": "§7與魚竿結合時，賦予§9咬合的§7重鑄。",
@@ -444,7 +444,7 @@
     },
     "Minions": {
       "Time Between Actions: {timer}": "動作間隔：{timer}",
-      "Time Between Actions: {timer} {0} {timer2}": "動作間隔：{timer} {0} {timer2}",
+      "Time Between Actions: {timer} {#} {timer2}": "動作間隔：{timer} {#} {timer2}",
       "Max Storage: {0}": "儲存上限：{0}",
       "Resources Generated: {0}": "資源總產出：{0}",
       "Grants a {0} §aSpeed Boost": "獲得 {0} §a速度加成",
@@ -531,7 +531,7 @@
       "Shoots balloons that create a large explosion on impact, dealing up to {0} damage.": "發射碰到物體時會產生範圍爆炸的氣球，並最高造成 {0} 傷害。",
       "Grants {0}{stats} for {timer}.": "獲得 {0}{stats} 持續 {timer}。",
       "Gain {0}{stats} for {timer} and cast vortex of flames towards enemies, dealing up to {1} over {2} seconds.": "獲得 {0}{stats} 持續 {timer} 並向敵人施放一道螺旋火焰，最多造成 {1} 傷害持續 {2} 秒。",
-      "§7While in the {island}, consume all of your remaining {0}§b Mana §7and gain the following buffs for every {1}{2}§b Mana §7consumed:": "當你在{island}時，消耗你剩餘的所有 {0} <1>魔力</1>，然後每消耗 {1}{2} <2>魔力</2> 獲得下述加成：",
+      "§7While in the {island}, consume all of your remaining {#}§b Mana §7and gain the following buffs for every {0}{#2}§b Mana §7consumed:": "當你在{island}時，消耗你剩餘的所有 {#} <1>魔力</1>，然後每消耗 {0}{#2} <2>魔力</2> 獲得下述加成：",
       "§8- §7Damage Reduction: {0} §8(Max {1}§8, last {timer}§8)": "<1>-</1> 傷害減免：{0}<2>（上限</2> {1}<3>，持續</3> {timer}<4>）</4>",
       "§8- §7Next Hit Damage: {0} §8(Max {1}§8)": "<1>-</1> 下一次傷害：{0}<2>（上限</2> {1}<3>）</3>",
       "When hitting an entity, monsters in a {0} block range will be hit for a portion of that damage too.": "當擊中一個實體時，周圍 {0} 格的怪物也會受到部分傷害。",
@@ -562,7 +562,7 @@
       "Current Bonus: {0}{#}": "當前加成：{0}{#}",
       "Logs Cut: {0}": "原木砍伐數：{0}",
 
-      "{0} Part of a Toolkit!": "{0} 工具箱的一部分！",
+      "{#} Part of a Toolkit!": "{#} 工具箱的一部分！",
       "§7Place the Black Hole for {timer}, and it'll start pulling §clow HP §7monsters towards it.": "放置一個持續 {timer} 的黑洞，然後它會開始將<1>低血量</1>的怪物持續拉向自己。",
       "Harness the power of Gravity!": "駕馭重力的力量！",
       "Harness the power of Gravity... and Mushrooms!": "駕馭重力...還有蘑菇的力量！",
@@ -586,6 +586,7 @@
 
   "triggers": {
     "SNEAK RIGHT CLICK": "【潛行右鍵施放】",
+    "LEFT/RIGHT CLICK": "【左／右鍵施放】",
     "RIGHT CLICK": "【右鍵施放】",
     "HOLD RIGHT CLICK": "【按住右鍵施放】",
     "SNEAK LEFT CLICK": "【潛行左鍵施放】",
@@ -658,7 +659,7 @@
     "§7Each unique §cLava Sea Creature §7killed with this rod in your inventory reduces their {stats} §7when fished by {0}§7. §8Capped at {1}§8 health.": "§7當此釣竿在物品欄時，擊殺每一種§c熔岩海怪§7會使牠們後續被釣上的 {stats} 減少 {0}§7。§8上限為 {1}§8 生命值。",
     "§7Earn {0} §7more Exp when mining.": "挖掘時額外獲得 {0} 經驗。",
     "§7Earn {0}§2 Sowdust §7from farming.": "從農耕中獲得 {0} <1>莊稼之塵</1>。",
-    "§7Earn {0} {powder} §7and {1}{stats} §7when mining near a Fallen Star.": "在隕星附近挖掘時，獲得 {0} {powder} 與 {1}{stats}。",
+    "§7Earn {0} {powder} §7and {1}{stats} §7when mining near a Fallen Star.": "在殞落之星附近挖掘時，獲得 {0} {powder} 與 {1}{stats}。",
     "§7Earn {0} {#} {powder} §7from §bMining Events §7in the {island}§7.": "在{island}的<1>採礦活動</1>中，獲得 {0} {#} {powder}。",
     "§7Increases ability damage by {0}§7.": "§7技能傷害提升 {0}§7。",
     "§7Increases the chance to find candy during the {event} §7by {0}§7.": "§7在{event}§7期間找到糖果的機率提升 {0}§7。",
@@ -678,6 +679,7 @@
       "Common": {
         "{item}": "{item}",
         "{item} {0}": "{item} {0}",
+        "{item} {#}": "{item} {#}",
         "{resource} x{0}": "{resource} x{0}",
         "{mob_type}": "{mob_type}",
         "{area}": "{area}",
@@ -711,6 +713,7 @@
         "Consumes on Cast": "使用後會被消耗",
 
         "{0} None": "{0} 無",
+        "{#} None": "{#} 無",
         "And {0} more options": "以及另外 {0} 個選項",
 
         "{#} §cRequires §aCombat Skill {0}§c.": "{#} 需達到 <1>戰鬥等級</1> {0}。",
@@ -756,7 +759,7 @@
         "Farming Tool": "農耕工具",
         "Hunting Tool": "狩獵工具",
         "Lava Rod": "熔岩釣竿",
-        "Drill Part": "鑽頭部件",
+        "Drill Part": "鑽頭零件",
         "Fishing Bait": "魚餌",
         "Garden Chip": "花園晶片",
         "Ship Part": "船隻零件",
@@ -796,7 +799,7 @@
         "Through your adventure, you will unlock recipes for all kinds of special items! You can view how to craft these items here.": "在冒險的旅途中，你將解鎖各種稀奇古怪的道具！你可以在此查看它們的合成方法。",
         "Recipes Unlocked: {0}": "配方解鎖進度：{0}",
 
-        "Your SkyBlock Level: {0}{1}{2}": "你的 SkyBlock 等級：{0}{1}{2}",
+        "Your SkyBlock Level: [{0}]": "你的 SkyBlock 等級：<1>[</1>{0}<2>]</2>",
         "Determine how far you've progressed in SkyBlock and earn rewards from completing unique tasks.": "量化你在 SkyBlock 中的遊玩進度，並透過完成各項任務獲得獎勵。",
         "Progress to Level {0}:": "等級 {0} 進度：",
 
@@ -830,7 +833,7 @@
         "Find your first pet to unlock!": "找到你的第一個寵物以解鎖！",
         "Level up your pets faster by gaining XP in their favorite skill!": "根據寵物喜歡的技能獲得經驗值來更快的提升寵物等級！",
         "Selected pet: {pet}": "當前寵物：{pet}",
-        "Selected pet: {pet} {0}": "當前寵物：{pet} {0}",
+        "Selected pet: {pet} {#}": "當前寵物：{pet} {#}",
         "MAX LEVEL": "等級已達上限",
         "Progress to Level {0}: {1}": "等級 {0} 進度：{1}",
 
@@ -857,7 +860,7 @@
         "Each profile has its own island, inventory, quest log...": "每個檔案都有各自的個人島嶼、庫存、任務紀錄...",
         "Profiles: {0}{1}{2}": "檔案：{0}{1}{2}",
         "Playing on: {profile}": "正在遊玩：{profile}",
-        "Play with friends using {0}coopadd {1}name{2}!": "透過 {0}coopadd {1}遊戲名稱{2} 與好友一起共島遊玩！",
+        "Play with friends using {command} {#}name{#2}!": "透過 {command} {#}遊戲名稱{#2} 與好友一起共島遊玩！",
 
         "View and edit your SkyBlock settings.": "查看並編輯你的 SkyBlock 設定。",
 
@@ -1063,11 +1066,11 @@
           "Deal {0} more damage to mobs.": "對怪物額外造成 {0} 傷害。",
           "Deal {0}{1}{2} more damage to mobs.": "對怪物額外造成 {0}{1}{2} 傷害。",
           "Grants {0} {stats}, which increases your chance for multiple crops.": "獲得 {0} {stats}，這能提升你獲得額外作物的機率。",
-          "Grants {0}{1}{2} {stats}, which increases your chance for multiple crops.": "獲得 {0}{1}{2} {stats}，這能提升你獲得額外作物的機率。",
-          "Grants {0}{1}{2} {stats}.": "獲得 {0}{1}{2} {stats}。",
-          "Grants {0}{1}{2} {stats}, which increases your chance for multiple ore drops.": "獲得 {0}{1}{2} {stats}，這能提升你獲得額外礦物的機率。",
+          "Grants {0}{#}{1} {stats}, which increases your chance for multiple crops.": "獲得 {0}{#}{1} {stats}，這能提升你獲得額外作物的機率。",
+          "Grants {0}{#}{1} {stats}.": "獲得 {0}{#}{1} {stats}。",
+          "Grants {0}{#}{1} {stats}, which increases your chance for multiple ore drops.": "獲得 {0}{#}{1} {stats}，這能提升你獲得額外礦物的機率。",
           "Grants {0} {stats}, which increases your chance for multiple logs.": "獲得 {0} {stats}，這能提升你獲得額外原木的機率。",
-          "Grants {0}{1}{2} {stats}, which increases your chance for multiple logs.": "獲得 {0}{1}{2} {stats}，這能提升你獲得額外原木的機率。",
+          "Grants {0}{#}{1} {stats}, which increases your chance for multiple logs.": "獲得 {0}{#}{1} {stats}，這能提升你獲得額外原木的機率。",
           "Gain {0} more experience orbs from any source.": "從任何渠道獲得的經驗球額外增加 {0}。",
           "Gain {0}{1}{2} more experience orbs from any source.": "從任何渠道獲得的經驗球額外增加 {0}{1}{2}。",
           "Potions that you brew have a {0} longer duration.": "你釀造的藥水其時效額外延長 {0}。",
@@ -1075,7 +1078,7 @@
           "Gain {0} extra pet exp.": "額外獲得 {0} 寵物經驗值。",
           "Gain {0}{1}{2} extra pet exp.": "額外獲得 {0}{1}{2} 寵物經驗值。",
           "§7Your Dungeon Items' stats are increased by {0} while in §cThe Catacombs§7.": "§7當你在§c地下陵墓§7時，你的地下城物品數值提升 {0}。",
-          "§7Increases the base stats of your dungeon items and healing in dungeons by {0}{1}{2} while in §cThe Catacombs§7.": "§7在§c地下陵墓§7時，將你的地下城物品數值及回血量提升 {0}{1}{2}。",
+          "§7Increases the base stats of your dungeon items and healing in dungeons by {0}{#}{1} while in §cThe Catacombs§7.": "§7在§c地下陵墓§7時，將你的地下城物品數值及回血量提升 {0}{#}{1}。",
           "Complete this dungeon to demonstrate your mastery, earning experience and unlocking new rewards!": "通關這地下城以證明你的精通程度、獲得經驗值與解鎖新獎勵！",
           "Progress to Mastery {0}: {1}": "精通 {0} 進度：{1}",
           "Current Mastery Reward:": "當前精通獎勵：",
@@ -1132,7 +1135,7 @@
             "Hunting Exp: {0}": "狩獵經驗值：{0}",
             "{0} {mob} Hunting XP": "{0} {mob} 狩獵經驗",
             "XP Orbs: {0}": "經驗球：{0}",
-            "Your {0}Lv{1}{2} {mob} Stats:": "你的 {0}等級{1}{2} {mob} 戰績：",
+            "Your [Lv{0}] {mob} Stats:": "你的 <1>[</1>等級{0}<2>]</2> {mob} 戰績：",
             "Deaths: {0}": "死亡數：{0}",
 
             "Common Loot": "普通掉落物",
@@ -1155,20 +1158,20 @@
             "{0} {resource} §8x{1}{2}": "{0} {resource} §8x{1}{2}",
             "{item}§f ({enchantment} {roman}) §8({0})": "{item} ({enchantment} {roman}) <1>(</1>{0}<2>)</2>",
             "[§7Lvl {0}] {pet}": "[等級 {0}] {pet}",
-            "{0}§7Lvl {1}{2} {pet} §8({3})": "{0}§7等級 {1}{2} {pet} §8({3})",
+            "[§7Lvl {0}] {pet} §8({1})": "[§7等級 {0}] {pet} §8({1})",
             "{0}§7Lvl {1}{2} {pet} §8x{3} §8({4})": "{0}§7等級 {1}{2} {pet} §8x{3} §8({4})"
           },
 
           "Slayer": {
             "Slayer Quests involve killing a large number of a certain mob before defeating a powerful boss. Each type of boss has its own powerful abilities and rare drops.": "獵殺任務<1>要求玩家在擊敗強大的</1><2>頭目</2><3>之前，擊殺大量的特定怪物。每種</3><4>頭目</4><5>都有自己的招牌技能和稀有掉落物。</5>",
-            "Take on a Slayer Quest by speaking to Maddox the Slayer in the Hub!": "和<3>大廳</3>中的<1>獵殺者 Maddox</1> 對話接取<2>獵殺任務</2>！"
+            "Take on a Slayer Quest by speaking to Maddox the Slayer in the Hub!": "和<3>大廳</3>中的<1>【獵殺者】邁達克斯</1>對話接取<2>獵殺任務</2>！"
           }
         },
 
         "Farming": {
           "The Garden": {
             "Garden Level": {
-              "Earn Garden experience by accepting Visitors' offers and unlocking new milestones!": "透過完成訪客的訂單以及解鎖新的里程碑獲取花園經驗值！",
+              "Earn Garden experience by accepting Visitors' offers and unlocking new milestones!": "透過接受訪客的報價以及解鎖新的里程碑獲取花園經驗值！",
               "Max level reached!": "已達等級上限！",
               "You currently have {0}§2 Crop Growth§7!": "你目前擁有 {0}§2 作物生長速度§7！"
             },
@@ -1187,7 +1190,7 @@
           },
 
           "Rod Part Guide": {
-            "§7View all of the §9Rod Parts §7that can be applied to §aFishing Rods§7!": "查看所有能被安裝在<2>釣竿</2>上的<1>釣竿部件</1>！"
+            "§7View all of the §9Rod Parts §7that can be applied to §aFishing Rods§7!": "查看所有能被安裝在<2>釣竿</2>上的<1>釣竿零件</1>！"
           },
 
           "Bait Guide": {
@@ -1256,41 +1259,41 @@
             "§8Find and place the full set of {0} §8Crystals in the §5Crystal Nucleus §8to unlock §6rare loot chests§8!": "§8將 {0} §8座水晶全數尋回並放置在§5萬晶殿堂§8之中以解鎖§6稀有寶藏§8！",
             "§dYour §5Crystal Nucleus": "你的<1>萬晶殿堂</1>",
 
-            "§aJade {0}§c Not Found": "翡翠水晶 {0} <1>尚未尋回</1>",
+            "§aJade {#}§c Not Found": "翡翠水晶 {#} <1>尚未尋回</1>",
             "§aJade {0}§e Not Placed": "§a翡翠水晶 {0}§e 尚未放置",
             "§aJade {0}§a Placed": "§a翡翠水晶 {0}§a 已放置",
-            "§6Amber {0}§c Not Found": "琥珀水晶 {0} <1>尚未尋回</1>",
+            "§6Amber {#}§c Not Found": "琥珀水晶 {#} <1>尚未尋回</1>",
             "§6Amber {0}§e Not Placed": "§6琥珀水晶 {0}§e 尚未放置",
             "§6Amber {0}§a Placed": "§6琥珀水晶 {0}§a 已放置",
-            "§5Amethyst {0}§c Not Found": "紫晶水晶 {0} <1>尚未尋回</1>",
+            "§5Amethyst {#}§c Not Found": "紫晶水晶 {#} <1>尚未尋回</1>",
             "§5Amethyst {0}§e Not Placed": "§5紫晶水晶 {0}§e 尚未放置",
             "§5Amethyst {0}§a Placed": "§5紫晶水晶 {0}§a 已放置",
-            "§bSapphire {0}§c Not Found": "§b天藍水晶 {0}§c 尚未尋回",
+            "§bSapphire {#}§c Not Found": "§b天藍水晶 {#}§c 尚未尋回",
             "§bSapphire {0}§e Not Placed": "天藍水晶 {0} <1>尚未放置</1>",
             "§bSapphire {0}§a Placed": "§b天藍水晶 {0}§a 已放置",
-            "§eTopaz {0}§c Not Found": "黃玉水晶 {0} <1>尚未尋回</1>",
+            "§eTopaz {#}§c Not Found": "黃玉水晶 {#} <1>尚未尋回</1>",
             "§eTopaz {0}§e Not Placed": "§e黃玉水晶 {0}§e 尚未放置",
             "§eTopaz {0}§a Placed": "§e黃玉水晶 {0}§a 已放置",
 
             "Your Other Crystals": "你的其他水晶",
 
-            "§dJasper {0}§c Not Found": "碧玉水晶 {0} <1>尚未尋回</1>",
+            "§dJasper {#}§c Not Found": "碧玉水晶 {#} <1>尚未尋回</1>",
             "§dJasper {0}§a Found": "§d碧玉水晶 {0}§a 已尋回",
             "§cRuby {0}§c Not Found": "深紅水晶 {0} 尚未尋回",
-            "§cRuby {0}§a Found": "§c深紅水晶 {0}§a 已尋回",
-            "§fOpal {0}§c Not Found": "§f貓眼水晶 {0}§c 尚未尋回",
+            "§cRuby {#}§a Found": "§c深紅水晶 {#}§a 已尋回",
+            "§fOpal {#}§c Not Found": "§f貓眼水晶 {#}§c 尚未尋回",
             "§fOpal {0}§a Found": "貓眼水晶 {0} <1>已尋回</1>",
-            "§9Aquamarine {0}§c Not Found": "§9海藍水晶 {0}§c 尚未尋回",
+            "§9Aquamarine {#}§c Not Found": "§9海藍水晶 {#}§c 尚未尋回",
             "§9Aquamarine {0}§a Found": "海藍水晶 {0} <1>已尋回</1>",
-            "§2Peridot {0}§c Not Found": "橄欖水晶 {0} <1>尚未尋回</1>",
+            "§2Peridot {#}§c Not Found": "橄欖水晶 {#} <1>尚未尋回</1>",
             "§2Peridot {0}§a Found": "§2橄欖水晶 {0}§a 已尋回",
-            "§8Onyx {0}§c Not Found": "§8瑪瑙水晶 {0}§c 尚未尋回",
+            "§8Onyx {#}§c Not Found": "§8瑪瑙水晶 {#}§c 尚未尋回",
             "§8Onyx {0}§a Found": "瑪瑙水晶 {0} <1>已尋回</1>",
-            "§4Citrine {0}§c Not Found": "§4黃晶水晶 {0}§c 尚未尋回",
+            "§4Citrine {#}§c Not Found": "§4黃晶水晶 {#}§c 尚未尋回",
             "§4Citrine {0}§a Found": "黃晶水晶 {0} <1>已尋回</1>",
 
-            "§7Your §dCrystal Nucleus RNG Meter §7fills with {0}§9 Nucleus XP §7every time you complete the §dCrystal Nucleus§7!": "每當你完成<1>萬晶殿堂</1>時，你的<3>萬晶殿堂 RNG 保底條</3>會累積 {0} <2>殿堂經驗</2>！",
-            "§7Your selected §dRNG Drop §7will be guaranteed to appear in a Crystal Nucleus Bundle once your RNG Meter is full!": "當你的保底條充滿後，你選定的 <1>RNG 掉落物</1>會必定出現在萬晶殿堂的獎勵包中！",
+            "§7Your §dCrystal Nucleus RNG Meter §7fills with {0}§9 Nucleus XP §7every time you complete the §dCrystal Nucleus§7!": "每當你完成<1>萬晶殿堂</1>時，你的<3>萬晶殿堂 RNG 計量表</3>會累積 {0} <2>殿堂經驗</2>！",
+            "§7Your selected §dRNG Drop §7will be guaranteed to appear in a Crystal Nucleus Bundle once your RNG Meter is full!": "當你的計量表充滿後，你選定的 <1>RNG 掉落物</1>會必定出現在萬晶殿堂的獎勵包中！",
             "Selected Drop": "選定的掉落物",
 
             "§7Resets the Perks and Abilities of your §5Heart of the Mountain§7, locking them and resetting their levels.": "§7重置你§5礦山之心§7中的所有能力加成以及技能，重新鎖住並重置其等級。",
@@ -1334,7 +1337,7 @@
             "Increases the chance for you to trigger rare occurrences in the {island} by {0}.": "增加你在{island}觸發稀有遭遇的機率 {0}。",
             "Rare occurrences include:": "稀有遭遇包括：",
             "{0} Golden Goblins": "{0} §6黃金哥布林",
-            "{0} Fallen Stars": "{0} §5殞星事件",
+            "{0} Fallen Stars": "{0} §5殞落之星",
             "{0} Powder Ghasts": "{0} §6粉末幽靈",
             "Gain {0}{stats} when mining Gemstones.": "當你挖掘寶石時，獲得 {0}{stats}。",
             "Grants {0}{stats} when mining {collections_res}.": "當你在挖掘{collections_res}時，獲得 {0}{stats}。",
@@ -1406,6 +1409,7 @@
             "Crystal Hollows": {
               "{resource} Collector": "{resource}收集者",
               "{collections_res} Miner": "{collections_res}礦工",
+              "Chest Hunter": "寶箱獵人",
               "{item} Hunter": "{item}獵人",
 
               "Collect {0} {resource}.": "收集 {0} 顆{resource}。",
@@ -1513,7 +1517,7 @@
             "Talk to the {npc} at the Combat Settlement in the Hub to unlock this!": "在大廳中的戰鬥聚落尋找 {npc} 對話以解鎖此功能！",
 
             "Find enchantments by name!": "依名稱搜尋附魔！",
-            "Armor": "防具",
+            "Armor": "盔甲",
             "Axe": "斧",
             "Equipment": "副裝",
             "Pickaxe": "鎬",
@@ -1582,8 +1586,8 @@
             "- Pickaxe": "- 鎬",
             "- Necklace": "- 項鍊",
             "- Helmet": "- 頭盔",
-            "- Farming Tool": "- 農具",
-            "- Armor": "- 防具",
+            "- Farming Tool": "- 農耕工具",
+            "- Armor": "- 盔甲",
             "- Wand": "- 法杖"
           },
 
@@ -1612,7 +1616,7 @@
               "§8ℏ §7Heal {0} more from wands.": "ℏ <1>法杖的回血量</1> {0}<2>。</2>",
               "§8ℏ §7Deal {0}§c damage §7with Slayer weapons.": "ℏ <1>獵殺專武</1> {0} <2>傷害</2><3>。</3>",
               "§8ℏ §7Gain {0}{stats} with Slayer weapons.": "ℏ <1>獵殺專武</1> {0}{stats}<2>。</2>",
-              "§8ℏ §7With §aSmoldering Polarization§7, gain {0}{stats} on your slayer weapon.": "ℏ <1>在</1><2>陰燃極化</2><3>狀態下，賦予你的獵殺專武</3> {0}{stats}<4>。</4>",
+              "§8ℏ §7With §aSmoldering Polarization§7, gain {0}{stats} on your slayer weapon.": "ℏ <1>在</1><2>悶燒極化</2><3>狀態下，賦予你的獵殺專武</3> {0}{stats}<4>。</4>",
               "§7Every {0}§cth §7hit on a mob traps it for {timer} and deals {1} of that hit's damage over the trap duration.": "對怪物造成的第 {0} 次攻擊會將其困住持續 {timer}，並在困住的期間受到 {1} 本次打擊的傷害。",
               "When falling below {0} {stats}:": "當 {stats} 低於 {0} 時：",
               "- Gain {0} {stats} for {timer}.": "- 獲得 {0} {stats} 持續 {timer}。",
@@ -1747,7 +1751,7 @@
         },
         "Hunting": {
           "Hunting Box": {
-            "You can Syphon this shard from your §aHunting Box§7.": "你可以透過§a狩獵盒§7吸收這個殘片。",
+            "You can Syphon this shard from your §aHunting Box§7.": "你可以透過§a狩獵箱§7吸收這個殘片。",
 
             "This is where all your Shards are stored!": "這是儲存你所有殘片的地方",
             "From here you can Syphon shards, or turn them into items!": "你可以在這裡吸收殘片，或將其轉換成物品形式！",
@@ -1824,7 +1828,7 @@
           "Enemies that you help kill have a {0} chance to drop an orb that anyone can pick up. The orb heals the player that picked it up and grants them a random buff.": "透過你協助擊殺的敵人有 {0} 的機率掉落一個任何人都能拾取的寶珠。寶珠會治癒拾取它的玩家並給給予隨機一項加成效果。",
           "Clicking on a teammate creates a tether connecting yourself to them. Tethered teammates receive {0} of your maximum health as healing every second while they are within {1} blocks of you. Every {2} melee hits you deal while tethered will heal both players for {3} of their maximum health.": "點擊一名隊友會透過繫繩將你們連在一起。被繫住的隊友只要在你的 {1} 格範圍內，每秒會依據你最大血量的 {0} 被治癒。當你在被繫住的期間內每造成 {2} 次近戰攻擊，會使雙方都恢復自身最大血量 {3} 的治癒量。",
           "Healing a player that is full health will convert the healing into an absorption shield up to {0} of their health.": "治癒滿血的隊友會將其轉化成吸收護盾，上限為該隊友最大血量的 {0}。",
-          "{0} Healing Circle": "{0} 治癒之圈",
+          "{0} Healing Circle": "{0} 治療之圈",
           "{0} Wish": "{0} 祈願",
           "Launches a healing orb that creates a healing circle where it lands. The healing circle heals friendly players inside for {0} of their health every second.": "丟出一顆治癒球並在接觸地面時創建治癒之圈。治癒之圈每秒會為範圍內的友方單位治癒自身最大血量的 {0}。",
           "Heals everyone in your group to full health and grants them a shield for {0} of their maximum health. The cooldown is reduced by {1} seconds for every player below {2} health.": "將隊伍所有人回復至滿血並賦予自身最大血量 {0} 的吸收護盾。每對一名血量低於 {2} 的隊友使用，其冷卻時間便降低 {1} 秒。",
@@ -1838,9 +1842,9 @@
           "{0} Healing Aura Healing": "{0} 治癒光環 治癒量",
           "{0} Ghost Healing Aura Healing": "{0} 幽靈型態治癒光環 治癒量",
           "{0} Ghost Healing Potion Health Restored": "{0} 幽靈型態治療藥水 恢復量",
-          "{0} Healing Circle Healing": "{0} 治癒之圈 治癒量",
-          "{0} Healing Circle Radius": "{0} 治癒之圈 範圍",
-          "{0} Healing Circle Duration": "{0} 治癒之圈 持續時間",
+          "{0} Healing Circle Healing": "{0} 治療之圈 治癒量",
+          "{0} Healing Circle Radius": "{0} 治療之圈 範圍",
+          "{0} Healing Circle Duration": "{0} 治療之圈 持續時間",
           "{0} Wish Shield Percent": "{0} 祈願 護盾百分比",
           "{0} Revive Cooldown": "{0} 祈願 冷卻時間",
           "{0} Overheal Maximum Shield": "{0} 超量治療 護盾上限",
@@ -1908,19 +1912,19 @@
           "{0} chance to shoot a second arrow.": "{0} 機率額外射出第二發箭矢。",
           "Reduces your next incoming hit by {0} damage (scales with Archer Level and Critical Damage).": "將你下一次承受的傷害降低 {0}（該數值受弓箭手等級與爆擊傷害影響）。",
           "{0} chance for your arrows to bounce to an additional target.": "你的箭矢有 {0} 的機率額外彈射至另一名敵人。",
-          "{0} Explosive Shot": "{0} 爆炸箭矢",
+          "{0} Explosive Shot": "{0} 爆裂箭矢",
           "{0} Machine Gun Bow": "{0} 機關槍弓",
           "Shoots a volley of {0} Arrows that explodes on impact, dealing the same damage as your highest bow hit in the last minute in a {1} block radius.": "一次射出 {0} 發擊中物體時會爆炸的箭矢，在 {1} 格範圍內造成同你近一分鐘內造成的最高弓箭傷害。",
           "Shoots {0} Arrows per second for {1} seconds! Arrows deal {2} of your highest Bow hit in the last minute.": "{1} 秒內每秒發射 {0} 發箭矢！每發箭矢造成同你近一分鐘內造成的最高弓箭傷害。",
           "{0} Stun Bow": "{0} 暈眩弓",
-          "{0} Healing Bow": "{0} 治癒弓",
+          "{0} Healing Bow": "{0} 治療弓",
           "{0} Ghost Ability: Stun Bow": "{0} 幽靈技能：暈眩弓",
-          "{0} Ghost Ability: Healing Bow": "{0} 幽靈技能：治癒弓",
+          "{0} Ghost Ability: Healing Bow": "{0} 幽靈技能：治療弓",
           "Temporarily stuns any non-boss dungeon monster for a short period of time when shot.": "短暫暈眩任何被擊中的非頭目地下城怪物一小段時間。",
           "Shoot a teammate to heal them for {0} of their max HP and grant them {1}{stats} for {2} seconds.": "治癒被擊中的隊友自身最大血量的 {0} 並給予 {1}{stats} ，持續 {2} 秒。",
           "{0} Extra Arrow Chance": "{0} 雙重射擊 機率",
-          "{0} Rapid Fire Duration": "{0} 暴風射擊 持續時間",
-          "{0} Explosive Shot Cooldown": "{0} 爆炸箭矢 冷卻",
+          "{0} Rapid Fire Duration": "{0} 風暴射擊 持續時間",
+          "{0} Explosive Shot Cooldown": "{0} 爆裂箭矢 冷卻",
           "{0} Bouncy Arrow Chance": "{0} 彈射箭矢 機率",
 
           "{0} Protective Barrier": "{0} 護體屏障",
@@ -2059,7 +2063,7 @@
         "§7View all of the §aHunting Recipes §7that you've unlocked!": "§7查看你解鎖的所有§a狩獵配方§7！",
         "§7View all of the §aSlayer Recipes §7that you've unlocked!": "§7查看你解鎖的所有§a獵殺配方§7！",
         "§7View all of the §aSpecial Recipes §7that you've unlocked!": "§7查看你解鎖的所有§a特殊配方§7！",
-        "View your available trades. These trades are always available and accessible through the SkyBlock Menu.": "查看你能進行的交易。這些交易選項能透過該交易介面隨時隨地進行。",
+        "View your available trades. These trades are always available and accessible through the SkyBlock Menu.": "查看你能進行的交易。這些交易選項能透過 SkyBlock 目錄隨時隨地進行。",
         "Trades Unlocked: {0}": "交易解鎖：{0}",
         "Search all recipes in SkyBlock. May include recipes which aren't in the recipe book.": "搜尋 SkyBlock 中的所有配方。其中可能包含未收錄至配方書中的配方。",
 
@@ -2082,7 +2086,7 @@
         "Your level: {0}": "你的等級：{0}",
         "You have: {0} XP": "你擁有：{0} 經驗值",
         "You have completed {0} of the total SkyBlock XP Tasks.": "你完成了全部 SkyBlock 經驗任務的 {0}。",
-        "Global Ranking: {0}{1}": "全服排行：{0}{1}",
+        "Global Ranking: {#}{0}": "全服排行：{#}{0}",
         "You are in the top {0} of {1} Classic players!": "你在 {1} 名經典模式玩家中排名前 {0}！",
         "You are in the top {0} of {1} Ironman players!": "你在 {1} 名鐵人模式玩家中排名前 {0}！",
         "You are in the top {0} of {1} Stranded players!": "你在 {1} 名孤島模式玩家中排名前 {0}！",
@@ -2211,7 +2215,7 @@
             "§7The duration of Pesthunter {npc}§7's {stats} §7bonus is now {timer}§7.": "§7害蟲獵人{npc}§7的 {stats} §7加成持續時間變為 {timer}§7。",
 
             "GOATed": "最強農夫",
-            "§7Jacob's Farming Contest brackets include up to {0} §7more players each.": "§7雅各農耕競賽的每個牌位可額外容納 {0} §7玩家。",
+            "§7Jacob's Farming Contest brackets include up to {0} §7more players each.": "§7雅各布的農耕競賽中，每個牌位可額外容納 {0} §7玩家。",
 
             "Blooming Business": "綻放商機",
             "§7Garden Visitors will give out {item} §7and appear more often.": "§7花園訪客將給予{item}§7，且出現得更頻繁。",
@@ -2276,7 +2280,8 @@
             "Votes: {0} ({1})": "票數：{0}（{1}）",
             "Leading in votes!": "當前最高票！",
             "Last elected: {timer} ago": "上次當選：{timer}前",
-            "{0} §eMinister Perks §7are also granted if this mayor wins second place!": "{0} 部長政見<1>在候選人為第二高票的情況下仍會生效！</1>"
+            "{0} §eMinister Perks §7are also granted if this mayor wins second place!": "{0} 部長政見<1>在候選人為第二高票的情況下仍會生效！</1>",
+            "{#} §eMinister Perks §7are also granted if this mayor wins second place!": "{#} 部長政見<1>在候選人為第二高票的情況下仍會生效！</1>"
           }
         }
       },
@@ -2349,7 +2354,7 @@
           "Current Max Pets: {0}": "當前寵物上限：{0}",
 
           "Define custom §crules §7to automatically equip your pets.": "自定義自動切換寵物的§c規則§7。",
-          "Rules used: {0}{1}{2}": "已使用規則：{0}{1}{2}",
+          "Rules used: {0}/{1}": "已使用規則：{0}<1>/</1>{1}",
 
           "Pet score is calculated based on how many §aunique §7pets you have and the §ararity §7of these pets.": "寵物積分會依據你擁有幾個§a不同§7的寵物以及其§a稀有度§7進行評分。",
           "You gain an additional score for each max level pet you have!": "你可以依據擁有的滿等寵物而獲得額外積分！",
@@ -2895,7 +2900,7 @@
             "Pest Vinyls are {0} more effective.": "§7害蟲黑膠唱片的效果提升 {0}。"
           },
           "Orchid Mantis": {
-            "Earn {0} more Farming Tool Exp.": "§7額外獲得 {0} 農具經驗。",
+            "Earn {0} more Farming Tool Exp.": "§7額外獲得 {0} 農耕工具經驗。",
             "Convert every {0} {stats} you have above {1} into {2}{stats2}.": "當你的{stats}超過{1}時，每多出 {0} {stats} 將使你獲得 {2}{stats2}。"
           },
           "Pig": {
@@ -2961,7 +2966,7 @@
           "Mithril Golem": {
             "§7Grants {0} {stats} §7while on §bMining Islands§7.": "在<1>挖掘型島嶼</1>上時，獲得 {0} {stats}。",
             "§7Deals {0} §7damage to mobs on §bMining Islands§7.": "對<1>挖掘型島嶼</1>上的怪物造成 {0} 傷害。",
-            "§7Grants {0} {1} {powder} §7from all sources.": "§7從所有來源獲得的 {1} {powder} §7增加 {0}§7。",
+            "§7Grants {0} {#} {powder} §7from all sources.": "§7從所有來源獲得的 {#} {powder} §7增加 {0}§7。",
             "§7Increases all §cCombat Stats §7by {0} §7on §bMining Islands§7.": "§7在§b挖掘型島嶼§7上時，所有§c戰鬥數值§7提升 {0}§7。"
           },
           "Mole": {
@@ -3019,7 +3024,7 @@
           },
           "Enderman": {
             "§7Take {0} §7less damage from {mob_type} §7mobs": "§7受到{mob_type} §7怪物的傷害減少 {0}",
-            "§7Deal {0} §7more damage to {1} {mob} §7mobs": "§7對 {1} {mob} §7怪物造成的傷害增加 {0}",
+            "§7Deal {0} §7more damage to {#} {mob} §7mobs": "§7對 {#} {mob} §7怪物造成的傷害增加 {0}",
             "§7Buffs Transmission abilities, granting {0} §7weapon damage for {timer}§7 on use": "§7強化傳送技能，使用時在 {timer}§7 內獲得 {0} §7武器傷害",
             "§7Increases your odds to find a special {mob}§7 by {0}§7.": "§7你找到特殊{mob}§7的機率提升 {0}§7。",
             "Gain {0} {1} XP against Endermen.": "§7對終界使者作戰時獲得 {0} {1} 經驗。"
@@ -3155,7 +3160,7 @@
             "Take {0} less damage from wolves": "§7受到狼的傷害減少 {0}"
           },
           "Zombie": {
-            "§7Increases all stats on {mob} {0} §7armor by {1}§7.": "§7{mob} {0} §7盔甲的所有數值提升 {1}§7。",
+            "§7Increases all stats on {mob} {#} §7armor by {0}§7.": "§7{mob} {#} §7盔甲的所有數值提升 {0}§7。",
             "§7Reduce the damage taken from zombies by {0}§7.": "§7受到殭屍的傷害減少 {0}§7。"
           },
           "Frog": {
@@ -3166,7 +3171,7 @@
           "Giraffe": {
             "Grants {0}{stats}": "獲得 {0}{stats}",
             "§7Increases your melee damage by {0} §7if you are more than {1}§7 blocks away from the target": "§7當你距離目標超過 {1}§7 格時，近戰傷害提升 {0}",
-            "§7Increases your {stats} §7and {stats2} §7by {0} §7for every {1}{stats3} §7over {2}{3} §7(up to {4}{5}§7)": "§7{stats3} §7每超過 {2}{3} §7的每 {1}，你的{stats} §7與{stats2} §7便提升 {0} §7（上限 {4}{5}§7）"
+            "§7Increases your {stats} §7and {stats2} §7by {0} §7for every {1}{stats3} §7over {2}{#} §7(up to {3}{#2}§7)": "§7{stats3} §7每超過 {2}{#} §7的每 {1}，你的{stats} §7與{stats2} §7便提升 {0} §7（上限 {3}{#2}§7）"
           },
           "Jade Dragon": {
             "§7Grants {0}{stats} §7and {1}{stats2} §7for every digit in your §aMangrove Collection§7. §8(Max {2}§8 collection)": "§7你的§a紅樹林木收藏§7每有一位數，即獲得 {0}{stats} §7和 {1}{stats2}§7。 §8（收藏上限 {2}§8）",
@@ -3336,7 +3341,7 @@
         "Your very own chunk of SkyBlock. Nice housing for your minions.": "你專屬的 SkyBlock 空島。也是你工人們的安居之地",
         "Where everything happens and anything is possible.": "在這裡一切皆有可能，任何事都能發生。",
         "Spawn near the ruined castle of the past in the hub.": "傳送至大廳裡的城堡遺跡小徑上。",
-        "Spawn in the {area}, ready to buy §dAccount & Profile Upgrades§7 and§c Fire Sales§7.": "傳送至{area}內，準備來買些§d帳號 & 檔案升級§7和§c Fire Sales§7。",
+        "Spawn in the {area}, ready to buy §dAccount & Profile Upgrades§7 and§c Fire Sales§7.": "傳送至{area}內，準備來買些§d帳號 & 檔案升級§7和§c限時特賣§7。",
         "Spawn in front of {npc}, the {event} master.": "傳送至{event}的老闆 - {npc}的眼前。",
         "Spawn in the {area} below the {area2} in the hub.": "傳送至位於大廳{area2}下方的{area}裡面。",
         "Spawn in the {area} at the foot of the §bmountain §7in the hub.": "傳送至大廳<1>高山</1>山腳下的{area}中。",
@@ -3466,7 +3471,7 @@
         "Receive chat messages when your Auto-recombobulator triggers.": "當你的自動重組器觸發時接獲聊天室訊息。",
         "Sack Notifications": "囊袋通知",
         "When enabled, items added to and removed from your Sacks will be displayed in chat.": "啟用時，囊袋的物品添加或移出紀錄會顯示在聊天室。",
-        "Fire Sale Notifications": "Fire Sale 通知",
+        "Fire Sale Notifications": "限時特賣通知",
         "When enabled, you will occasionally be notified of active Fire Sales outside of the {island}.": "啟用時，當你在{island}外，會偶爾收到當前限時特賣的廣告通知。",
 
         "Edit settings regarding third-party access to your SkyBlock profile.": "編輯有關第三方程式存取你 SkyBlock 檔案的設定。",
@@ -3505,18 +3510,17 @@
         "§7Increases §6Chocolate Factory §7production by {0}": "將<1>巧克力工廠</1>的產出提升 {0}",
         "§7Allows consuming §9Mixins §7directly from your inventory": "允許你直接喝掉物品欄中的<1>調飲</1>",
         "§7Call §3Abiphone Contacts §7with {command}": "透過 {command} 直接打給 <1>Abiphone 聯絡人</1>",
-        "Farm bits from playing with the Cookie Buff active and completing specific tasks.": "在擁有 Cookie Buff 的期間透過完成各種小任務來賺取湛藍幣。",
+        "Farm bits from playing with the Cookie Buff active and completing specific tasks.": "在擁有餅乾增益的期間透過完成各種小任務來賺取湛藍幣。",
         "You cannot afford this!": "你買不起這件物品！",
 
         "Bits are earned from booster cookies and spent in the community shop for unique items.": "湛藍幣可以透過加成者餅乾賺取，並在社區商店用以購買各種獨特物品。",
         "Bits Purse: {0}": "湛藍幣錢袋：{0}",
         "Bits Available: {0}/{1}": "可賺取湛藍幣餘額：{0}/{1}",
-        "Eligible to farm while you have the cookie buff.": "當你擁有 Cookie Buff 時方可賺取。",
+        "Eligible to farm while you have the cookie buff.": "當你擁有餅乾增益時方可賺取。",
         "Bits Multiplier: {0}": "湛藍幣倍增效果：{0}",
         "Per {item}: {0}§b bits §7available": "每片 {item}：{0} <1>湛藍幣</1>賺取餘額",
-        "Your Fame Rank's bit multiplier applies on the bits from every cookie you've ever eaten!": "你名譽階級提供的湛藍幣倍增效果會追朔你食用過的所有加成者餅乾！",
+        "Your Fame Rank's bit multiplier applies on the bits from every cookie you've ever eaten!": "你名譽階級提供的湛藍幣倍增效果會追溯你食用過的所有加成者餅乾！",
 
-        "Earn fame by §6contributing to city projects §7and spending §bBits {0} §aGems §7with {npc}.": "透過<1>贊助城市計畫</1>以及在{npc}的商店花費<2>湛藍幣</2> {0} <3>Gems 以累積名譽。</3>",
         "Election Votes: {0}": "選舉票數：{0}",
         "The election is run every SkyBlock year.": "每個 SkyBlock 年都會舉行選舉。",
         "Your total: {0}§e Fame": "總計：{0} <1>名譽</1>",
@@ -3589,26 +3593,20 @@
       "Tips": {
         "Command Tips": {
           "Also accessible via {command}": "也可透過 {command} 開啟",
+          "Also accessible via {command}.": "也可透過 {command} 開啟",
+          "Also accessible via {command} {0}": "也可透過 {command} {0} 開啟",
           
           "Also accessible via {0}stats": "也可透過 /stats 開啟",
-          "Also accessible via {0}skills.": "也可透過 /skills 開啟",
-          "Also accessible via {0}collection.": "也可透過 /collection 開啟",
-          "Also accessible via {0}recipes.": "也可透過 /recipes 開啟",
           "Also accessible via {0}levels": "也可透過 /levels 開啟",
           "Also accessible via {0}calendar": "也可透過 /Calendar 開啟",
           "Also accessible via {0}storage": "也可透過 /storage 開啟",
           "Also accessible via {0}bags": "也可透過 /bags 開啟",
-          "Also accessible via {0}pets.": "也可透過 /pets 開啟",
           "Also accessible via {0}craft": "也可透過 /craft 開啟",
           "Also accessible via {0}loadouts": "也可透過 /loadouts 開啟",
           "Also accessible via {0}bank": "也可透過 /bank 開啟",
           "Also accessible via {0}warp": "也可透過 /warp 開啟",
           "Also accessible via {0}profiles": "也可透過 /profiles 開啟",
-          "Also accessible via {0}viewsettings.": "也可透過 /viewsettings 開啟",
           "Also accessible via {0}boostercookie": "也可透過 /boostercookie 開啟",
-          "Also accessible via {0}effects.": "也可透過 /effects 開啟",
-          "Also accessible via {0}enderchest {1}": "也可透過 /enderchest {1} 開啟",
-          "Also accessible via {0}backpack {1}": "也可透過 /backpack {1} 開啟",
           "Also accessible via {0}baits": "也可透過 /bait 開啟",
           "Also accessible via {0}scg": "也可透過 /scg 開啟",
           "Also accessible via {0}rodparts": "也可透過 /rodparts 開啟",
@@ -3702,7 +3700,7 @@
           "Right-Click to pick up a stack.": "右鍵以取出一組。",
           "Right-Click for stack!": "右鍵以取出一組！",
           "Right click to shoot!": "右鍵以射擊！",
-          "Right-click to send to Hunting Box!": "右鍵以移送至狩獵盒！",
+          "Right-click to send to Hunting Box!": "右鍵以移送至狩獵箱！",
           "Right-Click to toggle!": "右鍵以切換！",
           "Right-click to edit": "右鍵以進行編輯",
           "Right-Click to go backwards!": "右鍵以倒退！",
