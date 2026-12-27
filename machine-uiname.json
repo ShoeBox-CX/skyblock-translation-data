@@ -1,6 +1,18 @@
 {
   "_comment": "機翻暫存區（選單名稱面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效（同一把翻譯鍵），但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 uiname.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
   "uiname": {
+    "Cinderbat (Creature)": "餘燼蝙蝠（生物）",
+    "{#} Discipline Rank {roman}": "{#} 紀律試煉 {roman} 級",
+    "{#} Rhinestone Infusion": "{#} 水鑽灌注",
+    "{boss} (BOSS)": "{boss}（頭目）",
+    "Max Level - Pickaxe Cooldown": "已滿級 - 鎬子冷卻",
+    "{collections_res} Grahams": "{collections_res}全麥餅",
+    "{#} {collections_res} Grahams": "{#} {collections_res}全麥餅",
+    "Open Alerts": "開啟提醒",
+    "Open Item Info": "開啟物品資訊",
+    "Reforge Bonus": "重鑄加成",
+    "{mob} (Event Sea Creature)": "{mob}（活動海怪）",
+    "{rarity} Reforge Stats": "{rarity}重鑄數值",
     "{resource} & {collections_res}": "{resource}與{collections_res}",
     "{collections_res} & {collections_res2}": "{collections_res}與{collections_res2}",
     "{pet} & {collections_res}": "{pet}與{collections_res}",

@@ -1,6 +1,15 @@
 {
   "_comment": "機翻暫存區（tab 面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效，但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 tab.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
   "tab": {
+    " Aquamarine: {#} Not Found": " 海藍水晶<1>：</1> {#} <2>尚未尋回</2>",
+    " Citrine: {#} Not Found": " 黃晶水晶<1>：</1> {#} <2>尚未尋回</2>",
+    " Onyx: {#} Not Found": " 瑪瑙水晶<1>：</1> {#} <2>尚未尋回</2>",
+    " Opal: {#} Not Found": " 貓眼水晶： {#} <1>尚未尋回</1>",
+    " Peridot: {#} Not Found": " 橄欖水晶<1>：</1> {#} <2>尚未尋回</2>",
+    " Lapis: NOT LOOTED": " 青金石<1>：</1><2>未搜刮</2>",
+    " Volcano: EXPLOSIVE": " 火山：<1>爆發</1>",
+    " {mining.perk}: Available": " {mining.perk}<1>：</1>可用",
+    "Area: Mineshaft": "區域：<1>礦井</1>",
     " Gems: {0}": " 寶石：{0}",
     " Petal Orchid ...: {0}/{1}": " 花瓣蘭花…：{0}<1>/</1>{1}",
     "Fire Sales: ({0})": "限時特賣：<1>（</1>{0}<2>）</2>",

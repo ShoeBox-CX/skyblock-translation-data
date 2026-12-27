@@ -1,6 +1,12 @@
 {
   "_comment": "機翻暫存區（guiname 面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效，但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 guiname.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
   "guiname": {
+    "Iron {#} {collections_res}": "鐵 {#} {collections_res}",
+    "Master Stars {#} {item}": "大師之星 {#} {item}",
+    "Fetch": "收集任務",
+    "Great": "偉大的",
+    "Mage Shop": "法師商店",
+    "Pickaxe Cooldown": "鎬子冷卻",
     "Beach Rabbits {#} Palm": "海灘兔子 {#} 棕櫚兔兔",
     "Beach Rabbits {#} Sandy": "海灘兔子 {#} 沙沙兔兔",
     "Beach Rabbits {#} Seashell": "海灘兔子 {#} 貝殼兔兔",

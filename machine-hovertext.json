@@ -1,6 +1,15 @@
 {
   "_comment": "機翻暫存區（hovertext 面向，聊天訊息上的滑鼠提示文字）。這裡的譯文在遊戲中會跟一般翻譯一起生效，但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 hovertext.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
   "hovertext": {
+    "Pathfinder": "開路先鋒",
+    "SLASHED Pricing": "斬價優惠",
+    "Starting slayer quests is half price.": "接取獵殺任務只需<1>半價</1>。",
+    "You gain Mining XP.": "你獲得<1>挖掘</1>經驗。",
+    "{npc} upgrades the {event} into the {event2}, making it last a full SkyBlock year. Also opens the Grand Bakery, where {item} can be spent on more exclusive items.": "{npc}將{event} 升級為{event2}，使其持續整整一個 SkyBlock 年。同時開放<1>大烘焙坊</1>，可在那裡花費{item}購買更多獨家物品。",
+    "Gain {0}{stats}, doubled on Slayer Bosses.": "獲得 {0}{stats}，對<1>獵殺頭目</1>時加倍。",
+    "Equip: [Lvl {0}] {pet} {#}": "裝備：<1>[等級</1> {0}<2>]</2> {pet} {#}",
+    "Instance: {roman} The Catacombs": "副本：大師模式地下陵墓",
+    "Tier: Floor {roman}": "樓層：<1>第</1> {roman} <1>層</1>",
     "{rabbit} NEW {category}!": "{rabbit}「新{category}！」",
     "Added items:": "新增的物品：",
     "Removed items:": "移除的物品：",
