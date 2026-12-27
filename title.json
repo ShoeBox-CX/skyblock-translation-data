@@ -14,8 +14,8 @@
     "Find warmth before you freeze to death...": "在你凍死前趕緊找到能取暖的地方...",
 
     "SERVER REBOOT!": "伺服器重啟！",
-    "Scheduled Reboot (in {0}:{1})": "排程重啟（{0}：{1} 後）",
-    "Game Update (in {0}:{1})": "遊戲更新（{0}：{1} 後）",
+    "Scheduled Reboot (in {0}:{1})": "排程重啟<1>（</1>{0}<2>：</2>{1} <3>後）</3>",
+    "Game Update (in {0}:{1})": "遊戲更新<1>（</1>{0}<2>：</2>{1} <3>後）</3>",
     "Move around to return to the lobby.": "移動以返回大廳。",
     "You are AFK": "你正在掛機"
   }
