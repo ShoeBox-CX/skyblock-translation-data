@@ -134,7 +134,7 @@
     "Used to craft the {item} pet item.": "用來合成{item}寵物道具。",
     "Withered Bonus": "凋零加成",
     "You have already found": "你已經找過",
-    "Your Fragment Extract attribute is": "你的<1>碎片萃取</1>屬性為",
+    "Your {attribute} attribute is": "你的{attribute}屬性為",
     "[Lvl {0}] Gold {pet}": "[等級 {0}] <1>黃金</1>{pet}",
     "ability. Deals {0} damage increased by {1}": "技能。造成 {0} 傷害，並提升 {1}",
     "and Gold Golems by right-clicking": "和<1>金魔像</1>說話，方法是右鍵點擊",

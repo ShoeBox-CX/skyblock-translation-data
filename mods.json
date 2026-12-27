@@ -1,5 +1,5 @@
 {
-  "_comment": "其他輔助模組自己印的聊天訊息和 Custom Scoreboard 自己寫的計分板文字。一節一個模組(節名就是 mod id),一節裡的句子只有那個模組的文字會查。鍵是去掉前綴([SkyHanni] 等)、頭尾空白之後的句子,佔位符規則和其他檔案相同;值用 <n> 顏色標記,段號從去掉前綴後的那一行算起。字彙與佔位符見 vocab.json。",
+  "_comment": "其他輔助模組自己印的聊天訊息、Custom Scoreboard 自己寫的計分板文字，和 Iconographic 自己畫的標籤（不分大小寫查）。一節一個模組(節名就是 mod id),一節裡的句子只有那個模組的文字會查。鍵是去掉前綴([SkyHanni] 等)、頭尾空白之後的句子,佔位符規則和其他檔案相同;值用 <n> 顏色標記,段號從去掉前綴後的那一行算起。字彙與佔位符見 vocab.json。",
 
   "mods": {
     "skyhanni": {
@@ -2104,6 +2104,24 @@
       "Slayer boss took {timer} to kill.": "擊殺獵殺頭目花了 {timer}。",
       "Move around to solve the position of the {item}.": "四處走動，找出{item}的位置。",
       "Leaping to {player}.": "正在跳躍到 {player} 身邊。"
+    },
+    "iconographic": {
+      "Furniture": "家具",
+      "ENCHANTED BOOK": "附魔書",
+      "bp {0}": "挖掘力 {0}",
+      "CANDY:{0}/{1}": "糖果：{0}/{1}",
+      "Gemstones": "寶石",
+      "Boosters": "加成器",
+      "Drill Fuel": "鑽頭燃料",
+      "Level {0}": "等級 {0}",
+      "Next Level": "下個等級",
+      "Max Level": "最高等級",
+      "Requires Upgrade!": "需要升級！",
+      "Requires Overclock!": "需要超頻！",
+      "Mount": "坐騎",
+      "Morph": "變身",
+      "Gabagool": "卡巴古",
+      "Fractured Soul": "碎裂之魂"
     },
     "customscoreboard": {
       "Motes: {0}": "隙塵：{0}",

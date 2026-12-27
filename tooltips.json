@@ -989,7 +989,7 @@
         "{stats} reduces the effects of Pressure when diving.": "{stats}減少你在潛水時感受的水下壓力。",
         "You will start feeling the effects of pressure only {0} blocks under water.": "當你潛至 {0} 格深時才會開始感受到水下壓力。",
         "Pressure will also build up {0} slower.": "壓力的累積速度減緩 {0}。",
-        "Makes Primal Fears spawn more often and reduces damage taken from Primal Fears.": "提升原初恐懼的出現頻率並減少原初恐懼對你造成的傷害。",
+        "Makes {mob} spawn more often and reduces damage taken from {mob2}.": "提升{mob}的出現頻率並減少{mob2}對你造成的傷害。",
         "Increases your chances of finding {mob_type} mobs while doing certain activities.": "提升你在各種情況下發現 {mob_type} 生物的機率。",
         "You are {0} more likely to find {mob_type} mobs.": "你有額外 {0} 機率更容易發現 {mob_type} 生物。",
 
@@ -1173,7 +1173,7 @@
             "Garden Level": {
               "Earn Garden experience by accepting Visitors' offers and unlocking new milestones!": "透過接受訪客的報價以及解鎖新的里程碑獲取花園經驗值！",
               "Max level reached!": "已達等級上限！",
-              "You currently have {0}§2 Crop Growth§7!": "你目前擁有 {0}§2 作物生長速度§7！"
+              "You currently have {0}§2 Crop Growth§7!": "你目前擁有 {0}§2 作物成長§7！"
             },
             "Desk": {
               "Unlock access to new plots or modify plots that you have already unlocked!": "解鎖新地塊的使用權或修整你已擁有的地塊！",
@@ -3014,9 +3014,9 @@
             "§7Lowers the cooldown of your §cWeapon §7abilities by {0}§7.": "§7你的§c武器§7技能冷卻時間縮短 {0}§7。"
           },
           "Eerie": {
-            "§7Increases §cdamage §7dealt to Primal Fears and Spooky Mobs by {0} §7for every {stats} §7you have.": "§7你每擁有 {stats}§7，對原初恐懼與驚悚怪物造成的§c傷害§7便提升 {0}§7。",
-            "§7Gives {0} {1} §7for every {2} §cPrimal Fears §7killed, up to {3} §cPrimal Fears§7. §cPrimal {stats}§c Kills§7: ({4}{5}{6}§7)": "§7每擊殺 {2} 隻§c原初恐懼§7給予 {0} {1}§7，最多 {3} 隻§c原初恐懼§7。 §c原初{stats}§c擊殺數§7：（{4}{5}{6}§7）",
-            "{stats} §7from §5Great Spook Armor §7in your §bwardrobe §7applies to you, even if you aren\u0027t wearing it.": "§7你§b衣櫃§7中§5驚魂盛宴盔甲§7的{stats} §7會作用於你，即使你並未穿著。"
+            "§7Increases §cdamage §7dealt to {mob} and Spooky Mobs by {0} §7for every {stats} §7you have.": "§7你每擁有 {stats}§7，對{mob}與驚悚怪物造成的§c傷害§7便提升 {0}§7。",
+            "§7Gives {0} {1} §7for every {2} §c{mob} §7killed, up to {3} §c{mob2}§7. §cPrimal {stats}§c Kills§7: ({4}{5}{6}§7)": "§7每擊殺 {2} 隻§c{mob}§7給予 {0} {1}§7，最多 {3} 隻§c{mob2}§7。 §c原初{stats}§c擊殺數§7：（{4}{5}{6}§7）",
+            "{stats} §7from {event} §5Armor §7in your §bwardrobe §7applies to you, even if you aren\u0027t wearing it.": "§7你§b衣櫃§7中{event}§5盔甲§7的{stats} §7會作用於你，即使你並未穿著。"
           },
           "Ender Dragon": {
             "§7Deal {0} §7more damage to {mob_type} §7mobs.": "§7對{mob_type} §7怪物造成的傷害增加 {0}§7。",

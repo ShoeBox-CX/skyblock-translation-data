@@ -10,7 +10,7 @@
     "{boss}": "{boss}",
     "{boss}'s Giants": "{boss}的巨人",
     "The Watcher": "觀察者",
-    "The Watcher {0}/{1}": "觀察者 {0}/{1}",
+    "{boss} {0}/{1}": "{boss} {0}/{1}",
     "Objective: Complete The Crystal Core Race in {timer} (Anything, No Runback)": "目標：<1>在</1> {timer} <1>內完成水晶核心競速</1><2>（不限、單程）</2>",
     "Objective: Complete The Crystal Core Race in {timer} (Anything, Runback)": "目標：<1>在</1> {timer} <1>內完成水晶核心競速</1><2>（不限、來回跑）</2>",
     "Objective: Complete The Crystal Core Race in {timer} (No Abilities, No Runback)": "目標：<1>在</1> {timer} <1>內完成水晶核心競速</1><2>（禁技能、單程）</2>",

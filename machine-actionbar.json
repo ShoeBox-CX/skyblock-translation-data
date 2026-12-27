@@ -20,7 +20,7 @@
     "{0}/{1} Secrets": "{0}/{1} 祕密",
     "{0} SkyBlock XP (Boss Collections) ({1}/{2})": "{0} SkyBlock 經驗<1>（頭目收藏）</1>（{1}/{2}）",
     "{0} {resource}": "{0} {resource}",
-    "{#} Communal Stew": "{#} 共享燉湯",
+    "{#} {area}": "{#} {area}",
     "GIANT MUSHROOM RACE {0}:{1}": "巨型蘑菇競速 {0}<1>:</1>{1}"
   }
 }
