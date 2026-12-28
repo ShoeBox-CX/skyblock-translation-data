@@ -2,6 +2,17 @@
   "_comment": "血條(boss bar)面向。畫面上方那條 Boss 血條的名稱。與 hologram、scoreboard 一樣是「單獨一行」的完整內容——它由伺服器一次送出整個 Component，沒有上下文可分類，也不會跨行合併。鍵的格式與其他面向相同(佔位符正規化後的字串)。渲染掛點在 BossHealthOverlay.extractRenderState 內對 LerpingBossEvent.getName() 的呼叫，時機在量測寬度之前，所以置中會依譯文重算。字彙與佔位符見 vocab.json。",
 
   "bossbar": {
+    "Objective: Reach {collections_res} Collection {roman}  ({0}/{1})": "目標：<1>達到</1>{collections_res}<2>收藏</2> {roman}  <3>（</3>{0}<4>/</4>{1}<5>）</5>",
+    "Objective: Talk to the {npc}": "目標：<1>去找</1>{npc}<1>談談</1>",
+    "Objective: Talk to {npc}": "目標：<1>去找</1>{npc}<1>談談</1>",
+    "Objective: Travel to the {island}": "目標：<1>前往</1>{island}",
+    "Objective: Collect x{0} {collections_res}  ({1}/{2})": "目標：<1>收集</1> <2>x</2>{0} {collections_res}  <3>（</3>{1}<4>/</4>{2}<5>）</5>",
+    "Objective: Place the {item} in your Accessory Bag": "目標：<1>把</1>{item}<2>放進你的</2><3>飾品袋</3>",
+    "Objective: Give x{0} {collections_res} to {npc}": "目標：<1>把</1> <2>x</2>{0} {collections_res}<3>交給</3>{npc}",
+    "Objective: Claim the {item} from {npc}": "目標：<2>向</2>{npc}<1>領取</1>{item}",
+    "Objective: Craft a {item}": "目標：<1>合成</1>{item}",
+    "Objective: Break a log": "目標：<1>破壞一塊原木</1>",
+    "Objective: Craft a workbench": "目標：<1>合成一個工作台</1>",
     "Objective: Craft a Personal {item}": "目標：<1>合成個人</1>{item}",
     "PASSIVE EVENT {event}": "被動活動 {event}",
     "PASSIVE EVENT {event} RUNNING FOR {0}:{1}": "被動活動 {event} 進行中，剩餘 {0}<1>:</1>{1}",

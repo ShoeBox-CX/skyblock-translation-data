@@ -1,6 +1,9 @@
 {
   "_comment": "機翻暫存區（tab 面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效，但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 tab.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
   "tab": {
+    " {#} {collections_res}": " {#} {collections_res}",
+    " {#} Force Rank B": " {#} 力量試煉 B 級",
+    " {#} Kill {pet} Hot Tier": " {#} 擊殺炎熱階級的{pet}",
     " Aquamarine: {#} Not Found": " 海藍水晶<1>：</1> {#} <2>尚未尋回</2>",
     " Citrine: {#} Not Found": " 黃晶水晶<1>：</1> {#} <2>尚未尋回</2>",
     " Onyx: {#} Not Found": " 瑪瑙水晶<1>：</1> {#} <2>尚未尋回</2>",
@@ -235,6 +238,7 @@
     "  Max Reputation": "  聲望已滿",
     "Trophy Fish:": "獎盃魚：",
     " {#} {mob}": " {#} {mob}",
-    " Full Traps: {#}{0}, {#2}{1}": " 已滿陷阱：{#}{0}<1>、</1>{#2}{1}"
+    " Full Traps: {#}{0}, {#2}{1}": " 已滿陷阱：{#}{0}<1>、</1>{#2}{1}",
+    " Repellent: MAX ({timer})": " 驅避劑：<1>MAX</1><2>（</2>{timer}<3>）</3>"
   }
 }

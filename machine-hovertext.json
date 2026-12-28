@@ -376,6 +376,22 @@
     "This perk will be available to all players until the closing of the next elections.": "這項政見會開放給所有玩家，直到下一次選舉結束。",
     "The listed perks will be available to all players until the closing of the next elections.": "列出的政見會開放給所有玩家，直到下一次選舉結束。",
     "{#} Minister Perks are also granted if this mayor wins second place!": "{#} 部長政見<1>：如果這位市長得到第二名，也會給予！</1>",
-    "Press TAB or type {command} to view your active effects!": "按下 TAB 或輸入 {command}，查看你生效中的效果！"
+    "Press TAB or type {command} to view your active effects!": "按下 TAB 或輸入 {command}，查看你生效中的效果！",
+    "Break a log.": "砍下一塊原木。",
+    "Claim the {item} from {npc}.": "向{npc}領取{item}。",
+    "Click to view your Foraging Skill progress!": "點擊查看你的伐木技能進度！",
+    "Collect more {collections_res} to progress through this collection.": "收集更多{collections_res}來推進這個收藏。",
+    "Craft a workbench.": "合成一個工作台。",
+    "Explore the {#} {area} or look at the map in the {#2} {area2} to find the entrance.": "探索 {#} {area}，或查看 {#2} {area2}裡的地圖來找到入口。",
+    "Grants {0} {stats}, which increases your chance for multiple logs.": "獲得 {0} {stats}，這能提升你獲得額外原木的機率。",
+    "Grants {0} {stats}, which increases your chance for multiple ore drops.": "獲得 {0} {stats}，這能提升你獲得多重礦物掉落的機率。",
+    "Last seen {0} days and {1} hours ago Friends for {2} years": "上次上線：{0} 天 {1} 小時前\n成為好友 {2} 年",
+    "Logger {roman}": "樵夫 {roman}",
+    "Place the {item} in your Accessory Bag.": "把{item}放進你的飾品袋。",
+    "Quest: Getting Started": "任務：<1>新手入門</1>",
+    "Quest: Smeltin' Time": "任務：<1>熔煉時間</1>",
+    "Quest: {collections_res} Quota": "任務：{collections_res}<1>配額</1>",
+    "You have unlocked access to the {#} {island}!": "你已解鎖前往 {#} {island}的權限！",
+    "{stats} increases the damage you deal.": "{stats}提升你造成的傷害。"
   }
 }

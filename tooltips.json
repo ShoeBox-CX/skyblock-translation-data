@@ -200,7 +200,7 @@
       "Gains stats based on how many {mob_type} mobs and Minos followers you've slain.": "依據你擊殺的 {mob_type} 以及米諾斯追隨者數量提升數值。",
       "Gain {0} more Dungeons class experience.": "額外獲得 {0} 地下城職業經驗加成。",
       "Gain {0}{stats} while burning.": "燃燒狀態下獲得 {0}{stats}。",
-      "Trial of Fire {roman}": "火之試煉 {roman}",
+      "Trial of Fire {roman}": "營火試煉 {roman}",
       "\"Fire guy!\"": "\"燃燒吧，火鳥！\"",
       "Grants {0} {stats} and {stats2} while in §cMaster Mode §7Dungeons.": "挑戰§c大師模式§7地下城時，獲得 {0} {stats} 和 {stats2}。",
       "Grants an additional {0} charge when filling empty thunder bottles.": "為空雷鳴瓶充能時額外獲得 {0} 充能。",
@@ -253,7 +253,7 @@
     },
     "Reforge Stone": {
       "§7Applies the Undead §7reforge when combined with armor.": "§7與盔甲結合時，賦予§9不死的§7重鑄。",
-      "§7Applies the §9Jerry's §7reforge when combined with {item} §7and {item2}§7.": "與{item} 和{item2}結合時，賦予<1>傑瑞的的</1>重鑄。",
+      "§7Applies the §9Jerry's §7reforge when combined with {item} §7and {item2}§7.": "與{item} 和{item2}結合時，賦予<1>傑瑞的</1>重鑄。",
       "§7Applies the §9Ambered §7reforge when combined with a mining tool.": "與挖掘工具結合時，賦予<1>琥珀的</1>重鑄。",
       "§7Applies the §9Ancient §7reforge when combined with armor.": "§7與盔甲結合時，賦予§9遠古的§7重鑄。",
       "§7Applies the §9Auspicious §7reforge when combined with a mining tool.": "與挖掘工具結合時，賦予<1>吉兆的</1>重鑄。",

@@ -1,6 +1,10 @@
 {
   "_comment": "機翻暫存區（title 面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效，但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 title.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
   "title": {
+    "ASHEN": "灰燼",
+    "SPIRIT": "靈魂",
+    "AURIC": "金耀",
+    "CRYSTAL": "水晶",
     "Active for {0} seconds!": "效果持續 {0} 秒！",
     "CROP FEVER!": "農夫熱！",
     "CRAZY {rarity} DROP!": "瘋狂{rarity}掉落！",

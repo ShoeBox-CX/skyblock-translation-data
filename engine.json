@@ -33,11 +33,15 @@
   "_comment_place_icons": "Hypixel 會在地名前面加一個地標圖示（私用區 U+E067）和一個空格，表裡沒寫圖示的句子就對不上。列在這裡的圖示：全部都查不到時，template-first 的詞彙空格（{island}、{area}、{npc}…）可以把「圖示＋一個空格＋名稱」整段填進去，圖示照樣畫在名稱前面。key 不變，寫了 {#} 的條目照舊優先。名稱在表裡寫成一般文字的句子不適用。清空就停用。docs/specs/2026-12-26-place-icon.md。",
   "place_icons": ["\uE067"],
 
-  "_comment_proper_noun_literals": "「NPC」「Boss」開關關掉時，譯文裡寫死的 NPC／Boss 名字（vocab.json 的 NPC 群組，NPC.Boss 底下的跟 Boss 開關）在顯示時換回英文：英文原文的字面文字（佔位符以外）有那個英文名字（整個字、分大小寫），譯文的字面文字也有它的中文，才把那段中文換成英文（迪萬鑽頭 → Divan 鑽頭）。物品類佔位符（{item}、{resource}、{collections_res}、{powder}、{whisper}、{reforge.stone}）填進去的名字也一樣換。只改畫面，不動 key。exclude：不換的英文名字（一般單字）。pet_names：{pet} 填進去時也要換的寵物名，其他寵物名不換。付費內容（vocab.json 的 PaidContent，「付費內容」開關）不分大小寫比對，paid_case_sensitive 列的例外照大小寫比（小寫的 gem 多半是寶石原石，2026-12-21）。docs/specs/2026-12-17-names-in-values.md。",
+  "_comment_proper_noun_literals": "「NPC」「Boss」開關關掉時，譯文裡寫死的 NPC／Boss 名字（vocab.json 的 NPC 群組，NPC.Boss 底下的跟 Boss 開關）在顯示時換回英文：英文原文的字面文字（佔位符以外）有那個英文名字（整個字、分大小寫），譯文的字面文字也有它的中文，才把那段中文換成英文（迪萬鑽頭 → Divan 鑽頭）。物品類佔位符（{item}、{resource}、{collections_res}、{powder}、{whisper}、{reforge.stone}）填進去的名字也一樣換。只改畫面，不動 key。exclude：不換的英文名字（一般單字）。pet_names：{pet} 填進去時也要換的寵物名，其他寵物名不換。付費內容（vocab.json 的 PaidContent，「付費內容」開關）不分大小寫比對，paid_case_sensitive 列的例外照大小寫比（小寫的 gem 多半是寶石原石，2026-12-21）。docs/specs/2026-12-17-names-in-values.md。2026-12-28 起「地點」「怪物」「寵物」「活動」開關也一樣換回寫死的名稱（中文只有一個字的不換；原文裡往左右各 4 個單字內拼得出更長的已知名稱就不換）。names_exclude：這四類不換的英文名字（exclude 的也不換）。phrases：整段不拆的詞，裡面的名稱不換。stats_exclude：「Item only Stats」裡不算數值名稱的詞（「數值」開關不管）。docs/specs/2026-12-28-more-name-switches.md。2026-12-28 起「附魔」開關也換回寫死的附魔名稱（vocab.json 的 enchantments，只限兩個單字以上的名稱；規則同上，順序排在活動後面，names_exclude、phrases 照樣適用）。enchant_names：附魔表沒有的附魔（加進附魔表會動到 key），譯文裡寫死的一樣換回。「重鑄」開關只換兩種句子裡寫死的重鑄詞：「the ○○ reforge」和「○○ (Legendary):」，其他句子裡的不換。docs/specs/2026-12-28-reforge-enchant-switches.md。",
   "proper_noun_literals": {
     "exclude": ["Wizard", "King", "Farmer", "Bazaar", "Builder", "Blacksmith", "Banker", "Alchemist", "Shepherd", "Archaeologist", "Grandma", "SkyMart", "Mason"],
     "pet_names": ["Jerry"],
-    "paid_case_sensitive": ["Gem", "Gems"]
+    "paid_case_sensitive": ["Gem", "Gems"],
+    "names_exclude": ["Spirit", "Dumpster Diver", "Azure", "Ragnarok", "Primordial", "Frozen", "Fly", "Forest", "Mountain", "Oasis", "Jungle", "Bank", "Carnival", "Pest", "Pests", "Dragon", "Rabbit", "Critter", "Critters", "Golem", "Thunder", "Blizzard", "Nightmare", "Yog", "Draconic", "Elusive", "Bramble", "Cricket", "Prince", "Grove", "Mite", "Toad"],
+    "phrases": ["Zombie Slayer", "Spider Slayer", "Wolf Slayer", "Enderman Slayer", "Blaze Slayer", "Vampire Slayer", "Cult of the Fallen Star", "Token of the Forest", "Token of the Mountain", "Zombie Shootout", "Zombie Pigman", "Easter Creeper", "Bat Person", "Bat Person Armor", "Yeti Fury", "Mist Aura", "Rat's Blessing", "Soul Eater skin", "Selected: Soul Eater"],
+    "enchant_names": {"Ferocious Mana": "兇猛魔力", "Hardened Mana": "硬化魔力", "Mana Vampire": "魔力吸血鬼", "Strong Mana": "強壯魔力", "Divine Gift": "神賜"},
+    "stats_exclude": ["Gemstones", "Boosters", "Kills"]
   },
 
   "_comment_rabbit": "{rabbit}：哈帕兔的兔子名字只在下面這幾種固定句型裡才變成佔位符，不是一般詞組（兔子名字多半是 Magic、Moss 這種常見字，到處套會把造型名、Selected: 之類的句子弄壞）。名字在 vocab.json 的 rabbits（不含「兔兔」，譯文自己加），由 tools/rabbit-vocab/gen.py 從名冊（uiname.json > uiname_by_menu > {npc}'s Collection）產生，不要手改。followed_by：名字後面緊接這段文字；preceded_by：名字前面緊接這段文字；另外名字前面緊接數量（4x 、1,024x ）而且在 count_names 裡（派系兔子，只有牠們會上市集）也算。後兩種如果名字後面是空格加大寫字（4x Splash Potion）就不算。比玩家名字晚、比所有詞組早認，所以在這些句型裡 Kaeman、Granite 是兔子不是 NPC 或方塊。拿掉這一段就回到改之前的 key。",
