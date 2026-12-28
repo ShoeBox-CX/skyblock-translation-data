@@ -291,7 +291,7 @@
     "Click to view your Mining Skill": "點擊以查看你的挖掘技能",
     "Click to view your Taming Skill": "點擊以查看你的馴養技能",
     "Spelunker {roman}": "探勘者 {roman}",
-    "+Access to the {#} {area}": "<1>+</1>可進入{#} {area}",
+    "+Access to the {area}": "<1>+</1>可進入{area}",
     "+Basic Reforging": "<1>+</1>基礎鍛造",
     "+Gain {0} {item} rate.": "<1>+</1>提升 {0} {item}倍率。",
     "+Gain {0}{#}{1} {item} rate.": "<1>+</1>提升 {0}{#}{1} {item}倍率。",
@@ -305,7 +305,7 @@
     "{stats} increases how much XP your Pets gain. The more XP they gain, the faster they level up!": "{stats}會增加你的<1>寵物</1>獲得的經驗。獲得的經驗越多，升級就越快！",
     "Click to view the {resource} recipe!": "點擊查看{resource}的配方！",
     "{reforge.stone} can now be used at an {item} to reforge an item!": "{reforge.stone}現在可以在{item}上用來重鑄物品了！",
-    "+Access to the {#} {island}": "<1>+</1>可進入{#} {island}",
+    "+Access to the {island}": "<1>+</1>可進入{island}",
     "Click to view the Enchantment Guide!": "點擊查看附魔指南！",
     "Click to view the [Lvl {0}] {pet} recipe!": "點擊查看<1>[等級</1> {0}<2>]</2> {pet}的配方！",
     "Click to view your Enchanting Skill progress!": "點擊查看你的附魔技能進度！",
@@ -382,7 +382,7 @@
     "Click to view your Foraging Skill progress!": "點擊查看你的伐木技能進度！",
     "Collect more {collections_res} to progress through this collection.": "收集更多{collections_res}來推進這個收藏。",
     "Craft a workbench.": "合成一個工作台。",
-    "Explore the {#} {area} or look at the map in the {#2} {area2} to find the entrance.": "探索 {#} {area}，或查看 {#2} {area2}裡的地圖來找到入口。",
+    "Explore the {area} or look at the map in the {area2} to find the entrance.": "探索{area}，或查看{area2}裡的地圖來找到入口。",
     "Grants {0} {stats}, which increases your chance for multiple logs.": "獲得 {0} {stats}，這能提升你獲得額外原木的機率。",
     "Grants {0} {stats}, which increases your chance for multiple ore drops.": "獲得 {0} {stats}，這能提升你獲得多重礦物掉落的機率。",
     "Last seen {0} days and {1} hours ago Friends for {2} years": "上次上線：{0} 天 {1} 小時前\n成為好友 {2} 年",
@@ -391,7 +391,7 @@
     "Quest: Getting Started": "任務：<1>新手入門</1>",
     "Quest: Smeltin' Time": "任務：<1>熔煉時間</1>",
     "Quest: {collections_res} Quota": "任務：{collections_res}<1>配額</1>",
-    "You have unlocked access to the {#} {island}!": "你已解鎖前往 {#} {island}的權限！",
+    "You have unlocked access to the {island}!": "你已解鎖前往{island}的權限！",
     "{stats} increases the damage you deal.": "{stats}提升你造成的傷害。"
   }
 }
