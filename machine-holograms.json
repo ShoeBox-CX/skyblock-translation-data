@@ -749,6 +749,11 @@
     "Reset Timer": "重設計時",
     "CRYSTAL CORE RACE": "水晶核心競速",
     "{#} {rune} {roman}": "{#} {rune} {roman}",
-    "{timer} {0} hits": "{timer} {0} 次攻擊"
+    "{timer} {0} hits": "{timer} {0} 次攻擊",
+    "Find this Crystal in the {area} and": "在{area}找到這顆水晶，",
+    "place it here!": "並放到這裡！",
+    "Find this Crystal in the {area} and place it": "在{area}找到這顆水晶，並放到",
+    "Perk Shop": "特權商店",
+    "here!": "這裡！"
   }
 }

@@ -239,6 +239,9 @@
     "Trophy Fish:": "獎盃魚：",
     " {#} {mob}": " {#} {mob}",
     " Full Traps: {#}{0}, {#2}{1}": " 已滿陷阱：{#}{0}<1>、</1>{#2}{1}",
-    " Repellent: MAX ({timer})": " 驅避劑：<1>MAX</1><2>（</2>{timer}<3>）</3>"
+    " Repellent: MAX ({timer})": " 驅避劑：<1>MAX</1><2>（</2>{timer}<3>）</3>",
+    " {0} {powder} {foraging.perk}: {1}": " {0} {powder}{foraging.perk}：{1}",
+    " {mob} Slayer: {0}": " {mob}殺手：{0}",
+    "Profile: yrrebwartS": "檔案：<1>莓草</1>"
   }
 }

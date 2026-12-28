@@ -30,8 +30,8 @@
 
   "_comment_dye_names_literal": "開著時，任何詞彙群組的名稱後面如果緊接一個空格再接 Dye、Dyed 或 Dyes（大寫 D、完整的字），就是染料名，不認成任何群組，在 key 裡照原文寫（✿ Mythological Dyed 是 {#} Mythological Dyed，不是 {mob_type} Dyed）。只管算 key：template-first 照舊可以用表裡既有的範本（{#} {profile} Dyed）。關掉就回到改之前的 key（逐位元組相同）。",
   "dye_names_literal": true,
-  "_comment_place_icons": "Hypixel 會在地名前面加一個地標圖示（私用區 U+E067）和一個空格，表裡沒寫圖示的句子就對不上。列在這裡的圖示：全部都查不到時，template-first 的詞彙空格（{island}、{area}、{npc}…）可以把「圖示＋一個空格＋名稱」整段填進去，圖示照樣畫在名稱前面。key 不變，寫了 {#} 的條目照舊優先。名稱在表裡寫成一般文字的句子不適用。清空就停用。docs/specs/2026-12-26-place-icon.md。",
-  "place_icons": ["\uE067"],
+  "_comment_place_icons": "Hypixel 會在地名前面加一個地標圖示（私用區 U+E067；隙界的地名用 U+E020，它也是隙餘時間的圖示，那個照舊算進 {stats}）和一個空格，表裡沒寫圖示的句子就對不上。列在這裡的圖示：全部都查不到時，template-first 的詞彙空格（{island}、{area}、{npc}…）可以把「圖示＋一個空格＋名稱」整段填進去，圖示照樣畫在名稱前面。key 不變，寫了 {#} 的條目照舊優先。名稱在表裡寫成一般文字的句子不適用。清空就停用。docs/specs/2026-12-26-place-icon.md。",
+  "place_icons": ["\uE067", "\uE020"],
   "_comment_place_icon_in_key": "開著時，算 key 就把 place_icons 的圖示和一個空格併進後面那個詞彙的佔位符：Purchased from Odawa in the <地標> Crystal Hollows. 是 Purchased from {npc} in the {island}.，不是 … in the {#} {island}.。先決定哪個群組贏，再往前延伸；{item}、{ui.title} 不併。後面不是認得的詞彙、隔了兩個空格、圖示在行尾，照舊是 {#}。畫面上圖示照原文畫在名稱前面，{area:鐵匠} 這種寫法只換名稱。raw key 和 pre-phase-4 的舊 key 不受影響；寫了 {#} 的舊條目在說明框裡靠 template-first 仍然對得上。關掉（或 place_icons 清空）就回到改之前的 key（逐位元組相同）。docs/specs/2026-12-28-place-icon-in-key.md。",
   "place_icon_in_key": true,
 
