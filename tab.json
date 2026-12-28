@@ -23,7 +23,7 @@
     " SB Level§f: {0}{1}{2} {3}{4}{5}§b XP": " SB 等級§f：{0}{1}{2} {3}{4}{5}§b XP",
     " Bank: {0} {1} {2}": " 銀行：{0} {1} {2}",
     " Interest: {0}§e Hours§6 ({1}§6)": " 利息：{0}§e 小時§6 ({1}§6)",
-    " Fairy Souls: {0}{1}{2}": " 仙女靈魂：{0}{1}{2}",
+    " Fairy Souls: {0}{1}{2}": " 仙女之魂：{0}{1}{2}",
     " {weather}§f: in {timer} {#}": " {weather}§f：在 {timer}後開始 {#}",
     " {weather}§f: for {timer} {#}": " {weather}§f：將持續 {timer} {#}",
 

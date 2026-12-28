@@ -18,8 +18,8 @@
     "Armor": {
       "Armor Bonus": {
         "The more {stats} you have, the more crops you will drop.": "你的 {stats} 越高，作物的掉落量也越高。",
-        "This item is Undead {#}!": "此為亡靈道具 {#}！",
-        "This item is Arachnal {0}!": "此為蜘蛛道具 {0}！",
+        "This item is Undead {#}!": "此為亡靈物品 {#}！",
+        "This item is Arachnal {0}!": "此為蜘蛛物品 {0}！",
 
         "Grants immunity to de-buffs while equipped.": "穿著時獲得免疫負面效果的能力。",
         "Lay eggs when you sneak! Has a cooldown of {0} seconds. Also reduces fall damage by {1}.": "當你潛行時會生蛋！不過有 {0} 秒冷卻。同時將你的摔落傷害減少 {1}。",
@@ -439,7 +439,7 @@
       "§8§oA rare type of mushroom native to the {island}.": "一株在{island}土生土長的稀有蘑菇。"
     },
     "Power Stone": {
-      "§7Combine §ax{0} §7of this item at the {area} §7in the §bHub §7to unlock the {power} power.": "前往<2>大廳</2>的{area}將該道具 <1>x</1>{0} 進行綁定，即可解鎖{power}能量。",
+      "§7Combine §ax{0} §7of this item at the {area} §7in the §bHub §7to unlock the {power} power.": "前往<2>大廳</2>的{area}將該物品 <1>x</1>{0} 進行綁定，即可解鎖{power}能量。",
       "§7At {0}§6 Accessory Power§7:": "當擁有 {0} <1>飾品能量</1>時："
     },
     "Minions": {
@@ -458,7 +458,7 @@
 
       "You can insert a Minion Skin here to change the appearance of your minion.": "你可以在這裡嵌入工人造型以改變工人的外觀。",
       "Your minion looks fabulous!": "你的工人看起來超讚！",
-      "Increase the speed of your minion by adding minion fuel items here.": "在這裡添加工人燃料道具以提升工人的工作速度。",
+      "Increase the speed of your minion by adding minion fuel items here.": "在這裡添加工人燃料物品以提升工人的工作速度。",
       "§eNote: §7Permanent fuel can be taken out. Perishable fuel will refunded.": "§e小提醒：§7永久性燃料可以直接取出，消耗型燃料則是返還未消耗的部分。",
       "Add a {item} or {item2} here to make your minion automatically sell generated items after its inventory is full.": "在這裡安裝一個{item}或{item2}，使你的工人在儲存空間已滿後自動將產出的物品售出。",
       "You can improve your minion by adding a minion upgrade item here.": "你可以在這裡安裝工人升級以提升你的工人能力。"
@@ -468,22 +468,22 @@
       "Increases the speed of your minion by {0}. Unlimited Duration!": "將工人的工作速度提升 {0}。持續時間無限！"
     },
     "Minion Shipping": {
-      "This item can be placed inside any minion. Automatically sells generated items when the minion has no space. Items are sold for {0} of their selling price.": "此道具可以安裝在工人中。當工人沒有儲存空間時，自動將產出的物品售出。此管道售出的物品只會獲得其原價 {0} 的遊戲幣。",
+      "This item can be placed inside any minion. Automatically sells generated items when the minion has no space. Items are sold for {0} of their selling price.": "此物品可以安裝在工人中。當工人沒有儲存空間時，自動將產出的物品售出。此管道售出的物品只會獲得其原價 {0} 的遊戲幣。",
       "Items Sold: {0}": "物品售出量：{0}",
       "Held Coins: {0}": "持有遊戲幣：{0}"
     },
     "Minion Upgrades": {
-      "This item can be also used as a minion upgrade to allow gravel minions to always receive flint.": "此道具也可作為工人升級，使礫石工人的產出必定為燧石。",
-      "This item can be used as a minion upgrade. This will automatically smelt materials that a minion produces.": "此道具可作為工人升級。自動熔煉工人產出的物資。",
-      "This item can be used as a minion upgrade. This will automatically turn materials that a minion produces into their block form.": "此道具可作為工人升級。當工人存儲內的資源足夠時，自動將物資壓縮成其方塊版本。",
-      "This item can be used as a minion upgrade. This will automatically turn materials that a minion produces into their enchanted form when there are enough resources in the minion's storage.": "此道具可作為工人升級。當工人儲存內的資源足夠時，自動將物資壓縮成其附魔版本。",
-      "This item can be used as a minion upgrade.": "此道具可作為工人升級。",
+      "This item can be also used as a minion upgrade to allow gravel minions to always receive flint.": "此物品也可作為工人升級，使礫石工人的產出必定為燧石。",
+      "This item can be used as a minion upgrade. This will automatically smelt materials that a minion produces.": "此物品可作為工人升級。自動熔煉工人產出的物資。",
+      "This item can be used as a minion upgrade. This will automatically turn materials that a minion produces into their block form.": "此物品可作為工人升級。當工人存儲內的資源足夠時，自動將物資壓縮成其方塊版本。",
+      "This item can be used as a minion upgrade. This will automatically turn materials that a minion produces into their enchanted form when there are enough resources in the minion's storage.": "此物品可作為工人升級。當工人儲存內的資源足夠時，自動將物資壓縮成其附魔版本。",
+      "This item can be used as a minion upgrade.": "此物品可作為工人升級。",
       "Automatically smelts materials produced by minions before compacting them into their enchanted form.": "自動熔煉工人產出的物資，並在資源足夠時，自動壓縮成其附魔版本。",
-      "This item can be used as a minion upgrade. Increases the effective radius of the minion by {0} extra block.": "此道具可作為工人升級。將工人的工作範圍半徑額外擴張 {0} 格。",
-      "This item can be used as a minion upgrade. Prevents your minions from getting distracted by flies.": "此道具可作為工人升級。避免你的工人受到蒼蠅干擾。",
+      "This item can be used as a minion upgrade. Increases the effective radius of the minion by {0} extra block.": "此物品可作為工人升級。將工人的工作範圍半徑額外擴張 {0} 格。",
+      "This item can be used as a minion upgrade. Prevents your minions from getting distracted by flies.": "此物品可作為工人升級。避免你的工人受到蒼蠅干擾。",
       "Increases the speed of your minion by {0}.": "將工人的工作速度提升 {0}。",
-      "This item can be used as a minion upgrade. Place it in any minion and it will occasionally generate Diamonds!": "此道具可作為工人升級。安裝在任意工人中，使該工人能偶爾產出鑽石。",
-      "This item can be used as a minion upgrade. Place it in any mob spawning minion and it will turn nearby mobs into their §5corrupted §7forms.": "此道具可作為工人升級。安裝在任意生怪型工人中，使該工人將附近的生物轉化為<1>腐化</1>型態。"
+      "This item can be used as a minion upgrade. Place it in any minion and it will occasionally generate Diamonds!": "此物品可作為工人升級。安裝在任意工人中，使該工人能偶爾產出鑽石。",
+      "This item can be used as a minion upgrade. Place it in any mob spawning minion and it will turn nearby mobs into their §5corrupted §7forms.": "此物品可作為工人升級。安裝在任意生怪型工人中，使該工人將附近的生物轉化為<1>腐化</1>型態。"
     },
     "Minion Storage": {
       "Place this chest next to a minion and the minion will store items inside once its storage is full!": "將此箱子放置在空人旁，當工人儲存空間已滿後會將物品儲存至該箱子！",
@@ -707,7 +707,7 @@
         "{#} §a§lTIP!": "{#} 小提示！",
         "Uses: {0}{1}{2}": "次數：{0}{1}{2}",
 
-        "This item can be reforged!": "該道具可以進行重鑄！",
+        "This item can be reforged!": "該物品可以進行重鑄！",
         "Combinable in Anvil": "可在鐵砧合成",
         "Consumed on use": "使用後會被消耗",
         "Consumes on Cast": "使用後會被消耗",
@@ -754,7 +754,7 @@
         "Brewing Ingredient": "釀造素材",
         "Basic Brew": "基礎特調",
         "Collection Item": "收藏類資源",
-        "Quest Item": "任務道具",
+        "Quest Item": "任務物品",
         "Reforge Stone": "鍛造石",
         "Farming Tool": "農耕工具",
         "Hunting Tool": "狩獵工具",
@@ -796,7 +796,7 @@
         "Boss Collections Unlocked: {0}": "頭目收藏已解鎖：{0}",
         "Boss Collections Maxed Out: {0}": "頭目收藏全解鎖進度：{0}",
 
-        "Through your adventure, you will unlock recipes for all kinds of special items! You can view how to craft these items here.": "在冒險的旅途中，你將解鎖各種稀奇古怪的道具！你可以在此查看它們的合成方法。",
+        "Through your adventure, you will unlock recipes for all kinds of special items! You can view how to craft these items here.": "在冒險的旅途中，你將解鎖各種稀奇古怪的物品！你可以在此查看它們的合成方法。",
         "Recipes Unlocked: {0}": "配方解鎖進度：{0}",
 
         "Your SkyBlock Level: [{0}]": "你的 SkyBlock 等級：<1>[</1>{0}<2>]</2>",
@@ -805,7 +805,7 @@
 
         "§7Each island has its own series of §bChapters §7for you to complete!": "每座島嶼都有自己一系列的<1>篇章</1>等待你去完成！",
         "§7Complete tasks within a Chapter to earn small §6rewards§7, or complete entire Chapters to earn big ones!": "完成篇章中的任務來獲得一些小<1>獎勵</1>，或是完成整個篇章獲得一個大獎勵！",
-        "§7Some islands also have §aQuests §7for you to complete! Some items can only be obtained through Quests.": "有些島嶼也有<1>任務</1>等著你去完成！而且有些道具只能透過任務獲取。",
+        "§7Some islands also have §aQuests §7for you to complete! Some items can only be obtained through Quests.": "有些島嶼也有<1>任務</1>等著你去完成！而且有些物品只能透過任務獲取。",
 
         "View the SkyBlock Calendar, upcoming events, and event rewards!": "查看 SkyBlock 月曆、即將到來的活動還有活動獎勵！",
         "Date: {0}st {month} {1}": "日期：{1}§a年 {month.calendar} {0}§a日",
@@ -864,7 +864,7 @@
 
         "View and edit your SkyBlock settings.": "查看並編輯你的 SkyBlock 設定。",
 
-        "§7Obtain the §dCookie Buff §7from Booster Cookies in the hub's Community Shop.": "§7食用大廳島嶼社區商店的加成者餅乾獲得§d餅乾加成§7。",
+        "§7Obtain the §dCookie Buff §7from Booster Cookies in the hub's Community Shop.": "§7食用大廳島嶼社區商店的加成者餅乾獲得§d餅乾增益§7。",
         "§7Status: §cNot active!": "§7狀態：§c未食用！",
         "Duration: {timer}": "持續時間：{timer}",
         "Bits Available: {0}": "可賺取湛藍幣餘額：{0}"
@@ -943,8 +943,8 @@
         "Increases your melee hit range.": "增加你的近戰攻擊距離。",
         "Your swing range isn't modified.": "你的揮擊範圍沒有任何變動。",
         "Your swing range is increased to {0} blocks.": "你的揮擊範圍提升至 {0} 格。",
-        "{stats} increases the damage of your magical items and your mana pool.": "{stats}會提升你魔法道具造成的傷害以及你的魔力池。",
-        "{stats} increases the damage applied by certain spells and item abilities.": "{stats}會提升某些法術及道具技能的傷害。",
+        "{stats} increases the damage of your magical items and your mana pool.": "{stats}會提升你魔法物品造成的傷害以及你的魔力池。",
+        "{stats} increases the damage applied by certain spells and item abilities.": "{stats}會提升某些法術及物品技能的傷害。",
         "{stats} increases the amount of health that you naturally regenerate over time.": "{stats}會提升你自然回血的恢復量。",
         "{stats} is a resource, similar to Mana, but for healing abilities.": "{stats}是資源數值的一種，類似魔力，不過用於治癒類技能。",
         "You will regenerate {0}{stats} per second.": "你每秒會回復 {0}{stats}。",
@@ -1026,7 +1026,7 @@
           "Visit your local pond to fish and earn Fishing EXP!": "前往附近的水池釣魚獲取釣魚經驗值！",
           "Dive into deep caves and find rare ores and valuable materials to earn Mining EXP!": "走進深邃的洞窟尋找稀有礦物以及貴重素材獲取挖掘經驗值！",
           "Cut trees and forage for other plants to earn Foraging EXP!": "砍下樹木以及採摘其他植物獲取伐木經驗值！",
-          "Enchant items to earn Enchanting EXP!": "幫道具附魔獲取附魔經驗值！",
+          "Enchant items to earn Enchanting EXP!": "幫物品附魔獲取附魔經驗值！",
           "Brew potions to earn Alchemy EXP!": "釀造藥水獲取釀造經驗值！",
           "Craft items to earn Carpentry EXP!": "合成物品獲取木工經驗值",
           "Slay bosses and runic mobs, and fuse runes to earn Runecrafting EXP!": "擊殺頭目與符文怪物，還有融合符文獲取符文工藝經驗值！",
@@ -1239,7 +1239,7 @@
             "{0} Forge Slot": "{0} 冶煉欄位",
             "Access to the Forge": "開放使用冶煉廠",
             "Access to the {island}": "開放前往{island}",
-            "§8+§6New Forgeable Items": "<1>+</1>新的可冶煉道具",
+            "§8+§6New Forgeable Items": "<1>+</1>新的可冶煉物品",
             "§8+§aMining Helix Emblem §7§lᛝ": "<1>+</1>挖掘螺旋徽章 <2>ᛝ</2>",
             "§8+§aGolden Mining Helix Emblem §6§lᛝ": "<1>+</1>黃金挖掘螺旋徽章 <2>ᛝ</2>",
             "§8+§aDiamond Mining Helix Emblem §b§lᛝ": "<1>+</1>鑽石挖掘螺旋徽章 <2>ᛝ</2>",
@@ -1374,7 +1374,7 @@
             "{0} Reduce Pickaxe Ability cooldowns by {1}.": "{0} 挖掘技能冷卻時間 {1}。",
             "Grants {0}{stats} while in a {island}.": "當你位於{island}時，獲得 {0}{stats}。",
             "§7Increases your chances of finding a {island} containing a §dGemstone Crystal§7 by {0}.": "提升發現擁有<1>寶石水晶</1>的{island}的機率 {0}。",
-            "§7Gain a {0} chance to get {1} item when looting a §bFrozen Corpse§7.": "搜刮<1>冰凍屍體</1>時，{0} 機率額外發現 {1} 件道具。",
+            "§7Gain a {0} chance to get {1} item when looting a §bFrozen Corpse§7.": "搜刮<1>冰凍屍體</1>時，{0} 機率額外發現 {1} 件物品。",
             "§7Gain a {0} chance to spawn {1} §bFrozen Corpse §7when entering a {island} you summoned.": "§7當你進入你生成的{island}時，{0} 機率額外生成 {1} 具§b冰凍屍體§7。",
             "§7Increases your chances of finding a {island} containing a §f{item}§7 by {0}.": "提升發現擁有{item}的{island}的機率 {0}。"
           },
@@ -1524,7 +1524,7 @@
             "Sword": "劍",
 
             "§7- §bEnchanting Level {0}": "<1>-</1> 附魔等級 {0}",
-            "You can only have {0} Ultimate Enchantment on an item!": "一件道具同時只能擁有 {0} 個終極附魔！",
+            "You can only have {0} Ultimate Enchantment on an item!": "一件物品同時只能擁有 {0} 個終極附魔！",
             "Requirements:": "需求：",
             "Conflicts:": "衝突：",
             "- {enchantment}": "- {enchantment}",
@@ -1593,7 +1593,7 @@
 
           "Effect Describe": {
             "Ultimate": {
-              "Reduces the ability mana cost of this item by {0}.": "將此道具的技能魔力消耗減少 {0}。",
+              "Reduces the ability mana cost of this item by {0}.": "將此物品的技能魔力消耗減少 {0}。",
               "Saves {0} of your coins on death. Additionally, enemies drop {1} coins when killed.": "死亡時保留 {0} 遊戲幣。此外，你擊殺怪物將額外掉落 {1} 遊戲幣。",
               "§7Increases all §bFishing Stats and {stats} by {0} per fishing bobber within {1}§a blocks§7, up to {2} bobbers.": "§7在 {1}§a 格§7內，每有一個浮標將使你所有§b釣魚屬性§7以及 {stats} 提升 {0}，上限 {2} 個浮標。",
               "Removes all other enchants but increases your damage by {0}.": "移除其餘所有附魔但提升 {0} 傷害。",
@@ -2022,7 +2022,7 @@
           "{0} §aAccessory Bag §7Slots": "{0} §a飾品袋 §7欄位",
           "Time Pocket": "時空口袋",
           "{0} §aForaging §7Level Cap": "{0} §a伐木§7等級上限",
-          "§7Access to {0}§abank §8(Requires Cookie Buff)": "§7開放使用 {0}§abank §8（需要餅乾加成）",
+          "§7Access to {0}§abank §8(Requires Cookie Buff)": "§7開放使用 {0}§abank §8（需要餅乾增益）",
 
           "To {collections_res} Collection": "至 {collections_res}收藏",
           "To {collections_res} {roman} Rewards": "至 {collections_res} {roman} 獎勵",
@@ -2288,7 +2288,7 @@
 
       "Storage": {
         "Store global items you can access anywhere in your ender chest.": "你可以將任何物品存在終界箱並在任何時候拿出他們。",
-        "Place backpack items in these slots to use them as additional storage that can be accessed anywhere.": "將隨身背包道具安裝在這些欄位上，將其作為額外的儲存空間並且可以隨時隨地使用。",
+        "Place backpack items in these slots to use them as additional storage that can be accessed anywhere.": "將隨身背包物品安裝在這些欄位上，將其作為額外的儲存空間並且可以隨時隨地使用。",
         "This backpack has {0} slots.": "此隨身背包有 {0} 格收納空間。",
         "Store all of your Farming and Hunting Tools in one convenient place.": "將你所有的農耕及狩獵工具收納進這方便的空間。"
       },
@@ -2336,7 +2336,7 @@
           "§7Increasing your §aRedstone Collection§7.": "提升你的<1>紅石收藏</1>。",
           "§7Purchasing slots for §6Coins §7from §6Jacobus §7in the §cCombat Settlement §7in the §bHub§7.": "§7在§b大廳§7的§c戰鬥聚落§7透過§6遊戲幣§7向§6賈克布斯§7購買欄位。",
           "§7Unlocking slots from §dElizabeth §7in the §bCommunity Center §7in the §bHub§7.": "§7在§b大廳§7的§b社區中心§7透過§d伊莉莎白§7解鎖欄位。",
-          "§7Upgrade your §aTime Pocket §7to store more items §evulnerable to the passage of time§7.": "升級你的<1>時空口袋</1>，使它能容納更多<2>容易受時光流逝影響</2>的道具。",
+          "§7Upgrade your §aTime Pocket §7to store more items §evulnerable to the passage of time§7.": "升級你的<1>時空口袋</1>，使它能容納更多<2>容易受時光流逝影響</2>的物品。",
           "Your Time Pocket is at its maximum size!": "你的時空口袋容量已達到上限！"
         }
       },
@@ -2484,7 +2484,7 @@
             "Free-range Eggs": "放養鮮蛋"
           },
           "Mithril Golem": {
-            "Mithril Affinity": "祕銀親和",
+            "Mithril Affinity": "秘銀親和",
             "Subterranean Battler": "地底戰士",
             "The Smell Of Powder": "粉塵的氣味",
             "Refined Senses": "敏銳感官"
@@ -2557,10 +2557,10 @@
             "Enderian": "終界之軀",
             "Teleport Savvy": "傳送精通",
             "Zealot Madness": "狂熱者瘋狂",
-            "Enderman Slayer": "終界使者獵人"
+            "Enderman Slayer": "終界使者殺手"
           },
           "Ghoul": {
-            "Undead Slayer": "不死族獵人",
+            "Undead Slayer": "不死族殺手",
             "Army of the Dead": "亡者大軍",
             "Reaper Soul": "死神之魂"
           },
@@ -2593,7 +2593,7 @@
           "Hound": {
             "Scavenger": "拾荒",
             "Finder": "尋覓者",
-            "Pack Slayer": "狼群獵人"
+            "Pack Slayer": "狼群殺手"
           },
           "Jerry": {
             "Jerry": "傑瑞"
@@ -2675,7 +2675,7 @@
           "Tarantula": {
             "Webbed Cells": "蛛網牢籠",
             "Eight Legs": "八足",
-            "Arachnid Slayer": "蛛形獵人",
+            "Arachnid Slayer": "蛛形殺手",
             "Web Battlefield": "蛛網戰場"
           },
           "Tiger": {
@@ -3458,9 +3458,9 @@
         "{stats} Sounds": "{stats}音效",
         "Hear the sound effect when {stats} procs.": "當{stats}觸發時撥放特定音效。",
 
-        "Tweak chat feedback messages you get from certain items.": "調整你透過某些道具收到的聊天室訊息。",
+        "Tweak chat feedback messages you get from certain items.": "調整你透過某些物品收到的聊天室訊息。",
         "Ability Chat": "技能訊息",
-        "View the message from ability damage dealt (certain items only).": "查看技能造成的傷害訊息（僅限部分道具）",
+        "View the message from ability damage dealt (certain items only).": "查看技能造成的傷害訊息（僅限部分物品）",
         "Ability Cooldown Chat": "技能冷卻訊息",
         "View the message from ability cooldowns.": "查看技能冷卻訊息。",
         "{stats} Chat": "{stats}觸發訊息",
@@ -3505,7 +3505,7 @@
         "§7Sell items directly to the trades and cookie menu": "可在交易或餅乾介面直接販賣物品",
         "§7AFK §aimmunity §7on your island and garden": "允許在個人島嶼或花園上",
         "§7Toggle specific §dpotion effects": "切換特定的<1>藥水效果</1>",
-        "§7Link your items in chat using {command}": "透過 {command} 在聊天室展示你的道具",
+        "§7Link your items in chat using {command}": "透過 {command} 在聊天室展示你的物品",
         "§7Insta-sell your Material stash to the {npc}": "可以將暫存的素材立即售出至{npc}",
         "§7Increases §6Chocolate Factory §7production by {0}": "將<1>巧克力工廠</1>的產出提升 {0}",
         "§7Allows consuming §9Mixins §7directly from your inventory": "允許你直接喝掉物品欄中的<1>調飲</1>",
@@ -3582,7 +3582,7 @@
           "§eSuperior Dragons §7are {0} more likely to spawn": "菁英巨龍<1>的出線機率提升</1> {0}",
           "§6Trophy Fish §7are {0} §7more likely to be §6§lGOLD §r§7or §b§lDIAMOND": "獎盃魚<1>為</1><3>黃金</3><2>或</2><5>鑽石</5><4>的機率提升</4> {0}",
           "§2Trophy Frogs §7are {0} §7more likely to be §6§lGOLD §r§7or §b§lDIAMOND": "獎盃蛙<1>為</1><3>黃金</3><1>或</1><5>鑽石</5><1>的機率提升</1> {0}",
-          "Gain a {0} chance to catch {1} pieces of §2Junk §7at once!": "有 {0} 的機率一次釣上 {1} 件<1>廢品</1>！",
+          "Gain a {0} chance to catch {1} pieces of §2Junk §7at once!": "有 {0} 的機率一次釣上 {1} 件<1>垃圾</1>！",
 
           "Configure which §bweather you want {npc} to notify you about.": "管理你想要{npc}通知你的天氣。",
           "Requires {npc} Abiphone Contact.": "需要擁有{npc}的 Abiphone 聯絡方式",
