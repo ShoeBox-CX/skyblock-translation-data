@@ -3,7 +3,6 @@
   "scoreboard": {
     "TIME SLICED!": "「時間切片！」",
     "Waiting on party leader!": "正在等待隊長！",
-    "PROTOTYPE": "原型",
     "Server closing: {0}:{1} m{2}": "§c伺服器即將關閉：{0}§c:{1} §8m{2}",
     "Craft a workbench": "製作一個工作台",
     "   Plot - {0} {#} x{1}": "   地塊 <1>-</1> {0} {#} <2>x</2>{1}",
