@@ -60,7 +60,7 @@
         "§7Grants the wearer permanent §aNight Vision§7 while worn.": "穿戴者在穿著時獲得永久<1>夜視</1>效果。",
         "Farming {collections_res}, Carrots, and Potatoes has a {0} chance of dropping a {resource}. Inside the Greenhouse gives a {1} chance to drop one from any crop grown inside. Grants {2}{stats}.": "收割{collections_res}、胡蘿蔔或馬鈴薯時，有 {0} 機率掉落一個{resource}。採集溫室中的作物則是有 {1} 機率掉落一個。獲得 {2}{stats}。",
         "§7While sneaking, you have permanent §bJump Boost {roman}§b.": "當你潛行時，獲得永久<1>跳躍加成</1> {roman}。",
-        "Increases {stats} by {0} and {stats2} by {1} for every {2} Emeralds in your collection. Max {3} each.": "你的綠寶石收藏每累計 {2} 顆，提升 {0} {stats} 和 {1} {stats2}。上限為每個數值 {3}。",
+        "Increases {stats} by {0} and {stats2} by {1} for every {2} Emeralds in your collection. Max {3} each.": "你的綠寶石收藏每累計 {2} 顆，提升 {0} {stats} 和 {1} {stats2}。上限為每個屬性 {3}。",
         "§7You are immune to {stats}.": "使你免疫{stats}。",
         "§7Damages mobs in a {0} block range for {1} base damage + {2} of their max {stats} every second and applies §bSlowness {roman} §7for {3} seconds.": "每秒對 {0} 格範圍內的怪物造成 {1} + 怪物最大 {stats} {2} 的傷害，並對牠們施加<1>緩速</1> {roman} 持續 {3} 秒。",
         "Damages mobs within {0} blocks for {1} of their max {stats} per second.": "每秒對 {0} 格範圍內的怪物造成其最大 {stats} {1} 的傷害。",
@@ -197,7 +197,7 @@
       "{0} chance not to consume bait.": "{0} 機率不消耗魚餌。",
       "Take {0} less damage from Sea Creatures.": "海怪對你造成的傷害減少 {0}。",
       "Pet Exp Boost: {0}": "寵物經驗加成：{0}",
-      "Gains stats based on how many {mob_type} mobs and Minos followers you've slain.": "依據你擊殺的 {mob_type} 以及米諾斯追隨者數量提升數值。",
+      "Gains stats based on how many {mob_type} mobs and Minos followers you've slain.": "依據你擊殺的 {mob_type} 以及米諾斯追隨者數量提升屬性。",
       "Gain {0} more Dungeons class experience.": "額外獲得 {0} 地下城職業經驗加成。",
       "Gain {0}{stats} while burning.": "燃燒狀態下獲得 {0}{stats}。",
       "Trial of Fire {roman}": "營火試煉 {roman}",
@@ -577,7 +577,7 @@
       "§7Reel in creatures caught by the Lasso each time their §9stamina §7depletes.": "當套住的生物<1>體力</1>見底時，進行拉繩的動作。",
       "{mob_type} lose stamina {0} faster.": "{mob_type} 損失體力的速度加快 {0}。",
       "§7Grants {0}{stats} on §2Forest Shards §7caught with this Lasso.": "使用該套索捕捉<1>森林殘片</1>時獲得 {0}{stats}。",
-      "This weapon lets you absorb {0} of the basic combat stats of any weapon.": "此武器能合併任何武器 {0} 的戰鬥數值至自身。",
+      "This weapon lets you absorb {0} of the basic combat stats of any weapon.": "此武器能合併任何武器 {0} 的戰鬥屬性至自身。",
       "Each strike of this weapon has its damage capped at {0} of the enemy's max {stats}. This weapon cannot cause a fatal blow.": "該武器的每下攻擊最多造成敵人最大{stats}的 {0}。且不會造成致死攻擊。",
 
       "Charge your jump by sneaking. The longer you sneak, the higher you will jump!": "潛行為你的跳躍蓄力。蹲得越久，跳得越高！"
@@ -784,7 +784,7 @@
       "Skyblock Menu": {
         "View all of your SkyBlock progress, including your Skills, Collections, Recipes, and more!": "查看你所有的 SkyBlock 進度，包含你的技能、收藏、配方以及更多內容！",
 
-        "View your equipment, stats, achievements, and more!": "查看你的裝備、數值、成就以及更多資訊！",
+        "View your equipment, stats, achievements, and more!": "查看你的裝備、屬性、成就以及更多資訊！",
         "and more...": "還有更多...",
 
         "View your Skill progression and rewards.": "查看你的技能進度與獎勵。",
@@ -871,15 +871,15 @@
       },
 
       "Stats Menu": {
-        "Stats that influence how much damage you take and deal when in combat.": "影響你在戰鬥中能造成或承受多少傷害的數值。",
-        "Stats that influence what you can break, how quickly you can break it, and how many drops you receive when mining.": "影響你在挖掘時，能挖掘甚麼礦、破壞的速度快慢以及掉落物多寡的數值。",
-        "Stats that influence how many drops you receive and how many pests spawn when farming.": "影響你在農耕時，作物的額外獲得量以及害蟲生成量的數值。",
-        "Stat that includes how many drops you receive when foraging.": "影響你在伐木時的木頭掉落量的數值。",
-        "Stats that influence what you catch and how quickly you catch it while fishing.": "影響你在釣魚時能釣上的漁獲以及你能多快釣上它的數值。",
-        "Stats that augment various aspects of your gameplay.": "能增強各種遊戲玩法的數值。",
-        "Stats that influence how quickly you hunt mobs and how many shards you get for doing so.": "影響你在狩獵時抓捕怪物的速度以及能獲得多少殘片的數值。",
-        "§7Stats that influence how much §3Skill XP §7you gain.": "§7影響你各項§3技能經驗§7獲取量的數值。",
-        "An eerie selection of occult stats unique to this island.": "僅在這個世界存在，一連串令人毛骨悚然的神祕數值。",
+        "Stats that influence how much damage you take and deal when in combat.": "影響你在戰鬥中能造成或承受多少傷害的屬性。",
+        "Stats that influence what you can break, how quickly you can break it, and how many drops you receive when mining.": "影響你在挖掘時，能挖掘甚麼礦、破壞的速度快慢以及掉落物多寡的屬性。",
+        "Stats that influence how many drops you receive and how many pests spawn when farming.": "影響你在農耕時，作物的額外獲得量以及害蟲生成量的屬性。",
+        "Stat that includes how many drops you receive when foraging.": "影響你在伐木時的木頭掉落量的屬性。",
+        "Stats that influence what you catch and how quickly you catch it while fishing.": "影響你在釣魚時能釣上的漁獲以及你能多快釣上它的屬性。",
+        "Stats that augment various aspects of your gameplay.": "能增強各種遊戲玩法的屬性。",
+        "Stats that influence how quickly you hunt mobs and how many shards you get for doing so.": "影響你在狩獵時抓捕怪物的速度以及能獲得多少殘片的屬性。",
+        "§7Stats that influence how much §3Skill XP §7you gain.": "§7影響你各項§3技能經驗§7獲取量的屬性。",
+        "An eerie selection of occult stats unique to this island.": "僅在這個世界存在，一連串令人毛骨悚然的神祕屬性。",
 
         "View and manage all of your active potion effects.": "查看並調整你當前擁有的所有藥水效果。",
         "Drink Potions or splash them on the ground to buff yourself!": "喝下或使用噴濺藥水給予自己加成！",
@@ -890,13 +890,13 @@
         "§7Unlocked: {0}{1}{2} §8({3}§8)": "已解鎖：{0}{1}{2} <1>(</1>{3}<2>)</2>",
         "§7Points: {0}{1}{2} §8({3}§8)": "點數：{0}{1}{2} <1>(</1>{3}<2>)</2>",
 
-        "§7Toggle whether you want to see §aALL §7SkyBlock statistics, or just the ones you have.": "切換查看<1>全部</1> SkyBlock 數值，或僅顯示你擁有的。",
-        "§7Show all stats: §aYes": "顯示所有數值：<1>是</1>",
-        "§7Show all stats: §cNope": "顯示所有數值：<1>否</1>",
+        "§7Toggle whether you want to see §aALL §7SkyBlock statistics, or just the ones you have.": "切換查看<1>全部</1> SkyBlock 屬性，或僅顯示你擁有的。",
+        "§7Show all stats: §aYes": "顯示所有屬性：<1>是</1>",
+        "§7Show all stats: §cNope": "顯示所有屬性：<1>否</1>",
 
         "Flat: {0}{1}": "基礎數值：{0}{1}",
         "Additive: {0}": "加成：{0}",
-        "Stat Cap: {0}{stats}": "數值上限：{0}{stats}",
+        "Stat Cap: {0}{stats}": "屬性上限：{0}{stats}",
         "Damage Reduction: {0}": "傷害減免：{0}",
         "Effective Health: {0}{1}": "有效血量：{0}{1}",
         "Multiplicative: {0}": "倍率：{0}",
@@ -910,7 +910,7 @@
         "§7Regen interval: §aEvery {0} seconds": "回血間隔：<1>每</1> {0} <2>秒</2>",
         "Max Health: {0}{1}": "最大血量：{0}{1}",
         "Avg HP{0}s: {1}{2}": "平均每秒回血量：{1}{2}",
-        "You have none of this stat!": "你目前不俱備此數值！",
+        "You have none of this stat!": "你目前不俱備此屬性！",
         "Disabled by: {island}": "禁用原因：{island}",
         "§cDisabled by: {island} §7(Use the Public Islands or {island2})": "§c禁用原因：{island}§7（適用於公共島嶼或{island2}）",
         "§cDisabled by: §fNot Foraging Island §7(Hub, Garden, {island} or {island2})": "§c禁用原因：§f不在伐木型島嶼§7（適用於大廳、空中花園、{island}或{island2}）",
@@ -931,9 +931,9 @@
         "XP Multiplier: {0}": "經驗倍率：{0}",
 
 
-        "Your {stats} stat increases your maximum health.": "你的{stats}數值會提升你的最大血量。",
-        "Your {stats} stat reduces the damage that you take from enemies.": "你的{stats}數值會減少敵人對你造成的傷害。",
-        "Your {stats} stat reduces the true damage that you take from enemies.": "你的{stats}數值會減少敵人對你造成的真實傷害。",
+        "Your {stats} stat increases your maximum health.": "你的{stats}屬性會提升你的最大血量。",
+        "Your {stats} stat reduces the damage that you take from enemies.": "你的{stats}屬性會減少敵人對你造成的傷害。",
+        "Your {stats} stat reduces the true damage that you take from enemies.": "你的{stats}屬性會減少敵人對你造成的真實傷害。",
         "{stats} increases the damage you deal.": "{stats}提升你造成的傷害。",
         "Critical Chance is the percent chance that you land a Critical Hit when damaging an enemy.": "爆擊機率是決定你是否能對敵人造成爆擊的百分比機率。",
         "Critical Damage multiplies the damage that you deal when you land a Critical Hit.": "爆擊傷害是決定當你爆擊敵人造成的傷害倍率。",
@@ -980,7 +980,7 @@
         "§7Increases your chance to catch §6Trophies §7while fishing on the {island} and {island2}.": "§7提升當你在{island}和{island2}時，釣起§6獎盃漁獲§7的機率。",
         "§7Increases your chance to catch §6Treasure §7while fishing.": "提升你釣起的漁獲為<1>寶藏</1>的機率。",
 
-        "Your {stats} stat increases how fast you can walk.": "你的{stats}數值會提升你的移動速度。",
+        "Your {stats} stat increases how fast you can walk.": "你的{stats}屬性會提升你的移動速度。",
         "{stats} increases how many rare items you find.": "{stats}提升你發現稀有物品的機率。",
         "{stats} increases how many pets you find.": "{stats}提升你發現稀有寵物的機率。",
         "Heat Resistances increases the amount of time you can spend in hot environments.": "耐熱性可以使你在炎熱的環境停留更久。",
@@ -1077,12 +1077,12 @@
           "Potions that you brew have a {0}{1}{2} longer duration.": "你釀造的藥水其時效額外延長 {0}{1}{2}。",
           "Gain {0} extra pet exp.": "額外獲得 {0} 寵物經驗值。",
           "Gain {0}{1}{2} extra pet exp.": "額外獲得 {0}{1}{2} 寵物經驗值。",
-          "§7Your Dungeon Items' stats are increased by {0} while in §cThe Catacombs§7.": "§7當你在§c地下陵墓§7時，你的地下城物品數值提升 {0}。",
-          "§7Increases the base stats of your dungeon items and healing in dungeons by {0}{#}{1} while in §cThe Catacombs§7.": "§7在§c地下陵墓§7時，將你的地下城物品數值及回血量提升 {0}{#}{1}。",
+          "§7Your Dungeon Items' stats are increased by {0} while in §cThe Catacombs§7.": "§7當你在§c地下陵墓§7時，你的地下城物品屬性提升 {0}。",
+          "§7Increases the base stats of your dungeon items and healing in dungeons by {0}{#}{1} while in §cThe Catacombs§7.": "§7在§c地下陵墓§7時，將你的地下城物品屬性及回血量提升 {0}{#}{1}。",
           "Complete this dungeon to demonstrate your mastery, earning experience and unlocking new rewards!": "通關這地下城以證明你的精通程度、獲得經驗值與解鎖新獎勵！",
           "Progress to Mastery {0}: {1}": "精通 {0} 進度：{1}",
           "Current Mastery Reward:": "當前精通獎勵：",
-          "Levels above {0} are cosmetic and do not provide any bonus stats.": "等級 {0} 後的等級僅為裝飾用途，不會提供任何數值加成。",
+          "Levels above {0} are cosmetic and do not provide any bonus stats.": "等級 {0} 後的等級僅為裝飾用途，不會提供任何屬性加成。",
           "Collect Essence in Dungeons which can be used to upgrade gear and purchase perks and upgrades!": "收集地下城中的精華，它們能用來升級你的裝備或是購買能力與升級！",
 
           "Centers the menu around your current tier.": "將你當前的等級定位至介面中心。"
@@ -1127,7 +1127,7 @@
             "{0} coin gain": "{0} 遊戲幣掉落",
             "{0} chance for {1} XP orbs": "{0} 機率掉落 {1} 經驗球",
 
-            "Mob Stats:": "怪物數值：",
+            "Mob Stats:": "怪物屬性：",
             "Coins per Kill: {0}": "掉落遊戲幣：{0}",
             "Combat Exp: {0}": "戰鬥經驗值：{0}",
             "Farming Exp: {0}": "農耕經驗值：{0}",
@@ -1480,7 +1480,7 @@
             "You gain {0} {stats}.": "使你獲得 {0} {stats}。",
             "Tree Gifts grant {0} more loot.": "樹之餽贈的掉落物增加 {0}。",
             "Berries and Island Resources have a {0} chance to drop double resource.": "採集漿果以及島嶼資源時，有 {0} 機率獲得雙倍資源。",
-            "Gain {0} Combat Stats on {island}.": "在{island}時，戰鬥數值 {0}。",
+            "Gain {0} Combat Stats on {island}.": "在{island}時，戰鬥屬性 {0}。",
             "Your first {0} Tree Gifts of the day grant {1} more §eLoot §7and {2} extra §3Forest §7or {whisper}.": "你每天獲得的前 {0} 份樹之餽贈會給予 {1} 額外§e掉落物§7以及 {2} 額外§3森林§7或{whisper}。",
             "Gifts Remaining: {0}": "剩餘禮物：{0}",
             "You gain {0}{1} §3Whispers §7from the first type of log you cut on {island} every day.": "每天依據你在{island}砍伐的第一種木頭給予你 {0}{1} 對應的<1>呢喃</1>。",
@@ -1598,14 +1598,14 @@
               "§7Increases all §bFishing Stats and {stats} by {0} per fishing bobber within {1}§a blocks§7, up to {2} bobbers.": "§7在 {1}§a 格§7內，每有一個浮標將使你所有§b釣魚屬性§7以及 {stats} 提升 {0}，上限 {2} 個浮標。",
               "Removes all other enchants but increases your damage by {0}.": "移除其餘所有附魔但提升 {0} 傷害。",
               "Increases your damage by {0} per kill up to {1} kills within {timer}.": "在 {timer} 內，每一次擊殺將提升你的傷害 {0}，上限 {1} 殺。",
-              "§7Increases all §cCombat §7stats and {stats} by {0} per player within {1} blocks of you, up to {2} players.": "在 {1} 格內，每存在一名玩家會使你所有<1>戰鬥</1>數值以及 {stats} 提升 {0}，上限 {2} 名玩家。",
+              "§7Increases all §cCombat §7stats and {stats} by {0} per player within {1} blocks of you, up to {2} players.": "在 {1} 格內，每存在一名玩家會使你所有<1>戰鬥</1>屬性以及 {stats} 提升 {0}，上限 {2} 名玩家。",
               "Attacking increases your {stats} by {0} per hit, capped at {1} for {2} seconds after your last attack.": "你的每下攻擊會將你的 {stats} 提升 {0}，上限為 {1} 並在 {2} 秒內未進行任何攻擊後清除。",
               "Gain a {0} chance to instantly attract a fish.": "釣魚時有 {0} 的機率立刻吸引到一條魚。",
               "Grants {0} of the mana used to cast abilities as {1} for {timer}, up to {2}{3}.": "將你 {timer} 內施放技能消耗的魔力量的 {0} 轉化為 {1}，上限為 {2}{3}。",
               "Increases your damage by {0} for each enemy within {1} blocks. Maximum of {2} enemies.": "在 {1} 格內，每有一名敵人將使你的傷害提升 {0}，上限 {2} 名敵人。",
               "Gain {0} {stats} when hit while below {1}{stats2}.": "當你的血量低於 {1}{stats2} 時，受到攻擊時獲得 {0} {stats}。",
-              "Copies your active pet's stats.": "複製你當前寵物的數值。",
-              "Copies {0} of your active pet's stats.": "複製你當前寵物的數值的 {0}。",
+              "Copies your active pet's stats.": "複製你當前寵物的屬性。",
+              "Copies {0} of your active pet's stats.": "複製你當前寵物的屬性的 {0}。",
               "When breaking crops, there is a {0} chance to trigger {enchantment} for {timer} which grants:": "收割作物時，有 {0} 的機率觸發{enchantment}持續 {timer}，其賦予你：",
               "- Additional crop rolls": "- 額外的作物產出判定",
               "- {0}{stats}": "- {0}{stats}",
@@ -1695,7 +1695,7 @@
               "Grants {0} {stats} against projectiles.": "針對投射物傷害，獲得 {0}{stats}。",
               "Increases damage dealt by {0} for each percent of health your target has.": "目標生命值每擁有 1%，對其造成的傷害增加 {0}。",
               "Increases arrow knockback by {0} blocks.": "提升箭矢擊退距離 {0} 格。",
-              "Grants {0}{stats} on weekdays and {1}{#} of a random §3Wisdom§7 stat on weekends.": "平日獲得 {0}{stats}，假日則獲得隨機 {1}{#} §3智慧§7數值。",
+              "Grants {0}{stats} on weekdays and {1}{#} of a random §3Wisdom§7 stat on weekends.": "平日獲得 {0}{stats}，假日則獲得隨機 {1}{#} §3智慧§7屬性。",
               "Makes fish swim {0} faster towards your bobber.": "魚游向你浮標的速度提升 {0}。",
               "Causes sheep to drop a random wool color when sheared.": "剪羊毛時隨機獲得一個顏色羊毛。",
               "Grants an {0} chance to change the color of a sheep when shearing it.": "剪羊毛時有 {0} 的機率改變羊的顏色。",
@@ -1802,11 +1802,11 @@
           "Ghost Abilities": "幽靈技能",
           "Use this class in dungeons to level it up!": "在地下城中選擇此職業以提升等級！",
           "Use this class in a Dungeon to level it up!": "在地下城中選擇此職業以提升等級！",
-          "Increase your Healer Level to unlock Perks, statistic bonuses, and more!": "提升你的補師等級以解鎖能力、數值加成還有更多東西！",
-          "Increase your Mage Level to unlock Perks, statistic bonuses, and more!": "提升你的法師等級以解鎖能力、數值加成還有更多東西！",
-          "Increase your Berserk Level to unlock Perks, statistic bonuses, and more!": "提升你的狂戰士等級以解鎖能力、數值加成還有更多東西！",
-          "Increase your Archer Level to unlock Perks, statistic bonuses, and more!": "提升你的弓箭手等級以解鎖能力、數值加成還有更多東西！",
-          "Increase your Tank Level to unlock Perks, statistic bonuses, and more!": "提升你的坦克等級以解鎖能力、數值加成還有更多東西！",
+          "Increase your Healer Level to unlock Perks, statistic bonuses, and more!": "提升你的補師等級以解鎖能力、屬性加成還有更多東西！",
+          "Increase your Mage Level to unlock Perks, statistic bonuses, and more!": "提升你的法師等級以解鎖能力、屬性加成還有更多東西！",
+          "Increase your Berserk Level to unlock Perks, statistic bonuses, and more!": "提升你的狂戰士等級以解鎖能力、屬性加成還有更多東西！",
+          "Increase your Archer Level to unlock Perks, statistic bonuses, and more!": "提升你的弓箭手等級以解鎖能力、屬性加成還有更多東西！",
+          "Increase your Tank Level to unlock Perks, statistic bonuses, and more!": "提升你的坦克等級以解鎖能力、屬性加成還有更多東西！",
           "You have reached the max level for this Class!": "你已達到了該職業的最大等級！",
 
           "{0} Renew": "{0} 生生不息",
@@ -2257,7 +2257,7 @@
             "Perkpocalypse": "政見天啟",
             "§7Activates all perks of another mayor every {0} §7SkyBlock days ({timer}§7).": "§7每 {0} §7個 SkyBlock 日（{timer}§7）啟用另一位市長的所有政見。",
 
-            "Statspocalypse": "數值天啟",
+            "Statspocalypse": "屬性天啟",
             "§7Increases all §cCombat §7and Miscellaneous stats by {0}§7.": "使所有<1>戰鬥</1>與雜項屬性提升 {0}。",
 
             "Jerrypocalypse": "傑瑞天啟",
@@ -2904,7 +2904,7 @@
             "Convert every {0} {stats} you have above {1} into {2}{stats2}.": "當你的{stats}超過{1}時，每多出 {0} {stats} 將使你獲得 {2}{stats2}。"
           },
           "Pig": {
-            "§7Increases the base stats of this pet by {0}§7 during the {event}§7.": "§7在{event}§7期間，此寵物的基礎數值提升 {0}§7。",
+            "§7Increases the base stats of this pet by {0}§7 during the {event}§7.": "§7在{event}§7期間，此寵物的基礎屬性提升 {0}§7。",
             "§7Increases §6Coin§7 gain from §6Shiny Pigs §7by {0}§7.": "§7從§6閃亮豬豬§7獲得的§6遊戲幣§7增加 {0}§7。"
           },
           "Rabbit": {
@@ -2967,7 +2967,7 @@
             "§7Grants {0} {stats} §7while on §bMining Islands§7.": "在<1>挖掘型島嶼</1>上時，獲得 {0} {stats}。",
             "§7Deals {0} §7damage to mobs on §bMining Islands§7.": "對<1>挖掘型島嶼</1>上的怪物造成 {0} 傷害。",
             "§7Grants {0} {#} {powder} §7from all sources.": "§7從所有來源獲得的 {#} {powder} §7增加 {0}§7。",
-            "§7Increases all §cCombat Stats §7by {0} §7on §bMining Islands§7.": "§7在§b挖掘型島嶼§7上時，所有§c戰鬥數值§7提升 {0}§7。"
+            "§7Increases all §cCombat Stats §7by {0} §7on §bMining Islands§7.": "§7在§b挖掘型島嶼§7上時，所有§c戰鬥屬性§7提升 {0}§7。"
           },
           "Mole": {
             "§7The {area} §7has a {0} §7chance to drop an additional item.": "§7{area} §7有 {0} §7的機率額外掉落一件物品。",
@@ -3004,9 +3004,9 @@
           },
           "Blaze": {
             "§7Grants {0}{stats} §7and makes the pet's owner immune to knockback.": "獲得 {0}{stats}，並使寵物的主人免疫擊退。",
-            "§7Increases §cCombat §7and §dMiscellaneous §7stats by {0} §7while on the {island}§7.": "§7在{island}§7時，§c戰鬥§7與§d雜項§7數值提升 {0}§7。",
+            "§7Increases §cCombat §7and §dMiscellaneous §7stats by {0} §7while on the {island}§7.": "§7在{island}§7時，§c戰鬥§7與§d雜項§7屬性提升 {0}§7。",
             "Double effects of hot potato books": "§7燙手芋書的效果加倍",
-            "§7Upgrades {pet}§c Armor §7stats and ability by {0}§7.": "§7{pet}§c盔甲§7的數值與技能提升 {0}§7。"
+            "§7Upgrades {pet}§c Armor §7stats and ability by {0}§7.": "§7{pet}§c盔甲§7的屬性與技能提升 {0}§7。"
           },
           "Crow": {
             "§7After casting an ability, increase your {stats} §7by {0} §7for {1} §bseconds§7. §8Capped at {2} {3}": "§7施放技能後，你的{stats} §7在 {1} §b秒§7內提升 {0}§7。 §8上限為 {2} {3}",
@@ -3035,7 +3035,7 @@
             "Gain {0} {1} XP against Zombies.": "§7對殭屍作戰時獲得 {0} {1} 經驗。"
           },
           "Golden Dragon": {
-            "Increases all pet stats by {0}.": "所有寵物數值提升 {0}。",
+            "Increases all pet stats by {0}.": "所有寵物屬性提升 {0}。",
             "§7Grants {0}{stats} §7and {1}{stats2} §7to your pet for each digit in your §6Gold Collection§7. §8(Max {2}§8 collection)": "§7你的§6黃金收藏§7每有一位數，即給予你的寵物 {0}{stats} §7和 {1}{stats2}§7。 §8（收藏上限 {2}§8）",
             "§7If you own a level {0} {pet}§7, gain {1}§6 coins §7per monster kill for every other unique maxed Combat Pet§7 that you own.": "§7若你擁有等級 {0} 的{pet}§7，你每擁有一件其他不重複的滿級戰鬥型寵物§7，每擊殺一隻怪物即獲得 {1}§6 遊戲幣§7。",
             "§7Gain {0} §7damage for every million coins in your bank. §8(Max {1}§8)": "§7銀行中每有一百萬遊戲幣，獲得 {0} §7傷害。 §8（上限 {1}§8）",
@@ -3078,7 +3078,7 @@
             "This pet only gains XP on the {island}!": "此寵物只在{island}上獲得經驗！"
           },
           "Magma Cube": {
-            "§7Buffs the stats of §5Rekindled {mob} §5Armor §7by {0}§7.": "§7§5復燃{mob} §5盔甲§7的數值提升 {0}§7。",
+            "§7Buffs the stats of §5Rekindled {mob} §5Armor §7by {0}§7.": "§7§5復燃{mob} §5盔甲§7的屬性提升 {0}§7。",
             "Deal {0} more damage to slimes": "§7對史萊姆造成的傷害增加 {0}",
             "{mob}§7 and {pet}§7 minions work {0} §7faster while on your island": "§7在你的島嶼上時，{mob}§7與{pet}§7工人的工作速度加快 {0}"
           },
@@ -3151,7 +3151,7 @@
           },
           "T-Rex": {
             "§7Attacks have a {0} §7chance to stun the target §8({timer}§8 cooldown).": "§7攻擊有 {0} §7的機率使目標暈眩 §8（冷卻 {timer}§8）。",
-            "§7Combat stats granted by pet items on this pet are increased by {0}§7.": "§7此寵物身上的寵物道具所給予的戰鬥數值提升 {0}§7。",
+            "§7Combat stats granted by pet items on this pet are increased by {0}§7.": "§7此寵物身上的寵物道具所給予的戰鬥屬性提升 {0}§7。",
             "§7Deal {0} §7more §cdamage §7to enemies within {1}§7 blocks.": "§7對 {1}§7 格內的敵人造成的§c傷害§7增加 {0}§7。"
           },
           "Wolf": {
@@ -3160,7 +3160,7 @@
             "Take {0} less damage from wolves": "§7受到狼的傷害減少 {0}"
           },
           "Zombie": {
-            "§7Increases all stats on {mob} {#} §7armor by {0}§7.": "§7{mob} {#} §7盔甲的所有數值提升 {0}§7。",
+            "§7Increases all stats on {mob} {#} §7armor by {0}§7.": "§7{mob} {#} §7盔甲的所有屬性提升 {0}§7。",
             "§7Reduce the damage taken from zombies by {0}§7.": "§7受到殭屍的傷害減少 {0}§7。"
           },
           "Frog": {
@@ -3208,7 +3208,7 @@
             "§7Buffs the {item} §7by {0} {stats} §7and {stats2} §7and reduces its cooldown by {1}§7.": "§7使{item} §7增加 {0} {stats} §7與{stats2}§7，並使其冷卻時間縮短 {1}§7。",
             "§7Buffs the {item} §7by {0} {stats} §7and {1} {stats2}§7.": "§7使{item} §7增加 {0} {stats} §7和 {1} {stats2}§7。",
             "§7Grants {0}{stats} §7against {month}§f Sea Creatures§7.": "§7面對{month}§f海怪§7時，獲得 {0}{stats}§7。",
-            "§7Increases §cCombat Stats §7and §bFishing Stats §7by {0} §7while on {island}§7.": "§7在{island}§7時，§c戰鬥數值§7與§b釣魚數值§7提升 {0}§7。",
+            "§7Increases §cCombat Stats §7and §bFishing Stats §7by {0} §7while on {island}§7.": "§7在{island}§7時，§c戰鬥屬性§7與§b釣魚屬性§7提升 {0}§7。",
             "§7Gives {0}{stats} §7and {1}{stats2} §7while on {island}§7.": "§7在{island}§7時，給予 {0}{stats} §7和 {1}{stats2}§7。"
           },
           "Blue Whale": {
@@ -3220,7 +3220,7 @@
             "§7Stun §3Sea Creatures §7for {timer} §7after fishing them up.": "§7釣起§3海怪§7後使其暈眩 {timer}§7。"
           },
           "Flying Fish": {
-            "§7Increases the stats of §aDiver Armor§7, §aMagma Lord Armor§7, and §aAbyssal Armor §7by {0}§7.": "§7§a潛水員盔甲§7、§a熔岩領主盔甲§7與§a深淵盔甲 §7的數值提升 {0}§7。",
+            "§7Increases the stats of §aDiver Armor§7, §aMagma Lord Armor§7, and §aAbyssal Armor §7by {0}§7.": "§7§a潛水員盔甲§7、§a熔岩領主盔甲§7與§a深淵盔甲 §7的屬性提升 {0}§7。",
             "§7Gives {0} {stats} §7and {stats2} §7when near water or lava": "§7在水或岩漿附近時，給予 {0} {stats} §7與{stats2}",
             "§7Increases the chance to activate the {enchantment}§d§l Enchantment §r§7by {0}§7.": "§7觸發{enchantment}§d§l附魔 §r§7的機率提升 {0}§7。"
           },
@@ -3234,7 +3234,7 @@
           },
           "Megalodon": {
             "§7Deal up to {0} {stats} §7based on the enemy's missing health": "§7依據敵人已損失的生命值，最多造成 {0} {stats}",
-            "§7Doubles the pet's base stats during the {event}§7.": "§7在{event}§7期間，寵物的基礎數值加倍。",
+            "§7Doubles the pet's base stats during the {event}§7.": "§7在{event}§7期間，寵物的基礎屬性加倍。",
             "§7Grants a {0} §7chance to catch §bSharks §7during the {event}§7.": "在{event}期間，釣起<1>鯊魚</1>的機率提升 {0}。"
           },
           "Penguin": {
@@ -3252,7 +3252,7 @@
             "§7Gain a {0}§7 chance to materialize some {item}§7 in your inventory upon catching §6Treasure§7. Materializes {item2}§7 instead during the {event}§7.": "§7釣起§6寶藏§7時，有 {0}§7 的機率在你的物品欄中憑空生成一些{item}§7。在{event}§7期間改為生成{item2}§7。"
           },
           "Spinosaurus": {
-            "§7Increases this pet\u0027s base stats by {0}§7 during §brain§7.": "§7§b下雨§7時，此寵物的基礎數值提升 {0}§7。",
+            "§7Increases this pet\u0027s base stats by {0}§7 during §brain§7.": "§7§b下雨§7時，此寵物的基礎屬性提升 {0}§7。",
             "§3Sea Creatures §7spawn with {0} §7of their maximum health missing.": "§3海怪§7生成時會損失其最大生命值的 {0}§7。"
           },
           "Squid": {
@@ -3497,7 +3497,7 @@
       "Booster Cookie": {
         "Acquire Booster Cookies from the {area} in the {island}.": "在{island}上的{area}取得加成者餅乾。",
         "§7Ability to gain §bBits§7!": "賺取<1>湛藍幣</1>的能力！",
-        "{0}{#} on all §3Wisdom §7stats": "{0}{#} §7所有§3智慧§7數值",
+        "{0}{#} on all §3Wisdom §7stats": "{0}{#} §7所有§3智慧§7屬性",
         "§7Keep §6coins §7on death": "死亡時保留<1>遊戲幣</1>",
         "§ePermafly §7on private islands and gardens": "<1>在個人島嶼和花園時可以</1>無限飛行",
         "§7Quick access to some menus using their respective commands:": "可以使用對應的指令快捷開啟各種介面：",
@@ -3562,7 +3562,7 @@
       },
       "Guide Menu": {
         "Weather Guide": {
-          "Some islands can be affected by §bweather§7, which grants §abonus stats §7and §dperks §7to everyone on the island!": "有些島嶼會受到<1>天氣</1>影響，這能使在島嶼上的所有人獲得額外數值以及特殊加成！",
+          "Some islands can be affected by §bweather§7, which grants §abonus stats §7and §dperks §7to everyone on the island!": "有些島嶼會受到<1>天氣</1>影響，這能使在島嶼上的所有人獲得額外屬性以及特殊加成！",
           "There are two types of §bweather§7:": "<1>天氣</1>總共分成兩種類型：",
           "§6Mild §7weather occurs after {0} minutes of clear skies.": "每度過 {0} 分鐘的晴天後，會迎來一次溫和<1>天氣。</1>",
           "§cEXTREME §7weather replaces every {0}§ard §7instance of §6mild §7weather.": "<2>第</2>{0}<2>次</2><1>的</1><4>溫和</4><3>天氣會被替代為</3>極端<5>天氣。</5>",

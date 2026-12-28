@@ -257,7 +257,7 @@
     "{#} {island}": "{#} {island}",
     "{island}": "{island}",
 
-    "NEW STAT DISCOVERED! {stats}": "「發現新數值！」{stats}",
+    "NEW STAT DISCOVERED! {stats}": "「發現新屬性！」{stats}",
 
     "Successfully added {pet} to your pet menu!": "成功將{pet}新增至你的寵物目錄中！",
     "Your {pet} leveled up to level {0}!": "你的 {pet} 等級提升至 {0} 了！",

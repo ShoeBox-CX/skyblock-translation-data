@@ -65,7 +65,7 @@
     "         Party ({0})": "         隊伍<1>（</1>{0}<2>）</2>",
     "       Account Info": "       帳號資訊",
     "       Dungeon Stats": "       地下城統計",
-    "       Player Stats": "       玩家數值",
+    "       Player Stats": "       玩家屬性",
     " ({0} to {#})": " （{#} 進度 {0}）",
     " BRONZE with {0}": " 銅牌<1>：</1>{0}",
     " Bronze has {0}": " 銅牌已達 {0}",
