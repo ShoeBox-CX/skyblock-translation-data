@@ -2465,6 +2465,12 @@
       "Bear: Alive!": "靈魂熊：<1>出現了！</1>"
     },
     "nofrills": {
+      "Item Protected (UUID)": "物品受保護<1>（只限這一個）</1>",
+      "Item Protected (SkyblockID)": "物品受保護<1>（所有同種物品）</1>",
+      "Item Protected (MaxQuality)": "物品受保護<1>（最高品質）</1>",
+      "Item Protected (Starred)": "物品受保護<1>（已升星）</1>",
+      "Item Protected (RarityUpgraded)": "物品受保護<1>（已提升稀有度）</1>",
+      "Item Protected (Value)": "物品受保護<1>（高價值）</1>",
       "Prevented salvage, {item} is a protected item.": "已阻止分解，{item}是受保護的物品。",
       "Item {item} is now protected by UUID.": "{item}已受到保護（只限這一個）。",
       "Item {item} is no longer protected by UUID.": "{item}已取消保護（只限這一個）。",

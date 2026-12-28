@@ -2,6 +2,7 @@
   "_comment": "機翻暫存區（選單名稱面向）。這裡的譯文在遊戲中會跟一般翻譯一起生效（同一把翻譯鍵），但尚未經過人工審閱——按高亮鍵（預設 U）可看出哪些行來自這裡。空字串代表尚未填入機翻，不會影響遊戲內顯示。審過的請搬進 uiname.json 並從這裡刪除。由 /missing-pull 分發、/missing-translate 填值。",
   "uiname": {
     "No Product Found": "找不到商品",
+    "No Results": "沒有結果",
     "Duration: {0} Days": "持續時間：{0} 天",
     "{#} Discipline Rank {roman}": "{#} 紀律試煉 {roman} 級",
     "{#} Rhinestone Infusion": "{#} 水鑽灌注",
@@ -2260,7 +2261,7 @@
     "Obtain a {collections_res}": "取得{collections_res}",
     "Reverse-Murder Investigation": "逆向謀殺調查",
     "Second Reverse-Murder": "第二起逆向謀殺",
-    "Slay Deadgehogs": "擊殺死刺蝟",
+    "Slay Deadgehogs": "擊殺死蝟",
     "Talk to the Threebrothers": "與三兄弟交談",
     "The Richest Man in the Multiverse": "多重宇宙首富",
     "Third Reverse-Murder": "第三起逆向謀殺",

@@ -252,8 +252,10 @@
     "NEW AREA DISCOVERED!": "「發現新區域！」",
     "{0} {area}": "{0} {area}",
     "{#} {area}": "{#} {area}",
+    "{area}": "{area}",
     "{0} {island}": "{0} {island}",
     "{#} {island}": "{#} {island}",
+    "{island}": "{island}",
 
     "NEW STAT DISCOVERED! {stats}": "「發現新數值！」{stats}",
 

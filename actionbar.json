@@ -5,6 +5,8 @@
     "NOT ENOUGH MANA": "魔力不足",
     "{#} {area}": "{#} {area}",
     "{#} {island}": "{#} {island}",
+    "{area}": "{area}",
+    "{island}": "{island}",
     "{#} {player}'s {area}": "{#} {player}的{area}"
   }
 }

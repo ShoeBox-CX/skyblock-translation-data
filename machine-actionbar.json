@@ -6,6 +6,7 @@
     "CASTING IN {timer}": "{timer}後施放",
     "{0} {stats}": "{0} {stats}",
     "{#} {area} {area2}": "{#} {area}{area2}",
+    "{area} {area2}": "{area}{area2}",
     "{0} Bits from Cookie Buff!": "{0} 湛藍幣，來自餅乾增益！",
     "{0}/{1} Drill Fuel": "{0}/{1} 鑽頭燃料",
     "{0} SkyBlock XP (Attribute Levels) ({1}/{2})": "{0} SkyBlock 經驗<1>（特性等級）</1>（{1}/{2}）",
