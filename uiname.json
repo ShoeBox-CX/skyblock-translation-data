@@ -216,7 +216,7 @@
     "{island} - Spawn": "{island} - 重生點",
     "{island} - Entrance": "{island} - 入口",
     "{island} - {area}": "{island} - {area}",
-    "{island} - Castle": "{island} - 城堡",
+    "{island} - Castle": "{island} <1>-</1> 城堡",
     "{island} - {npc}": "{island} - {npc}",
     "{island} - Sirius' Shack": "{island} - 天狼星的小屋",
     "{island} - {event}": "{island} - {event}",
