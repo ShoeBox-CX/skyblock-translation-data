@@ -8511,7 +8511,12 @@
     "What did the mother cow say to the baby cow? It's pasture bed time.": "乳牛媽媽對小牛說了什麼？「睡覺時間早就過了，該回草地躺好囉。」",
     "You cannot afford this item!": "你買不起這件物品！",
     "Could not find any Bestiary mobs matching the query '{mob}'.": "怪物圖鑑裡找不到符合「{mob}」的怪物。",
-    "Could not find any SkyBlock recipes matching the query '{item}'.": "找不到符合「{item}」的 SkyBlock 配方。"
+    "Could not find any SkyBlock recipes matching the query '{item}'.": "找不到符合「{item}」的 SkyBlock 配方。",
+    "Query: {pet}": "搜尋內容：{pet}",
+    "Results: None": "結果：<1>無</1>",
+    "Increases your mining speed by {0}.": "挖掘速度提高 {0}。",
+    "Reduces the spawn rate of {mob_type} by {0}x.": "{mob_type}的生成率降低 {0} <1>倍</1>。",
+    "Infinite": "無限"
   },
   "ui": {
     "describe": {
@@ -15680,7 +15685,10 @@
       "{#} Stock Exchange": "{#} 證券交易所",
       "Gain {stats} for each step you complete.": "每完成一個步驟，就能獲得{stats}。",
       "UNLOCKED.": "已解鎖。",
-      "You have none to sell!": "你沒有可以賣的！"
+      "You have none to sell!": "你沒有可以賣的！",
+      "Could not find any contacts matching the query '{npc}'.": "找不到符合「{npc}」的聯絡人。",
+      "Query: {mob}": "搜尋內容：{mob}",
+      "Frozen solid for thousands of years...until you came along!": "冰封了數千年……直到你出現！"
     }
   }
 }

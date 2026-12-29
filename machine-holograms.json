@@ -820,6 +820,9 @@
     "August {0}": "{0} 年 8 月",
     "September {0}": "{0} 年 9 月",
     "October {0}": "{0} 年 10 月",
-    "November {0}": "{0} 年 11 月"
+    "November {0}": "{0} 年 11 月",
+    "from {area}": "從{area}出發",
+    "from Mountaintop": "從<1>高山之巔</1>出發",
+    "Warp to {area}": "傳送到{area}"
   }
 }

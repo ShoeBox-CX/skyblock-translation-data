@@ -16801,6 +16801,8 @@
     "The trial has concluded!": "審判結束了！",
     "{npc} has been found GUILTY!": "{npc}被判<1>「有罪」</1>！",
     "The {mob} destroyed your Lasso! Guess you'll have to fight it!": "{mob}毀掉了你的套索！看來你只能跟牠打一場了！",
-    "You can only say this if you have an active {pet} Pet! Stop lying!": "你必須有出戰中的{pet}寵物才能說這句話！別說謊！"
+    "You can only say this if you have an active {pet} Pet! Stop lying!": "你必須有出戰中的{pet}寵物才能說這句話！別說謊！",
+    "A FIRE SALE A\n{#} Selling multiple items for a limited time!\n   {#2} {item} ({0} left) A LAST CHANCE A\n   {#3} {item2} ({1} left) A LAST CHANCE A\n{#4} [WARP] To {npc} in the next {timer} to grab yours!": "A <1>「限時特賣」</1> A\n{#} <2>限時販售多件物品！</2>\n   {#2} {item} <3>（</3><4>剩下</4> {0} <4>個</4><5>）</5> <6>A</6> <7>「最後機會」</7> <8>A</8>\n   {#3} {item2} <9>（</9><10>剩下</10> {1} <10>個</10><11>）</11> <12>A</12> <13>「最後機會」</13> <14>A</14>\n{#4} <15>[傳送]</15> <16>在</16> {timer} <17>內前往</17> {npc} <18>搶購！</18>",
+    "{player} claimed the {area} reward! gg!": "{player} 領取了{area}的獎勵！<1>gg</1>！"
   }
 }

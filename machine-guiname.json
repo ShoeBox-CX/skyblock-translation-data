@@ -988,6 +988,7 @@
     "{npc}'s Wares": "{npc}的商品",
     "Toggle Potion Effects": "切換藥水效果",
     "Search Results": "搜尋結果",
-    "\"{item}\" Recipes": "「{item}」的配方"
+    "\"{item}\" Recipes": "「{item}」的配方",
+    "\"{collections_res} {boss}\" Recipes": "「{collections_res}{boss}」的配方"
   }
 }
