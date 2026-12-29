@@ -976,6 +976,10 @@
     "Item Upgrades {#} Transmission Tu": "物品升級 {#} 瞬移調諧器",
     "{collections_res} {#} Mutant Nether Wa": "{collections_res} {#} 變種地獄疙瘩",
     "Honey Guide": "蜂蜜指南",
-    "Iron Armor": "鐵製盔甲"
+    "Iron Armor": "鐵製盔甲",
+    "Enrichments": "增強器",
+    "Legacy Trades": "舊版交易",
+    "Looting {item}": "掠奪{item:附魔書}",
+    "{collections_res} and {collections_res2}": "{collections_res}與{collections_res2}"
   }
 }

@@ -3600,10 +3600,10 @@
     "Somehow this candidate has no perks!": "不知怎麼的，這位候選人沒有任何政見！",
     "This perk is available to all players until the closing of the next elections.": "這項政見在下次選舉結束前對所有玩家開放。",
     "These are the votes for the last election in which {pet} was elected.": "這是{pet} 當選的上一次選舉的票數。",
-    "Are your burrows too high or too low level? Use this function to reset all of your burrows.": "你的洞穴等級太高或太低嗎？用這個功能重設你所有的洞穴。",
+    "Are your burrows too high or too low level? Use this function to reset all of your burrows.": "你的地洞等級太高或太低嗎？用這個功能重設你所有的地洞。",
     "Item Ability: Echo RIGHT CLICK": "物品技能：回聲 <1>右鍵點擊</1>",
-    "Mythological creatures you find and burrow you dig scale in difficulty and rewards based on your quipped {pet}'s rarity.": "<1>你找到的</1>神話生物<1>和挖的洞穴，</1><2>難度</2><1>和</1><4>獎勵</4><1>會依你裝備的</1>{pet}<1>稀有度提升。</1>",
-    "Mythological creatures you find and burrows you dig scale in difficulty and rewards based on your equipped {pet}'s rarity.": "<1>你找到的</1>神話生物<1>和挖的洞穴，</1><2>難度</2><1>和</1><4>獎勵</4><1>會依你裝備的</1>{pet}<1>稀有度提升。</1>",
+    "Mythological creatures you find and burrow you dig scale in difficulty and rewards based on your quipped {pet}'s rarity.": "<1>你找到的</1>神話生物<1>和挖的地洞，</1><2>難度</2><1>和</1><4>獎勵</4><1>會依你裝備的</1>{pet}<1>稀有度提升。</1>",
+    "Mythological creatures you find and burrows you dig scale in difficulty and rewards based on your equipped {pet}'s rarity.": "<1>你找到的</1>神話生物<1>和挖的地洞，</1><2>難度</2><1>和</1><4>獎勵</4><1>會依你裝備的</1>{pet}<1>稀有度提升。</1>",
     "The listed perks are available to all players until the closing of the next election.": "列出的政見在下次選舉結束前對所有玩家開放。",
     "The perk is available to all players until the closing of the next elections.": "這項政見在下次選舉結束前對所有玩家開放。",
     "These are the votes for the last election in which {npc} was elected.": "這是{npc} 當選的上一次選舉的票數。",
@@ -7143,7 +7143,7 @@
     "You start a slayer quest.": "你開始獵殺任務時。",
     "Any Dungeon Boss spawns.": "任何地下城頭目<1>出現時。</1>",
     "The [Event] event starts.": "<1>[活動]</1>活動開始時。",
-    "You dig a griffin burrow.": "你挖開獅鷲洞穴時。",
+    "You dig a griffin burrow.": "你挖開獅鷲地洞時。",
     "You enter [Island].": "你進入<1>[島嶼]</1>時。",
     "You enter combat.": "你進入戰鬥時。",
     "You gain [Skill] XP.": "你獲得<1>[技能]</1>經驗值時。",
@@ -8481,7 +8481,10 @@
     "Purchase Season of Joy {roman} from the {resource} Shop.": "在{resource}<2>商店</2>購買<1>歡樂時節</1> {roman}。",
     "Season of Joy {0}": "歡樂時節 {0}",
     "They are slower but more healthy, as {mob} never stop growing.": "牠們比較慢但更健壯，因為{mob}永遠不會停止成長。",
-    "You can spot if a Tree has an active Tree Protection Order if there is a hologram saying “Tree": "想知道<1>樹木</1>有沒有生效中的<2>樹衛團體保護令</2>，就看旁邊有沒有全像投影寫著「<3>樹衛團體</3>"
+    "You can spot if a Tree has an active Tree Protection Order if there is a hologram saying “Tree": "想知道<1>樹木</1>有沒有生效中的<2>樹衛團體保護令</2>，就看旁邊有沒有全像投影寫著「<3>樹衛團體</3>",
+    "Buy a {pet} Pet and an {item} to locate and dig up Griffin Burrows around the {island}.": "購買{pet}<1>寵物</1>和{item}，就能在{island}各處找出並挖開<2>獅鷲地洞</2>。",
+    "Griffin Burrows can contain either treasure or monsters.": "獅鷲地洞<1>裡可能是</1><2>寶藏</2><3>，也可能是</3><4>怪物</4><5>。</5>",
+    "Upgrade your {item} to find rarer treasures and your {pet} Pet to find stronger monsters which drop rarer loot!": "升級你的{item}能找到<1>更稀有的寶藏</1>，升級你的{pet}<2>寵物</2>則會遇到<3>更強的怪物</3>，並掉落<4>更稀有的戰利品</4>！"
   },
   "ui": {
     "describe": {
@@ -15624,7 +15627,26 @@
       "{mob} Summoned: {0} (Top {1})": "已召喚的{mob}：{0}（前 {1}）",
       "{pet} Burning Tier: {0}": "{pet}燃燒階級<1>：</1>{0}",
       "{stats} is the chance to gain multiple drops from logs": "{stats}能使你砍伐原木時有機率獲得多重掉落物",
-      "{stats} {enchantment} {0}": "{stats}{enchantment} {0}"
+      "{stats} {enchantment} {0}": "{stats}{enchantment} {0}",
+      "Accepted trades:": "可接受的交易：",
+      "Canyon Recipe": "峽谷<1>配方</1>",
+      "Catch {collections_res} Sea Creatures.": "釣起{collections_res}<1>海怪</1>。",
+      "Click to gain {0} {1} EXP instantly!": "點擊以立即獲得 {0} {1} <1>經驗</1>！",
+      "Increases all the foraging stats on your axes by {0} .": "你的斧頭上所有伐木屬性提升 {0}。",
+      "Increases the chance for you to trigger rare occurrences in {island} by {0}.": "增加你在{island}觸發稀有遭遇的機率 {0}。",
+      "Looting (Legacy) {roman}": "掠奪（舊版）{roman}",
+      "New and reworked Fishing Baits are being cooked up!": "全新和改良過的<1>魚餌</1>正在調製中！",
+      "Springs Recipe": "山泉<1>配方</1>",
+      "Throw a {resource} into the {area} while having potion effects enabled that spell out \"SPIRIT\".": "讓身上的藥水效果拼出「SPIRIT」，再把{resource}丟進{area}。",
+      "To Slayer RNG Meters": "前往獵殺 RNG 計量表",
+      "To find out which comes next, only the departed may witness the passing of another.": "要找出接下來的那個，只有逝者才能見證另一個的離去。",
+      "Trade in items that are no longer used throughout SkyBlock and receive their more modern counterparts in return!": "把 SkyBlock 裡已經不再使用的物品，換成對應的新版物品！",
+      "Trade legacy enchanted books for {enchantment} {roman} and {roman2} books.": "用舊版附魔書兌換{enchantment} {roman} 和 {roman2} 的附魔書。",
+      "Trade legacy stat enrichments for {item}.": "用舊版的屬性增強器兌換{item}。",
+      "Travel Scroll to Torrhus": "傳送卷軸 - 托赫斯",
+      "Upgrade the {area} with {island} Sea Creatures, new Fishing Bait, and the {island2} Fishing Challenge!": "升級{area}，加入{island}<1>海怪</1>、新的<2>魚餌</2>，還有{island2}<3>釣魚挑戰</3>！",
+      "Wouldn't want the {island} Sea Creatures going hungry!": "可不能讓{island}<1>海怪</1>餓肚子！",
+      "{stats}: +{timer}": "{stats}：<1>+</1>{timer}"
     }
   }
 }

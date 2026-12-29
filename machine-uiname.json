@@ -2090,7 +2090,7 @@
     "On Gain Skill XP": "獲得技能經驗時",
     "On Enter Island": "進入島嶼時",
     "On Start Experiment": "開始實驗時",
-    "On Dig Griffin Burrow": "挖開獅鷲洞穴時",
+    "On Dig Griffin Burrow": "挖開獅鷲地洞時",
     "On Going AFK": "掛機時",
     "Adding EXCEPT condition...": "正在新增例外條件……",
     "Prospector Armor": "探勘者盔甲",
@@ -2484,7 +2484,7 @@
     "Tune a Beacon": "調整一座信標",
     "Upgrade a Beacon": "升級一座信標",
     "Upgrade your {item} to {rarity}": "把你的{item}升級到{rarity}",
-    "Reset Burrows": "重設洞穴",
+    "Reset Burrows": "重設地洞",
     "Mystery {pet} Pet": "神祕{pet}寵物",
     "No Pet": "沒有寵物",
     "Click an {pet} Pet in your inventory!": "點擊物品欄中的{pet}寵物！",
@@ -2725,6 +2725,8 @@
     "{stats} {enchantment} {roman}": "{stats}{enchantment} {roman}",
     "Beady InfiniVacuum™ Hooverius": "珠光的無限吸蟲器™ 胡佛里烏斯",
     "Ambered Bonus": "琥珀加成",
-    "Refined Bonus": "精煉加成"
+    "Refined Bonus": "精煉加成",
+    "Experimental Bait Blueprint": "實驗魚餌藍圖",
+    "Stacks of Bait": "成堆的魚餌"
   }
 }
