@@ -22,6 +22,12 @@
     "Hopefully your teammates will be able to revive you!": "希望你的隊友能夠復活你！",
     "You became a ghost!": "你變成幽靈了！",
     "The gate will open in {0} seconds!": "大門將在 {0} 秒後開啟！",
-    "The Core entrance is opening!": "核心入口正在開啟！"
+    "The Core entrance is opening!": "核心入口正在開啟！",
+    "SAFE SLICE": "安全區域",
+    "// {timer} //": "// {timer} //",
+    "{#} {timer} {#2}": "{#} {timer} {#2}",
+    "BLASTER ENABLED!": "爆破槍已啟用！",
+    "Left-click to blast!": "左鍵點擊發射！",
+    "IMMUNE!": "免疫！"
   }
 }

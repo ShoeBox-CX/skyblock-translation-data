@@ -980,6 +980,12 @@
     "Enrichments": "增強器",
     "Legacy Trades": "舊版交易",
     "Looting {item}": "掠奪{item:附魔書}",
-    "{collections_res} and {collections_res2}": "{collections_res}與{collections_res2}"
+    "{collections_res} and {collections_res2}": "{collections_res}與{collections_res2}",
+    "Purchase Shen Item": "購買 Shen 的物品",
+    "Rift {npc}": "隙界{npc}",
+    "{0} Players Soul {#} Beacon": "{0} 人靈魂 {#} 信標",
+    "{0} Players Soul {#} {item}": "{0} 人靈魂 {#} {item}",
+    "{npc}'s Wares": "{npc}的商品",
+    "Toggle Potion Effects": "切換藥水效果"
   }
 }

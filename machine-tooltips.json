@@ -8484,7 +8484,32 @@
     "You can spot if a Tree has an active Tree Protection Order if there is a hologram saying “Tree": "想知道<1>樹木</1>有沒有生效中的<2>樹衛團體保護令</2>，就看旁邊有沒有全像投影寫著「<3>樹衛團體</3>",
     "Buy a {pet} Pet and an {item} to locate and dig up Griffin Burrows around the {island}.": "購買{pet}<1>寵物</1>和{item}，就能在{island}各處找出並挖開<2>獅鷲地洞</2>。",
     "Griffin Burrows can contain either treasure or monsters.": "獅鷲地洞<1>裡可能是</1><2>寶藏</2><3>，也可能是</3><4>怪物</4><5>。</5>",
-    "Upgrade your {item} to find rarer treasures and your {pet} Pet to find stronger monsters which drop rarer loot!": "升級你的{item}能找到<1>更稀有的寶藏</1>，升級你的{pet}<2>寵物</2>則會遇到<3>更強的怪物</3>，並掉落<4>更稀有的戰利品</4>！"
+    "Upgrade your {item} to find rarer treasures and your {pet} Pet to find stronger monsters which drop rarer loot!": "升級你的{item}能找到<1>更稀有的寶藏</1>，升級你的{pet}<2>寵物</2>則會遇到<3>更強的怪物</3>，並掉落<4>更稀有的戰利品</4>！",
+    "Click to toggle all potion effects.": "點擊以切換所有藥水效果。",
+    "Disabled Effects": "已停用的效果",
+    "Bidder: {player}": "出價者：{player}",
+    "Bids: {0} bids": "出價：{0} <1>次</1>",
+    "Grants a boost in {stats} and {stats2}.": "提升{stats}和{stats2}。",
+    "Grants a {timer} health boost.": "提供 {timer}的生命值加成。",
+    "Tell the hopper player about this button!": "把這個按鈕告訴漏斗那邊的玩家！",
+    "Gain crit damage!": "獲得爆擊傷害！",
+    "Gain {stats}!": "獲得{stats}！",
+    "Increased {stats}.": "提升{stats}。",
+    "Time left: {timer}": "剩餘時間：{timer}",
+    "Ask the beacon player what to click!": "問信標那邊的玩家要點什麼！",
+    "Earn more XP Orbs.": "獲得更多經驗球。",
+    "Gain {stats} and {stats2}.": "獲得{stats}和{stats2}。",
+    "Grants the stench of the {pet} {npc}.": "讓你身上帶有{pet}{npc}的<1>臭味</1>。",
+    "Grants the user toughened skin that can resist the heat of the {area}.": "讓使用者的<1>皮膚變得強韌</1>，能抵擋{area}的高溫。",
+    "Grants {stats} in the {area}.": "在{area}獲得{stats}。",
+    "Grants {stats} on Slayer Bosses.": "對<1>獵殺頭目</1>獲得{stats}。",
+    "Increased {stats} cap!": "提升{stats}上限！",
+    "Player: {player}": "玩家：{player}",
+    "Reduces the spawn rate of {mob_type}.": "降低{mob_type}的生成率。",
+    "Tell the hopper player which buttons to click!": "告訴漏斗那邊的玩家要點哪些按鈕！",
+    "This timer is currently paused, but the effect is still active.": "計時目前暫停，但效果仍在生效。",
+    "What did the mother cow say to the baby cow? It's pasture bed time.": "乳牛媽媽對小牛說了什麼？「睡覺時間早就過了，該回草地躺好囉。」",
+    "You cannot afford this item!": "你買不起這件物品！"
   },
   "ui": {
     "describe": {
@@ -9911,7 +9936,7 @@
       "{0}/{1} from Mythic": "{0}/{1} 來自<1>神話</1>",
       "{0}/{1} from Special": "{0}/{1} 來自<1>特殊</1>",
       "{0}/{1} from killing {boss} in {island}": "在{island}擊殺{boss}獲得：{0}/{1}",
-      "{0}/{1} from killing Blobbercysts in the {boss} fight": "{0}/{1} 從在{boss}戰鬥中擊殺<1>膿泡囊</1>獲得",
+      "{0}/{1} from killing Blobbercysts in the {boss} fight": "{0}/{1} 從在{boss}戰鬥中擊殺<1>黏泡囊</1>獲得",
       "{0}/{1} from {item}": "{0}/{1} 來自{item}",
       "{0}/{1} from {mob}, {mob2}": "{0}/{1} 來自{mob}、{mob2}",
       "{0}/{1} from {mob}, {item}": "{0}/{1} 來自{mob}、{item}",
@@ -15646,7 +15671,14 @@
       "Travel Scroll to Torrhus": "傳送卷軸 - 托赫斯",
       "Upgrade the {area} with {island} Sea Creatures, new Fishing Bait, and the {island2} Fishing Challenge!": "升級{area}，加入{island}<1>海怪</1>、新的<2>魚餌</2>，還有{island2}<3>釣魚挑戰</3>！",
       "Wouldn't want the {island} Sea Creatures going hungry!": "可不能讓{island}<1>海怪</1>餓肚子！",
-      "{stats}: +{timer}": "{stats}：<1>+</1>{timer}"
+      "{stats}: +{timer}": "{stats}：<1>+</1>{timer}",
+      "- {player}": "- {player}",
+      "To find what comes next, only the departed may witness the passing of another.": "要找出接下來的那個，只有逝者才能見證另一個的離去。",
+      "When complete: {0}{stats}": "完成時：{0}{stats}",
+      "{#} Stock Exchange": "{#} 證券交易所",
+      "Gain {stats} for each step you complete.": "每完成一個步驟，就能獲得{stats}。",
+      "UNLOCKED.": "已解鎖。",
+      "You have none to sell!": "你沒有可以賣的！"
     }
   }
 }
