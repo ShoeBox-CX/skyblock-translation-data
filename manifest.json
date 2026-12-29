@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T17:03:28Z",
-  "tables_time": 1798563657,
+  "generated": "2026-12-29T20:39:24Z",
+  "tables_time": 1798576734,
   "notice": "",
   "files": {
     "vocab.json": {"sha256": "114bf00f36fa89fbb2093840f8c107950afba03a3365544d377fdf474b9263ce", "size": 495491},
@@ -20,7 +20,7 @@
     "signs.json": {"sha256": "01a68c6a2801ac55e45e48209cf10145332fcc7ebb89cf9687b01f8cef614fac", "size": 732},
     "books.json": {"sha256": "52c583792674e211f6958c034e6bc4bde09823e3a3089627a13a089ff6b23f0d", "size": 475},
     "mods.json": {"sha256": "bac74006f4a7a0802ec7caa810a2fd5165f82ab0166dfc3af5ed4d66470117bd", "size": 199455},
-    "machine-tooltips.json": {"sha256": "381ad854c1f4df5c38fc862319b561c4f4b7566ae32f766aacb7f3e454ed6634", "size": 1667103},
+    "machine-tooltips.json": {"sha256": "ac79a782ac495c0b86d2024eb7bb3b433be5d809c5b5271f504b40d89e449e26", "size": 1667469},
     "machine-guiname.json": {"sha256": "a646b7918d4cdae5d5bf03f59b97040b6d10e7571190ca0ad510f7adb800f73b", "size": 52548},
     "machine-uiname.json": {"sha256": "3879247f62d6e759939421926f126383ba185ff48a90e6f5e44084853823e2e2", "size": 125210},
     "machine-holograms.json": {"sha256": "4a48f48cc04a7786d39bb1d5cc8094d10aaabe2b7bceea2c3662d69f5368ad4f", "size": 48637},
