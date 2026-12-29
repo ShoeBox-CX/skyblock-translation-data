@@ -59,7 +59,7 @@
     "New Year Event! {0}:{1}": "新年活動！{0}§f:{1}",
 
     " {0} {collections_res} {timer}": " {0} {collections_res} {timer}",
-    " {0} Plot - {1}": " {0} 地塊 - {1}",
+    " {#} Plot - {0}": " {#} 地塊 <1>-</1> {0}",
     "{npc}'s Contest {timer}": "{npc}的競賽 {timer}",
     "{npc}'s Contest": "{npc}的競賽",
     " Collected {0}": " 已收集 {0}",
@@ -74,9 +74,9 @@
     " {0} {area} {area2}": " {0} {area} {area2}",
     " {0} {area} {npc}": " {0} {area} {npc}",
 
-    "Bits: {0} ({1})": "湛藍幣：{0} ({1})",
+    "Bits: {0} ({1})": "湛藍幣：{0} <1>(</1>{1}<2>)</2>",
     "Bits: {0}th": "湛藍幣：第 {0} 名",
-    "Whispers: {0} ({1})": "呢喃：{0} ({1})",
+    "Whispers: {0} ({1})": "呢喃：{0} <1>(</1>{1}<2>)</2>",
 
     "Talk to the {npc}": "與{npc}交談",
     "Talk to {npc}": "與{npc}交談",
