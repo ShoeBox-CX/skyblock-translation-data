@@ -989,6 +989,13 @@
     "Toggle Potion Effects": "切換藥水效果",
     "Search Results": "搜尋結果",
     "\"{item}\" Recipes": "「{item}」的配方",
-    "\"{collections_res} {boss}\" Recipes": "「{collections_res}{boss}」的配方"
+    "\"{collections_res} {boss}\" Recipes": "「{collections_res}{boss}」的配方",
+    "\"Skull - Tier {0}\" Recipes": "「頭顱 - 第 {0} 階」的配方",
+    "Auctions: \"{item} - Tier": "拍賣：「{item} - 第…」",
+    "{item} - Tier {0}": "{item} - 第 {0} 階",
+    "\"{pet}\" Recipes": "「{pet}」的配方",
+    "\"{resource}\" Recipes": "「{resource}」的配方",
+    "\"{collections_res}\" Recipes": "「{collections_res}」的配方",
+    "\"{mob}\" Recipes": "「{mob}」的配方"
   }
 }

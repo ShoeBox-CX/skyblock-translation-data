@@ -516,7 +516,7 @@
     "You can place this item in any minion of your choice!": "你可以把此物品放進任何一個工人中！",
     "Apply this rune to boots at the Runic Pedestal!": "在符文台將此符文套用到靴子上！",
     "Apply this rune to bows at the Runic Pedestal!": "在符文台將此符文套用到弓上！",
-    "Bring to {npc} in the {island} to craft it into Stews!": "帶給{island}的{npc}，將它製作成<1>燉菜</1>！",
+    "Bring to {npc} in the {island} to craft it into Stews!": "帶給{island}的{npc}，將它製作成<1>燉湯</1>！",
     "Consumes on Catch": "捕獲時消耗",
     "Drops sometimes from {mob_type} mobs during the {event}!": "在{event}期間，有時會從{mob_type}怪物身上掉落！",
     "Grants the following stats that scale with the item's rarity:": "提供下列屬性，屬性隨物品稀有度提升：",
@@ -7589,7 +7589,7 @@
     "Two-Headed Strike {roman}": "雙頭打擊 {roman}",
     "Why are you still playing this game?": "你怎麼還在玩這個遊戲？",
     "{stats} Essence {roman}": "{stats}精華 {roman}",
-    "Brew different stews to gain passive buffs.": "熬煮不同的燉菜來獲得被動增益。",
+    "Brew different stews to gain passive buffs.": "熬煮不同的燉湯來獲得被動增益。",
     "Electronic Elixir": "電子靈藥",
     "Hopefully-not-human Hodgepodge": "希望不是人肉大雜燴",
     "Knockoff {collections_res} Gumbo": "山寨{collections_res}秋葵濃湯",
@@ -8516,7 +8516,15 @@
     "Results: None": "結果：<1>無</1>",
     "Increases your mining speed by {0}.": "挖掘速度提高 {0}。",
     "Reduces the spawn rate of {mob_type} by {0}x.": "{mob_type}的生成率降低 {0} <1>倍</1>。",
-    "Infinite": "無限"
+    "Infinite": "無限",
+    "To \"{pet}\" Recipes": "前往「{pet}」的配方",
+    "To \"{resource}\" Recipes": "前往「{resource}」的配方",
+    "To \"{collections_res}\" Recipes": "前往「{collections_res}」的配方",
+    "To \"{mob}\" Recipes": "前往「{mob}」的配方",
+    "To \"{item}\" Recipes": "前往「{item}」的配方",
+    "To \"Skull - Tier {0}\" Recipes": "前往「頭顱 - 第 {0} 階」的配方",
+    "Clears your auction browsing settings except BIN Filter.": "清除你的拍賣瀏覽設定，直購篩選除外。",
+    "{0}/{1} {item} - Tier {2}": "{0}<1>/</1>{1} {item} - 第 {2} 階"
   },
   "ui": {
     "describe": {
@@ -11992,7 +12000,7 @@
       "The safe option.": "安全的選擇。",
       "Vegan friendly, if you exclude the worms.": "不算蟲的話，素食友善。",
       "Will contain floating wires and buttons. True brain food.": "會有漂浮的電線和按鈕。真正的腦袋食物。",
-      "You've already eaten this stew!": "你已經吃過這道燉菜了！",
+      "You've already eaten this stew!": "你已經吃過這碗燉湯了！",
       "Click to start!": "點擊以開始！",
       "Face {npc} in a combat trial.": "在戰鬥試煉中挑戰{npc}。",
       "Face {npc} in a parkour trial.": "在跑酷試煉中挑戰{npc}。",
@@ -15688,7 +15696,17 @@
       "You have none to sell!": "你沒有可以賣的！",
       "Could not find any contacts matching the query '{npc}'.": "找不到符合「{npc}」的聯絡人。",
       "Query: {mob}": "搜尋內容：{mob}",
-      "Frozen solid for thousands of years...until you came along!": "冰封了數千年……直到你出現！"
+      "Frozen solid for thousands of years...until you came along!": "冰封了數千年……直到你出現！",
+      "Could not find any drops matching the query '{item}'.": "找不到符合「{item}」的掉落物。",
+      "Could not find any drops matching the query '{pet}'.": "找不到符合「{pet}」的掉落物。",
+      "Could not find any drops matching the query '{resource}'.": "找不到符合「{resource}」的掉落物。",
+      "Could not find any drops matching the query '{collections_res}'.": "找不到符合「{collections_res}」的掉落物。",
+      "Could not find any drops matching the query '{mob}'.": "找不到符合「{mob}」的掉落物。",
+      "Could not find any SkyBlock recipes matching the query '{resource}'.": "找不到符合「{resource}」的 SkyBlock 配方。",
+      "Could not find any SkyBlock recipes matching the query '{collections_res}'.": "找不到符合「{collections_res}」的 SkyBlock 配方。",
+      "Could not find any SkyBlock recipes matching the query '{mob}'.": "找不到符合「{mob}」的 SkyBlock 配方。",
+      "Could not find any SkyBlock recipes matching the query '{pet}'.": "找不到符合「{pet}」的 SkyBlock 配方。",
+      "Celebrate the {event} by gathering various ingredients and collecting different types of {pet} Stews!": "收集各種<1>食材</1>、蒐集不同種類的{pet}<2>燉湯</2>來慶祝{event}！"
     }
   }
 }
