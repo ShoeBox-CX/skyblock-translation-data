@@ -158,7 +158,7 @@
     "Objective: Figure out the meaning of the note ({0} {1} {2})": "目標：<1>解開紙條的含義（</1>{0} {1} {2}<2>）</2>",
     "Objective: Tell {npc} about the secret lab when she revisits your {island}": "目標：<1>等</1>{npc}<2>再次造訪你的</2>{island}<2>時，告訴她祕密實驗室的事</2>",
     "Objective: Meet {npc} at the Secret Lab": "目標：<2>到祕密實驗室</2><1>和</1>{npc}<1>會合</1>",
-    "Objective: Talk to Xavier": "目標：<1>與 Xavier 交談</1>",
+    "Objective: Talk to Xavier": "目標：<1>與澤維爾交談</1>",
     "Objective: Check on {npc}": "目標：<1>去看看</1>{npc}",
     "Objective: Kill {0} {mob}  ({1}/{2})": "目標：<1>擊殺</1> {0} <1>隻</1>{mob}  <2>（</2>{1}<3>/</3>{2}<4>）</4>",
     "Objective: Mine {0} Sapphire  ({1}/{2})": "目標：<1>挖掘</1> {0} <2>個藍寶石</2>  <3>（</3>{1}<4>/</4>{2}<5>）</5>",

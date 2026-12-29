@@ -1142,7 +1142,7 @@
             "Uncommon Loot": "罕見掉落物",
             "Rare Loot": "稀有掉落物",
             "Legendary Loot": "傳奇掉落物",
-            "RNGesus Loot": "RNGesus 掉落物",
+            "RNGesus Loot": "RNG 之神掉落物",
             "{item}": "{item}",
             "{item} §8x{0}": "{item} x{0}",
             "{item} §8x{0}{1}": "{item} §8x{0}{1}",
@@ -1858,7 +1858,7 @@
           "{0} Guided Sheep": "{0} 綿羊導彈",
           "{0} Thunderstorm": "{0} 電閃雷鳴",
           "Shoots a Guided Sheep, dealing damage based on your Mage level!": "發射一隻可引導的綿羊導彈，傷害隨著你的法師等級提升！",
-          "Acts as Superboom TNT!": "可充當 Superboom TNT！",
+          "Acts as Superboom TNT!": "可充當超級爆破 TNT！",
           "Unleash a Thunderstorm, striking enemies in a {0} block radius for {1} seconds, dealing damage based on your Mage level!": "釋放雷霆之力，{1} 秒內對 {0} 格範圍內的敵人降下雷擊，傷害隨著你的法師等級提升！",
           "{0} Pop-up Wall": "{0} 障壁創造",
           "{0} Fireball": "{0} 火球術",
@@ -2201,7 +2201,7 @@
             "§7The elected Minister will appear in the next Election with all of their available perks.": "§7當選的部長將帶著其所有可用政見出現在下一屆選舉中。",
 
             "Volume Trading": "大宗交易",
-            "§7The available item quantity per {area} §7has been doubled, and two additional §6Shen's Special §7auctions will be available if {npc}§7 is Mayor.": "§7在{npc}§7當選的年份，{area}的拍賣品數量加倍，且§6Shen §7特賣額外新增兩項拍賣品。",
+            "§7The available item quantity per {area} §7has been doubled, and two additional §6Shen's Special §7auctions will be available if {npc}§7 is Mayor.": "§7在{npc}§7當選的年份，{area}的拍賣品數量加倍，且§6紳的§7特賣額外新增兩項拍賣品。",
 
             "Stock Exchange": "證券交易所",
             "§7Participate in the Stonks Auction for a chance to win Stock of Stonks!": "§7參與 Stonks 拍賣，就有機會贏得 Stonks 股票！",
