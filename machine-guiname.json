@@ -986,6 +986,7 @@
     "{0} Players Soul {#} Beacon": "{0} 人靈魂 {#} 信標",
     "{0} Players Soul {#} {item}": "{0} 人靈魂 {#} {item}",
     "{npc}'s Wares": "{npc}的商品",
-    "Toggle Potion Effects": "切換藥水效果"
+    "Toggle Potion Effects": "切換藥水效果",
+    "Search Results": "搜尋結果"
   }
 }

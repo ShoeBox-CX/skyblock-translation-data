@@ -8509,7 +8509,8 @@
     "Tell the hopper player which buttons to click!": "告訴漏斗那邊的玩家要點哪些按鈕！",
     "This timer is currently paused, but the effect is still active.": "計時目前暫停，但效果仍在生效。",
     "What did the mother cow say to the baby cow? It's pasture bed time.": "乳牛媽媽對小牛說了什麼？「睡覺時間早就過了，該回草地躺好囉。」",
-    "You cannot afford this item!": "你買不起這件物品！"
+    "You cannot afford this item!": "你買不起這件物品！",
+    "Could not find any Bestiary mobs matching the query '{mob}'.": "怪物圖鑑裡找不到符合「{mob}」的怪物。"
   },
   "ui": {
     "describe": {
