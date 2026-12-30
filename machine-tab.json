@@ -223,7 +223,7 @@
     " Crimson: {0}": " 緋紅：{0}",
     "Party: No party": "隊伍：<1>沒有隊伍</1>",
     "Party: Loading...": "隊伍：<1>載入中...</1>",
-    " {mob}: Available": " {mob}：<1>可用</1>",
+    " {mob}: Available": " {mob}<1>：</1>可用",
     " {npc}: Available": " {npc}<1>：</1>可用",
     " Volcano: INACTIVE": " 火山：<1>未啟用</1>",
     " {#} Discipline Rank {roman}": " {#} 紀律試煉 {roman} 級",

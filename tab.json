@@ -6,7 +6,7 @@
   "tab": {
     "_comment_header": "欄位標頭。前面的空白是置中用的排版縮排,不是內容。",
     "         §a§lPlayers §r§f({0}§f)": "         §a§l玩家§r§f ({0}§f)",
-    "          §b§lCoop §r§f({0}§f)": "         §b§l共島夥伴§r§f ({0}§f)",
+    "          §b§lCoop §r§f({0}§f)": "         §b§lCo-op 夥伴§r§f ({0}§f)",
     "          §5§lGuests §r§f({0}§f)": "          §5§l訪客§r§f ({0}§f)",
     "               §3§lInfo": "            §3§l資訊",
 
