@@ -119,8 +119,8 @@
     "Set Speed per Crop": "設定收割不同作物時的移素",
 
     "{0} Bait Guide": "{0} 魚餌指南",
-    "{0} Sea Creature Guide": "{0} 海怪指南",
     "{#} Sea Creature Guide": "{#} 海怪指南",
+    "Sea Creature Guide": "海怪指南",
     "{0} Rod Part Guide": "{0} 釣竿零件指南",
 
     "{0} Handy Block Guide": "{0} 方塊指南手冊",
@@ -172,8 +172,8 @@
     "Your SkyBlock Level Ranking": "你的 SkyBlock 等級排行",
     "Level {0}": "等級 {0}",
     "No Milestone!": "已無里程碑！",
-    "{0} SkyBlock XP Guide": "{0} SkyBlock 經驗指南",
     "{#} SkyBlock XP Guide": "{#} SkyBlock 經驗指南",
+    "SkyBlock XP Guide": "SkyBlock 經驗指南",
     "Prefix Emblems": "前綴徽章",
     "SkyBlock Levels in Chat": "聊天室中顯示 SkyBlock 等級",
 
@@ -384,7 +384,7 @@
       "Weather Guide": "天氣指南",
       "Weather Alert System": "天氣警報系統",
       "{0} Coins": "{0} 遊戲幣",
-      "{0}{1} Global Skill Wisdom": "{0}{1} 全技能智慧",
+      "{0}{#} Global Skill Wisdom": "{0}{#} 全技能智慧",
       "{0} Slayer XP": "{0} 獵殺經驗",
       "{0} Dungeons and Class XP": "{0} 地下城與職業經驗"
     },

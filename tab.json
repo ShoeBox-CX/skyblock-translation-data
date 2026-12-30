@@ -36,6 +36,7 @@
     "§e§lElection: {timer}": "§e§l選舉：{timer}",
     " {npc}: {0} §f({1}§f)": " {npc}：{0}§f（{1}§f）",
     " {npc}: {#} §f({0}§f)": " {npc}：{#}§f（{0}§f）",
+    " {npc}: {#} §f({0}§f)": " {npc}：{#}§f（{0}§f）",
     "§e§lElection: §r§cOver!": "§e§l選舉：§r§c已結束！",
     " §fMayor: {npc}": " §f市長：{npc}",
     " §fMinister: {npc}": " §f部長：{npc}",
@@ -78,6 +79,7 @@
     "Trophy Frogs:": "獎盃蛙：",
     "Trophy Fishes:": "獎盃魚：",
     " {0} {resource} ": " {0} {resource} ",
+    " {#} {resource} ": " {#} {resource} ",
     
     
 

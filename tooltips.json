@@ -705,7 +705,7 @@
         "{rarity}": "{rarity}",
 
         "{#} §a§lTIP!": "{#} 小提示！",
-        "Uses: {0}{1}{2}": "次數：{0}{1}{2}",
+        "Uses: {0}/{1}": "次數：{0}/{1}",
 
         "This item can be reforged!": "該物品可以進行重鑄！",
         "Combinable in Anvil": "可在鐵砧合成",
@@ -858,7 +858,7 @@
 
         "You can have multiple SkyBlock profiles at the same time.": "你可以同時擁有多個 SkyBlock 檔案。",
         "Each profile has its own island, inventory, quest log...": "每個檔案都有各自的個人島嶼、庫存、任務紀錄...",
-        "Profiles: {0}{1}{2}": "檔案：{0}{1}{2}",
+        "Profiles: {0}/{1}": "檔案：{0}<1>/</1>{1}",
         "Playing on: {profile}": "正在遊玩：{profile}",
         "Play with friends using {command} {#}name{#2}!": "透過 {command} {#}遊戲名稱{#2} 與好友一起共島遊玩！",
 
@@ -887,18 +887,18 @@
 
         "§7View the available §eHypixel §7achievements for SkyBlock.": "查看當前可以在 SkyBlock 獲得的 <1>Hypixel</1> 成就。",
         "§7These achievements reward §eAchievement Points§7, which let you unlock rewards on the Hypixel Network.": "完成成就會獎勵你<1>成就點數</1>，這能用來在 Hypixel 伺服器解鎖各種獎勵。",
-        "§7Unlocked: {0}{1}{2} §8({3}§8)": "已解鎖：{0}{1}{2} <1>(</1>{3}<2>)</2>",
-        "§7Points: {0}{1}{2} §8({3}§8)": "點數：{0}{1}{2} <1>(</1>{3}<2>)</2>",
+        "§7Unlocked: {0}/{1} §8({2}§8)": "已解鎖：{0}/{1} <1>(</1>{2}<2>)</2>",
+        "§7Points: {0}/{1} §8({2}§8)": "點數：{0}/{1} <1>(</1>{2}<2>)</2>",
 
         "§7Toggle whether you want to see §aALL §7SkyBlock statistics, or just the ones you have.": "切換查看<1>全部</1> SkyBlock 屬性，或僅顯示你擁有的。",
         "§7Show all stats: §aYes": "顯示所有屬性：<1>是</1>",
         "§7Show all stats: §cNope": "顯示所有屬性：<1>否</1>",
 
-        "Flat: {0}{1}": "基礎數值：{0}{1}",
+        "Flat: {0}{#}": "基礎數值：{0}{#}",
         "Additive: {0}": "加成：{0}",
         "Stat Cap: {0}{stats}": "屬性上限：{0}{stats}",
         "Damage Reduction: {0}": "傷害減免：{0}",
-        "Effective Health: {0}{1}": "有效血量：{0}{1}",
+        "Effective Health: {0}{#}": "有效血量：{0}{#}",
         "Multiplicative: {0}": "倍率：{0}",
         "Damage Multiplier: {0}": "傷害倍率：{0}",
         "Critical Chance: {0}": "爆擊機率：{0}",
@@ -906,10 +906,10 @@
         "Chance for {0} more: {1}": "再 {0} 次的機率：{1}",
         "Magic Damage: {0}": "魔法傷害：{0}",
         "Mana Pool: {0}": "魔力池：{0}",
-        "Base regen ticks: {0} of Max {1} + {2}{3}": "基礎回血量：最大 {1} 的 {0} + {2}{3}",
+        "Base regen ticks: {0} of Max {#} + {1}{#2}": "基礎回血量：最大 {#} 的 {0} + {1}{#2}",
         "§7Regen interval: §aEvery {0} seconds": "回血間隔：<1>每</1> {0} <2>秒</2>",
-        "Max Health: {0}{1}": "最大血量：{0}{1}",
-        "Avg HP{0}s: {1}{2}": "平均每秒回血量：{1}{2}",
+        "Max Health: {0}{#}": "最大血量：{0}{#}",
+        "Avg HP/s: {0}{#}": "平均每秒回血量：{0}{#}",
         "You have none of this stat!": "你目前不俱備此屬性！",
         "Disabled by: {island}": "禁用原因：{island}",
         "§cDisabled by: {island} §7(Use the Public Islands or {island2})": "§c禁用原因：{island}§7（適用於公共島嶼或{island2}）",
@@ -923,10 +923,10 @@
         "§7Chance for §5quadruple §7drops: {0}": "§5四個§7掉落物的機率：{0}",
         "Chance for {0} bonus pest: {1}": "額外生成 {0} 隻害蟲的機率：{1}",
         "Chance for {0} bonus pests: {1}": "額外生成 {0} 隻害蟲的機率：{1}",
-        "Total Fortune: {0}{1}": "總計幸運：{0}{1}",
+        "Total Fortune: {0}{#}": "總計幸運：{0}{#}",
         "The cap changes on some islands!": "有些島嶼的上限不一樣！",
-        "{island} cap: {0}{1}": "{island}上限：{0}{1}",
-        "The cap is {0}{1} everywhere else!": "其餘地方的上限皆為 {0}{1}",
+        "{island} cap: {0}{#}": "{island}上限：{0}{#}",
+        "The cap is {0}{#} everywhere else!": "其餘地方的上限皆為 {0}{#}",
         "You are {0} faster!": "你的速度變快 {0} 了！",
         "XP Multiplier: {0}": "經驗倍率：{0}",
 
@@ -1037,7 +1037,7 @@
           "Requires Combat Level {0} to enter a Dungeon.": "需要達到<1>戰鬥等級</1> {0} 才能進入地下城。",
           "Show the rankings display for your Skills.": "顯示你各項技能的排名。",
           "Hide the rankings display for your Skills.": "隱藏你各項技能的排名。",
-          "{0}{1} out of {2} players": "排名 {0}{1} 於 {2} 名玩家中",
+          "{#}{0} out of {1} players": "排名 {#}{0} 於 {1} 名玩家中",
           "You are within the top {0} of players!": "你的排行為所有玩家中的前 {0}。",
           "Rankings may take some time to refresh.": "排名可能需要一些時間刷新。",
           "Level up Runecrafting to activate the effects of rune-bearing items!": "提升符文工藝等級以啟用帶有符文的裝備的特效！",
@@ -1076,7 +1076,7 @@
           "Potions that you brew have a {0} longer duration.": "你釀造的藥水其時效額外延長 {0}。",
           "Potions that you brew have a {0}{1}{2} longer duration.": "你釀造的藥水其時效額外延長 {0}{1}{2}。",
           "Gain {0} extra pet exp.": "額外獲得 {0} 寵物經驗值。",
-          "Gain {0}{1}{2} extra pet exp.": "額外獲得 {0}{1}{2} 寵物經驗值。",
+          "Gain {0}{#}{1} extra pet exp.": "額外獲得 {0}{#}{1} 寵物經驗值。",
           "§7Your Dungeon Items' stats are increased by {0} while in §cThe Catacombs§7.": "§7當你在§c地下陵墓§7時，你的地下城物品屬性提升 {0}。",
           "§7Increases the base stats of your dungeon items and healing in dungeons by {0}{#}{1} while in §cThe Catacombs§7.": "§7在§c地下陵墓§7時，將你的地下城物品屬性及回血量提升 {0}{#}{1}。",
           "Complete this dungeon to demonstrate your mastery, earning experience and unlocking new rewards!": "通關這地下城以證明你的精通程度、獲得經驗值與解鎖新獎勵！",
@@ -1305,7 +1305,7 @@
             "§7You will §akeep §7any Tiers and §cCore of the Mountain §7that you have unlocked.": "你已解鎖的任何階級以及<2>礦山之核</2>將<1>保留</1>不變。",
             "WARNING: This is permanent. You can not go back after resetting your Heart of the Mountain!": "警告：改動是永久的。重置礦山之心後你無法撤回這項操作！",
 
-            "Level {0}{1}{2}": "等級 {0}{1}{2}",
+            "Level {0}/{1}": "等級 {0}<1>/</1>{1}",
             "Level {0}": "等級 {0}",
             "{0} §a§lUPGRADE {1}": "{0} 下一級 {1}",
             "§cYou don't have enough §5Token of the Mountain§c!": "§c你沒有足夠的§5礦山之證§c！",
@@ -1449,7 +1449,7 @@
             "{whisper} are dropped from §6{item} §7on {island}.": "{whisper}可以從{island}上的{item}獲得。",
             "You have unlocked this tier. All perks and abilities on this tier are available for unlocking with §aToken of the Forest§7.": "你已解鎖此階級。你可以透過<1>森林之證</1>解鎖此階級的任何能力加成或技能了。",
             "Access to {island}": "開放前往{island}",
-            "§8+§aForaging Clover Emblem {0}": "§8+§a伐木幸運草徽章 {0}",
+            "§8+§aForaging Clover Emblem {#}": "§8+§a伐木幸運草徽章 {#}",
             "§8+§aGolden Foraging Clover Emblem {0}": "<1>+</1>黃金伐木幸運草徽章 {0}",
             "{0} §aToken of the Forest": "{0} 森林之證",
             "You don't have enough §aToken of the Forest§c!": "你沒有足夠的§a森林之證§c！",
@@ -2039,8 +2039,8 @@
         "Minions Menu": {
           "This menu shows all of the unique minions that you have crafted so far.": "這目錄會顯示你玩到現在合成過的所有各種不同的工人。",
           "§7Craft minions §ayou have never crafted before §7to increase the minions limit on your {island}! You can also unlock {0} bonus slots via the §bCommunity Shop §7in the Hub!": "§7合成你§a從未合成過的§7工人以提升你個人島嶼的工人擺放上限！你也可以透過大廳的§b社區商店§7解鎖額外的 {0} 個擺放上限！",
-          "Crafted minions: {0}{1}{2}": "已合成的工人：{0}{1}{2}",
-          "Minion limit: {0}{1}{2}": "工人擺放上限：{0}{1}{2}",
+          "Crafted minions: {0}/{1}": "已合成的工人：{0}/{1}",
+          "Minion limit: {0}/{1}": "工人擺放上限：{0}/{1}",
           "§7Craft {0} more §aunique §7minions to unlock your {1}§bst §7slot.": "§7再合成 {0} 種§a不同的§7工人解鎖你的第 {1} 個擺放上限。",
           "§7Craft {0} more §aunique §7minions to unlock your {1}§bnd §7slot.": "§7再合成 {0} 種§a不同的§7工人解鎖你的第 {1} 個擺放上限。",
           "§7Craft {0} more §aunique §7minions to unlock your {1}§brd §7slot.": "§7再合成 {0} 種§a不同的§7工人解鎖你的第 {1} 個擺放上限。",
@@ -2280,7 +2280,7 @@
             "Votes: {0} ({1})": "票數：{0}（{1}）",
             "Leading in votes!": "當前最高票！",
             "Last elected: {timer} ago": "上次當選：{timer}<1>前</1>",
-            "{0} §eMinister Perks §7are also granted if this mayor wins second place!": "{0} 部長政見<1>在候選人為第二高票的情況下仍會生效！</1>",
+            "§eMinister Perks §7are also granted if this mayor wins second place!": "部長政見<1>在候選人為第二高票的情況下仍會生效！</1>",
             "{#} §eMinister Perks §7are also granted if this mayor wins second place!": "{#} 部長政見<1>在候選人為第二高票的情況下仍會生效！</1>"
           }
         }
@@ -2305,7 +2305,7 @@
           "§7Capacity: {0}§e of each item": "容量：<1>每種物品</1> {0}",
           "Multiple sacks sum their capacity!": "多個囊袋可以累加容量！",
 
-          "Stored: {0}{1}{2}": "存儲：{0}{1}{2}",
+          "Stored: {0}/{1}": "存儲：{0}/{1}",
           "§fRough: {0} §8({1}§8)": "粗劣的：{0} <1>(</1>{1}<2>)</2>",
           "§aFlawed: {0} §8({1}§8)": "瑕疵的：{0} <1>(</1>{1}<2>)</2>",
           "§9Fine: {0} §8({1}§8)": "優質的：{0} <1>(</1>{1}<2>)</2>",
@@ -3140,6 +3140,7 @@
           },
           "Tiger": {
             "Gain {0} {stats}.": "獲得 {0} {stats}。",
+            "Gain {stats}.": "獲得 {stats}。",
             "§7Deal {0} §7damage against targets with no other mobs within {1} §7blocks.": "§7對 {1} §7格內沒有其他怪物的目標造成 {0} §7傷害。",
             "§7Melee attacks reduce healing by {0} §7for {timer}§7.": "§7近戰攻擊在 {timer}§7 內使治療效果降低 {0}§7。"
           },

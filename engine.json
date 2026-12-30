@@ -3,8 +3,6 @@
 
   "template_first": true,
 
-  "chat_template_first": false,
-
   "_comment_cjk_spacing": "開著時，模組畫出譯文前自動整理中英文間距：中文和中文／全形標點之間、全形標點和圖示之間刪掉一個空格，中文和英文／數字、中文和圖示之間補一個空格（「恐懼護腿 ✪」），全形標點旁不加空格，連續兩格以上的空格不動；中文後面緊接的半形 : , ! ? ; 轉成全形。只套在翻譯過的輸出上，不影響 key。出問題時改成 false 就整個關掉。",
   "cjk_spacing": true,
 
@@ -117,6 +115,7 @@
   "_comment_sentence_bounded_lookup": "開著時，說明文字的查表只在同一個句子裡合併行，不會把兩句併成一個 key（句子邊界由 SentenceBreaks 判斷）。預設關閉；目前只給離線記錄用（-Dsbt.sentenceBoundedLookup=true）。",
   "sentence_bounded_lookup": true,
 
+  "_comment_highlight_spans": "2026-12-30 起程式不再使用。這一行要留著：更早的模組檔找不到它會當成開啟，key 就全變了。等沒有人用 2026-12-30 以前的模組檔再刪。",
   "highlight_spans": false,
 
   "auto_stats": true,
