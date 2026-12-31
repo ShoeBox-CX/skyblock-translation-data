@@ -13310,7 +13310,7 @@
     "{event} The event is active! Kill mobs to collect Candy, which can be traded in for cool items in the {area}!": "「{event}」活動進行中！擊殺怪物收集糖果，可以在{area}換取很酷的物品！",
     "{event} The festival has concluded! Time to dry off and repair your rods!": "「{event}」節慶結束了！該擦乾身子、修理釣竿了！",
     "{event} The festival is now underway! Break out your fishing rods and watch out for sharks!": "「{event}」節慶開始了！拿出你的釣竿，小心鯊魚！",
-    "{event} You found a Hitman Egg!": "「{event}」你找到了一顆<1>殺手蛋</1>！",
+    "{event} You found a Hitman Egg!": "「{event}」你找到了一顆<1>刺客蛋</1>！",
     "{event} has started! Mobs everywhere has a chance to drop Candy!": "{event}開始了！各地的怪物都有機會掉落糖果！",
     "{item} Flight expires in {timer}": "{item}飛行將在 {timer} 後結束",
     "{item} Flight has expired!": "{item}飛行已結束！",

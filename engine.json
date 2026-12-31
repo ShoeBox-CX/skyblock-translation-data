@@ -45,7 +45,8 @@
     "names": "rabbits",
     "count_names": "rabbits.Faction",
     "followed_by": [" DUPLICATE", " NEW RABBIT", " Faction"],
-    "preceded_by": ["already found ", "Finding a duplicate ", "HOPPITY'S HUNT You found "]
+    "preceded_by": ["already found ", "Finding a duplicate ", "HOPPITY'S HUNT You found ",
+      "NEW ", "Duplicate ", "NEW COMMON ", "NEW UNCOMMON ", "NEW RARE ", "NEW EPIC ", "NEW LEGENDARY ", "NEW MYTHIC ", "NEW DIVINE ", "Duplicate COMMON ", "Duplicate UNCOMMON ", "Duplicate RARE ", "Duplicate EPIC ", "Duplicate LEGENDARY ", "Duplicate MYTHIC ", "Duplicate DIVINE "]
   },
 
   "_comment_plot_names": "花園地塊（Plot）可以自己取名，名稱照原樣、句子照常翻譯（docs/specs/2026-12-26-garden-plot-names.md）。看位置不看名稱：只有下面句型裡的那個位置算地塊名稱，別處的同名文字照常翻譯。每條是正規表示式，用 find() 比對整段文字，第 1 個群組是名稱（list 則是清單）；照順序試，先 single 再 list，第一條中的就停，一段文字最多一個。順序有意義：噴灑那條要在「結尾是驚嘆號」之前。名稱算一個數字佔位符（{0}…），在其他偵測之前認走；清單整串算一個。translated 是預設名稱的中文；typed_name_titles 是輸入新名稱的畫面標題，那裡只有名稱一行的物品照原樣、不翻也不記錄。每條句型要含 Plot、plot name、Current Name:、Preset:、pest in、pests in 其中一個字樣（程式先用它們擋掉無關的行）。寫壞的正規表示式記警告、只跳過那一條。拿掉這一段就回到改之前的 key。",

@@ -4107,7 +4107,7 @@
     "Your \"Tracker\" Attributes are {0} stronger.": "你的「追蹤者」特性強度提升 {0}。",
     "Eelastic {roman}": "彈性鰻 {roman}",
     "Increase {stats} by {0} when using your Fishing Nets.": "使用漁網時，{stats}提升 {0}。",
-    "Finds a Hitman Egg every {timer} during {event}.": "在{event}期間每 {timer} 找到一顆<1>殺手蛋</1>。",
+    "Finds a Hitman Egg every {timer} during {event}.": "在{event}期間每 {timer} 找到一顆<1>刺客蛋</1>。",
     "Elite {roman}": "菁英 {roman}",
     "Grants {0} more {stats} against bosses and mini-bosses.": "對<1>頭目</1>與<2>小頭目</2>造成的{stats} 提升 {0}。",
     "Grants a {0} chance to find an Enchanted Crop while Farming.": "<2>農耕</2>時有 {0} 機率找到<1>附魔作物</1>。",

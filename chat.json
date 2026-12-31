@@ -299,7 +299,7 @@
     "§d§lYum! §r§eYou gain {0}{stats} for {1} hours!": "§d§l美味！§r§e你獲得 {0}{stats} 持續 {1} 小時！",
     "§d§lBig Yum! §r§eYou refresh {0}{stats} for {1} hours!": "§d§l超級美味！§r§e你獲得 {0}{stats} 持續 {1} 小時！",
     "You found a {item}!": "你發現了一個{item}！",
-    "GODFATHER! §r§eYou found a §cHitman Egg§e!": "「教父！」<1>你發現了一顆</1><2>獵物彩蛋</2><3>！</3>",
+    "GODFATHER! §r§eYou found a §cHitman Egg§e!": "「教父！」<1>你發現了一顆</1><2>刺客蛋</2><3>！</3>",
 
     "§b§lGARDEN MILESTONE {collections_res} {roman}{0}{roman2}": "§b§l「花園里程碑」 {collections_res} {roman}{0}{roman2}",
     "§6Milestone {roman} in {0}§a {collections_res}": "距離里程碑 {roman} 還差 {0}§a {collections_res}",
