@@ -1083,7 +1083,7 @@
           "Progress to Mastery {0}: {1}": "精通 {0} 進度：{1}",
           "Current Mastery Reward:": "當前精通獎勵：",
           "Levels above {0} are cosmetic and do not provide any bonus stats.": "等級 {0} 後的等級僅為裝飾用途，不會提供任何屬性加成。",
-          "Collect Essence in Dungeons which can be used to upgrade gear and purchase perks and upgrades!": "收集地下城中的精華，它們能用來升級你的裝備或是購買能力與升級！",
+          "Collect Essence in Dungeons which can be used to upgrade gear and purchase perks and upgrades!": "收集地下城中的精華，它們能用來升級你的裝備或是購買強化與升級！",
 
           "Centers the menu around your current tier.": "將你當前的等級定位至介面中心。"
         },
@@ -1227,13 +1227,13 @@
         "Mining": {
           "Heart of the Mountains": {
             "§7Your §5Heart of the Mountain §7contains your progression for the deeper layers of the {island}!": "你的<1>礦山之心</1>代表了你在{island}之下的區域的進度！",
-            "§7Unlock Tiers by completing §aCommissions §7and upgrade perks using §2Powder§7.": "透過完成<1>委託</1>提升你的等級，並利用<2>粉末</2>升級你的能力。",
+            "§7Unlock Tiers by completing §aCommissions §7and upgrade perks using §2Powder§7.": "透過完成<1>委託</1>提升你的等級，並利用<2>粉末</2>升級你的天賦。",
             "Mithril Powder: {0}": "秘銀粉末：{0}",
             "Gemstone Powder: {0}": "寶石粉末：{0}",
             "Glacite Powder: {0}": "冰晶粉末：{0}",
 
             "§7Progress through your Heart of the Mountain by gaining §5HOTM Exp§7.": "透過獲得 §5HOTM 經驗§7以提升你的礦山之心進度。",
-            "§7You have unlocked this tier. All perks and abilities on this tier are available for unlocking with §5Token of the Mountain§7.": "你已解鎖此階級。你可以透過<1>礦山之證</1>解鎖此階級的任何能力加成或技能了。",
+            "§7You have unlocked this tier. All perks and abilities on this tier are available for unlocking with §5Token of the Mountain§7.": "你已解鎖此階級。你可以透過<1>礦山之證</1>解鎖此階級的任何天賦或技能了。",
             "Rewards": "獎勵",
             "{0} Token of the Mountain": "{0} 礦山之證",
             "{0} Forge Slot": "{0} 冶煉欄位",
@@ -1247,13 +1247,13 @@
 
             "Token of the Mountain: {0}": "礦山之證：{0}",
             "§8Unlock more §5Token of the Mountain §8by leveling up your Heart of the Mountain tiers.": "透過提升你的礦山之心階級以解鎖更多<1>礦山之證</1>。",
-            "§8Use §5Token of the Mountain §8to unlock perks and abilities above!": "§8使用§5礦山之證§8解鎖上方的能力加成和技能！",
+            "§8Use §5Token of the Mountain §8to unlock perks and abilities above!": "§8使用§5礦山之證§8解鎖上方的天賦和技能！",
             "§8({0} §7extra base powder§8)": "<1>(</1>{0} 額外基礎粉末<2>)</2>",
             "§8({0} §7more powder§8)": "<1>(</1>{0} 更多粉末<2>)</2>",
             "§7Obtain §2Mithril Powder §7by mining and taking part in events in the {island}.": "透過在{island}挖礦或參與活動以獲得<1>秘銀粉末</1>。",
             "§7Obtain §dGemstone Powder §7by mining §dGemstones §7and opening §6Treasure Chests §7in the {island}.": "透過在{island}挖掘<1>寶石</1>或開啟<3>寶藏箱</3>以獲得<2>寶石粉末</2>。",
             "§7Obtain §bGlacite Powder §7by mining {collections_res} and looting §bFrozen Corpses §7in the §bGlacite Tunnels§7.": "透過在<1>寒霜隧道</1>挖掘{collections_res}或搜刮<2>冰凍屍體</2>以獲得<3>冰晶粉末</3>。",
-            "§8Increase your chance to gain extra Powder by unlocking perks, equipping the {pet}§2 Pet§8, and more!": "透過解鎖新能力、配備{pet}<1>寵物</1>以及其他方法來提升獲得額外粉末的倍率！",
+            "§8Increase your chance to gain extra Powder by unlocking perks, equipping the {pet}§2 Pet§8, and more!": "透過解鎖新天賦、配備{pet}<1>寵物</1>以及其他方法來提升獲得額外粉末的倍率！",
 
             "§8Crystals are used to forge Gems into §dPerfect §8Gems. They can be found hidden within the {island}.": "水晶的用途為將寶石冶煉為<1>完美</1>寶石。水晶們則被隱藏在{island}之中。",
             "§8Find and place the full set of {0} §8Crystals in the §5Crystal Nucleus §8to unlock §6rare loot chests§8!": "§8將 {0} §8座水晶全數尋回並放置在§5萬晶殿堂§8之中以解鎖§6稀有寶藏§8！",
@@ -1296,7 +1296,7 @@
             "§7Your selected §dRNG Drop §7will be guaranteed to appear in a Crystal Nucleus Bundle once your RNG Meter is full!": "當你的計量表充滿後，你選定的 <1>RNG 掉落物</1>會必定出現在萬晶殿堂的獎勵包中！",
             "Selected Drop": "選定的掉落物",
 
-            "§7Resets the Perks and Abilities of your §5Heart of the Mountain§7, locking them and resetting their levels.": "§7重置你§5礦山之心§7中的所有能力加成以及技能，重新鎖住並重置其等級。",
+            "§7Resets the Perks and Abilities of your §5Heart of the Mountain§7, locking them and resetting their levels.": "§7重置你§5礦山之心§7中的所有天賦以及技能，重新鎖住並重置其等級。",
             "§7You will be reimbursed with:": "重置將返還你：",
             "§8- {0} §5Token of the Mountain": "<1>-</1> {0} 礦山之證",
             "§8- {0} §2Mithril Powder": "<1>-</1> {0} 秘銀粉末",
@@ -1440,14 +1440,14 @@
         "Foraging": {
           "Heart of the Forest": {
             "§7Your §aHeart of the Forest §7contains your progression for the §9Foraging Islands§7.": "你的<1>森林之心</1>代表了你在<2>伐木型島嶼</2>的進度！",
-            "§7Unlock Tiers by participating in §5Starlyn Contests §7and upgrade perks using §3Whispers§7.": "§7透過參與§5絲忒琳競賽§7提升你的等級，並利用§3呢喃§7升級你的能力。",
+            "§7Unlock Tiers by participating in §5Starlyn Contests §7and upgrade perks using §3Whispers§7.": "§7透過參與§5絲忒琳競賽§7提升你的等級，並利用§3呢喃§7升級你的天賦。",
             "{whisper}: {0}": "{whisper}：{0}",
 
             "Tokens of the Forest: {0}": "森林之證：{0}",
             "§7Gain §aTokens of the Forest §7by leveling up your §aHeart of the Forest §7tiers.": "§7透過提升你的§a森林之心§7階級以獲得更多§a森林之證§7。",
             "{whisper} are dropped from §aFig§7 and §2{item} §7on the {island}.": "{whisper}可以從{island}上的<1>無花果</1>與{item}獲得。",
             "{whisper} are dropped from §6{item} §7on {island}.": "{whisper}可以從{island}上的{item}獲得。",
-            "You have unlocked this tier. All perks and abilities on this tier are available for unlocking with §aToken of the Forest§7.": "你已解鎖此階級。你可以透過<1>森林之證</1>解鎖此階級的任何能力加成或技能了。",
+            "You have unlocked this tier. All perks and abilities on this tier are available for unlocking with §aToken of the Forest§7.": "你已解鎖此階級。你可以透過<1>森林之證</1>解鎖此階級的任何天賦或技能了。",
             "Access to {island}": "開放前往{island}",
             "§8+§aForaging Clover Emblem {#}": "§8+§a伐木幸運草徽章 {#}",
             "§8+§aGolden Foraging Clover Emblem {0}": "<1>+</1>黃金伐木幸運草徽章 {0}",
@@ -1457,7 +1457,7 @@
             "Requires {foraging.perk}": "須具備 {foraging.perk}",
             "Conflicts with {foraging.perk}": " 與 {foraging.perk} 衝突",
 
-            "Resets the Perks and Abilities of your §aHeart of the Forest§7, locking them and resetting their levels.": "重置你§a森林之心§7中的所有能力加成以及技能，重新鎖住並重置其等級。",
+            "Resets the Perks and Abilities of your §aHeart of the Forest§7, locking them and resetting their levels.": "重置你§a森林之心§7中的所有天賦以及技能，重新鎖住並重置其等級。",
             "- {0} §aToken of the Forest": "§7- {0} §a森林之證",
             "- {0} {whisper}": "- {0} {whisper}",
             "§7You will §akeep §7any Tiers and §cCenter of the Forest §7that you have unlocked.": "你已解鎖的任何階級以及§c森林之核§7將§a保留§7不變。",
@@ -3284,7 +3284,7 @@
             "§7Regenerate {0} §7extra mana, doubled when near or in water": "§7額外恢復 {0} §7魔力，在水中或水邊時加倍"
           },
           "Owl": {
-            "§8This pet's perks are active even when the pet is not summoned!": "即使沒有召喚，此寵物的技能依然生效！",
+            "§8This pet's perks are active even when the pet is not summoned!": "即使沒有召喚，此寵物的能力依然生效！",
             "Increased EXP: {0} EXP": "經驗提升：{0} <1>經驗</1>",
             "§7Makes training sessions at {npc} §7more efficient when added into a session.": "加入訓練課程時，使{npc} 的訓練更有效率。",
             "Next Milestone: {0} off": "下一個里程碑：<1>折扣</1> {0}",
