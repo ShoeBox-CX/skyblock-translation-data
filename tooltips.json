@@ -1824,7 +1824,7 @@
           "Grants {0} {stats}, which increases your healing on others.": "獲得 {0} {stats}，這能提升你對他人的治癒量。",
           "While playing Healer, {stats} also boosts healing on yourself.": "當遊玩補師時，{stats} 也會提升自身的治癒量。",
           "Passively heals all living teammates within a {0} block radius for {1} HP per second.": "每秒自動為 {0} 格內活著的隊友恢復 {1} 血量。",
-          "Spawns a fairy that follows you and uses it's energy to revives dead teammates, while no one is dead it will stick around and provide support. Vanishes for {0} seconds after reviving a player.": "召喚一個精靈伴隨著你且可透過祂的力量復活死亡的隊友，當沒有玩家死亡時會跟隨著你並提供支援。當復活一名玩家後會暫時消失 {0} 秒。",
+          "Spawns a fairy that follows you and uses it's energy to revives dead teammates, while no one is dead it will stick around and provide support. Vanishes for {0} seconds after reviving a player.": "召喚一位仙女伴隨著你且可透過她的力量復活死亡的隊友，當沒有玩家死亡時會跟隨著你並提供支援。當復活一名玩家後會暫時消失 {0} 秒。",
           "Enemies that you help kill have a {0} chance to drop an orb that anyone can pick up. The orb heals the player that picked it up and grants them a random buff.": "透過你協助擊殺的敵人有 {0} 的機率掉落一個任何人都能拾取的寶珠。寶珠會治癒拾取它的玩家並給給予隨機一項加成效果。",
           "Clicking on a teammate creates a tether connecting yourself to them. Tethered teammates receive {0} of your maximum health as healing every second while they are within {1} blocks of you. Every {2} melee hits you deal while tethered will heal both players for {3} of their maximum health.": "點擊一名隊友會透過繫繩將你們連在一起。被繫住的隊友只要在你的 {1} 格範圍內，每秒會依據你最大血量的 {0} 被治癒。當你在被繫住的期間內每造成 {2} 次近戰攻擊，會使雙方都恢復自身最大血量 {3} 的治癒量。",
           "Healing a player that is full health will convert the healing into an absorption shield up to {0} of their health.": "治癒滿血的隊友會將其轉化成吸收護盾，上限為該隊友最大血量的 {0}。",
