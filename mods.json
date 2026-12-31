@@ -2605,6 +2605,10 @@
       "Click to open SkyBlock Level Menu": "點擊開啟 SkyBlock 等級選單"
     },
     "skyblock-item-list": {
+      "Crafting Recipe": "合成配方",
+      "Forge Recipe": "鍛造配方",
+      "Shop Recipe": "商店配方",
+      "{npc} Recipe": "{npc}的寵物升級配方",
       "{mob}": "{mob}",
       "{mob} (Monster)": "{mob}<1>（</1>怪物<2>）</2>",
       "{mob} (Creature)": "{mob}<1>（</1>生物<2>）</2>",
