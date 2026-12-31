@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T04:20:12Z",
-  "tables_time": 1798690714,
+  "generated": "2026-12-31T07:53:04Z",
+  "tables_time": 1798703552,
   "notice": "",
   "files": {
-    "vocab.json": {"sha256": "b28d70daff7206eab3585578a5ededa42003ad88ef7ad12bf01142f161df748a", "size": 495546},
+    "vocab.json": {"sha256": "04c58ba2f32b6a997c6552981dcee972de66a3587599f2a7715fc51a59280536", "size": 495538},
     "engine.json": {"sha256": "887d85b2226ca79b293125035b80203f2658fe8f1c7b6de8198f6d3f8617c877", "size": 26357},
     "tooltips.json": {"sha256": "457d5d4d1a23c36f580c9803035048c66334283dd29ce3addd798a8f270bba7c", "size": 318430},
     "guiname.json": {"sha256": "9285ae5e97a5f09c402e0f1646ade1bf49cb18ad0aa046f4b902375508c207c6", "size": 8331},
@@ -27,7 +27,7 @@
     "machine-scoreboard.json": {"sha256": "59713df01903df9b37c094260221936c072d66500620b77e442883a4d4df3663", "size": 2758},
     "machine-title.json": {"sha256": "483be88d909b410ec820fd869d2314804f2d01dc1459399edb97f1fddacfe791", "size": 1967},
     "machine-vocab.json": {"sha256": "c6bfaf02a9414a4c5835cf86fd2f227c9631fa268dba51974a4df5c486cd2549", "size": 34100},
-    "machine-chat.json": {"sha256": "253670d16fd9fb411be112c7142534bf609bbe13d334a98ccf5a4824398ad4b9", "size": 2422457},
+    "machine-chat.json": {"sha256": "1b749c1a8a9680459d426ef1ecf44e46859f980ae77c4e6725aa35ae6f7a2fad", "size": 2426551},
     "machine-tab.json": {"sha256": "b1d2a091fdce9cff74736ac9c2b4c7c12b45ce31e19e464c23a484951505969b", "size": 14150},
     "machine-hovertext.json": {"sha256": "6a3a488599f70d25ff60e6b67479d8f2a79c27396245a566719980865218acd2", "size": 36574},
     "machine-actionbar.json": {"sha256": "253271f38375e5a2eb84ce44c9ff7eecb18d8ed5f63e286ac57e0cec121fa852", "size": 2217},
