@@ -1504,9 +1504,9 @@
             "Every time you obtain {resource}, there is a {0} chance for it to double.": "每當你獲得{resource}時，有 {0} 的機率使其翻倍。",
             "Grants a {0} chance to receive an extra §2Safari Ticket §7from {event} rewards.": "領取{event}的獎勵時，有 {0} 的機率額外獲得一張<1>獵遊門票</1>。",
             "Every SkyBlock day, gain a random effect while on any §2Foraging Island§7.": "每個 SkyBlock 日，當你在§2伐木型島嶼§7時隨機獲得其中一個效果。",
-            "{0} §6Honeyhives §7refill {1} faster.": "{0} §6蜂巢§7的補充速度提升 {1}。",
+            "{0} §6Honeyhives §7refill {1} faster.": "{0} §6蜂窩§7的補充速度提升 {1}。",
             "{0} §aTrees §7lathered with {collections_res} attract {mob_type} {1} faster.": "{0} §7塗抹{collections_res}的§a樹木§7吸引 {mob_type} 生物的速度提升 {1}。",
-            "{0} §7Gain {1} {collections_res} from §6Honeyhives §7and §aTrees §7lathered with {collections_res2}.": "{0} 從§6蜂巢§7以及塗抹{collections_res2}的§a樹木§7獲得的{collections_res}為 {1}。",
+            "{0} §7Gain {1} {collections_res} from §6Honeyhives §7and §aTrees §7lathered with {collections_res2}.": "{0} 從§6蜂窩§7以及塗抹{collections_res2}的§a樹木§7獲得的{collections_res}為 {1}。",
             "{0} §aTrees §7lathered with {collections_res} have a {1} chance to attract a second {mob_type}.": "{0} §7塗抹{collections_res}的§a樹木§7有 {1} 的機率吸引到第二隻 {mob_type} 生物。"
           }
         },
